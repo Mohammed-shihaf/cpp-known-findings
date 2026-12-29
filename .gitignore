@@ -1,0 +1,5 @@
+# SPDX-FileCopyrightText: Known Findings Fixture
+# SPDX-License-Identifier: MIT
+/build/
+/.wb_build/
+/Known_Findings_C_CPP.xlsx

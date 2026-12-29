@@ -1,0 +1,5173 @@
+{
+ "fixture": "cpp-known-findings",
+ "version": 2,
+ "checked_on": "2026-12-29",
+ "checked_against": "Testable origin/dev of 2026-12-28",
+ "method": "The platform's own runner and parser for each tool. The tool ran as a local process instead of a Kubernetes job, on Debian 13 (x86-64).",
+ "categories": [
+  {
+   "code": "VUL",
+   "name": "Security vulnerabilities",
+   "planted": 30,
+   "tool": "flawfinder",
+   "also_reported_by": [],
+   "metric": "CWE-weighted SAST density",
+   "issues": [
+    {
+     "id": "KF-VUL-01",
+     "issue": "Unbounded copy into a caller buffer (CWE-120)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 13,
+     "rule": "FF1001 CWE-120 buffer/strcpy",
+     "severity": "error"
+    },
+    {
+     "id": "KF-VUL-02",
+     "issue": "Unbounded copy into a caller buffer (CWE-120)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 18,
+     "rule": "FF1001 CWE-120 buffer/strcpy",
+     "severity": "error"
+    },
+    {
+     "id": "KF-VUL-03",
+     "issue": "Unbounded copy into a caller buffer (CWE-120)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 23,
+     "rule": "FF1001 CWE-120 buffer/strcpy",
+     "severity": "error"
+    },
+    {
+     "id": "KF-VUL-04",
+     "issue": "Unbounded append to a caller buffer (CWE-120)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 28,
+     "rule": "FF1005 CWE-120 buffer/strcat",
+     "severity": "error"
+    },
+    {
+     "id": "KF-VUL-05",
+     "issue": "Unbounded append to a caller buffer (CWE-120)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 33,
+     "rule": "FF1005 CWE-120 buffer/strcat",
+     "severity": "error"
+    },
+    {
+     "id": "KF-VUL-06",
+     "issue": "Unbounded formatted write (CWE-120)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 38,
+     "rule": "FF1015 CWE-120 buffer/sprintf",
+     "severity": "error"
+    },
+    {
+     "id": "KF-VUL-07",
+     "issue": "Unbounded formatted write (CWE-120)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 43,
+     "rule": "FF1015 CWE-120 buffer/sprintf",
+     "severity": "error"
+    },
+    {
+     "id": "KF-VUL-08",
+     "issue": "Unbounded formatted write (CWE-120)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 48,
+     "rule": "FF1015 CWE-120 buffer/sprintf",
+     "severity": "error"
+    },
+    {
+     "id": "KF-VUL-09",
+     "issue": "Unbounded formatted write (CWE-120)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 53,
+     "rule": "FF1015 CWE-120 buffer/sprintf",
+     "severity": "error"
+    },
+    {
+     "id": "KF-VUL-10",
+     "issue": "Copy length is not checked against the target (CWE-120)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 58,
+     "rule": "FF1004 CWE-120 buffer/memcpy",
+     "severity": "note"
+    },
+    {
+     "id": "KF-VUL-11",
+     "issue": "Copy length is not checked against the target (CWE-120)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 63,
+     "rule": "FF1004 CWE-120 buffer/memcpy",
+     "severity": "note"
+    },
+    {
+     "id": "KF-VUL-12",
+     "issue": "Copy length is not checked against the target (CWE-120)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 68,
+     "rule": "FF1004 CWE-120 buffer/memcpy",
+     "severity": "note"
+    },
+    {
+     "id": "KF-VUL-13",
+     "issue": "Text length read without an end check (CWE-126)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 73,
+     "rule": "FF1022 CWE-126 buffer/strlen",
+     "severity": "note"
+    },
+    {
+     "id": "KF-VUL-14",
+     "issue": "Text length read without an end check (CWE-126)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 78,
+     "rule": "FF1022 CWE-126 buffer/strlen",
+     "severity": "note"
+    },
+    {
+     "id": "KF-VUL-15",
+     "issue": "Text length read without an end check (CWE-126)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 83,
+     "rule": "FF1022 CWE-126 buffer/strlen",
+     "severity": "note"
+    },
+    {
+     "id": "KF-VUL-16",
+     "issue": "Format string comes from the caller (CWE-134)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 88,
+     "rule": "FF1016 CWE-134 format/printf",
+     "severity": "error"
+    },
+    {
+     "id": "KF-VUL-17",
+     "issue": "Format string comes from the caller (CWE-134)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 93,
+     "rule": "FF1016 CWE-134 format/printf",
+     "severity": "error"
+    },
+    {
+     "id": "KF-VUL-18",
+     "issue": "Format string comes from the caller (CWE-134)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 98,
+     "rule": "FF1016 CWE-134 format/printf",
+     "severity": "error"
+    },
+    {
+     "id": "KF-VUL-19",
+     "issue": "Fixed-size text buffer (CWE-119/CWE-120)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 102,
+     "rule": "FF1013 CWE-119/CWE-120 buffer/char",
+     "severity": "note"
+    },
+    {
+     "id": "KF-VUL-20",
+     "issue": "Fixed-size text buffer (CWE-119/CWE-120)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 105,
+     "rule": "FF1013 CWE-119/CWE-120 buffer/char",
+     "severity": "note"
+    },
+    {
+     "id": "KF-VUL-21",
+     "issue": "File opened without a check on the path (CWE-362)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 109,
+     "rule": "FF1040 CWE-362 misc/fopen",
+     "severity": "note"
+    },
+    {
+     "id": "KF-VUL-22",
+     "issue": "File opened without a check on the path (CWE-362)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 114,
+     "rule": "FF1040 CWE-362 misc/fopen",
+     "severity": "note"
+    },
+    {
+     "id": "KF-VUL-23",
+     "issue": "File data read without a size check (CWE-120/CWE-20)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 119,
+     "rule": "FF1070 CWE-20 input/fread",
+     "severity": "note"
+    },
+    {
+     "id": "KF-VUL-24",
+     "issue": "Shell command built from caller text (CWE-78)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 124,
+     "rule": "FF1044 CWE-78 shell/system",
+     "severity": "error"
+    },
+    {
+     "id": "KF-VUL-25",
+     "issue": "Shell command built from caller text (CWE-78)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 129,
+     "rule": "FF1044 CWE-78 shell/system",
+     "severity": "error"
+    },
+    {
+     "id": "KF-VUL-26",
+     "issue": "Shell command built from caller text (CWE-78)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 134,
+     "rule": "FF1044 CWE-78 shell/system",
+     "severity": "error"
+    },
+    {
+     "id": "KF-VUL-27",
+     "issue": "Shell command built from caller text (CWE-78)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 139,
+     "rule": "FF1044 CWE-78 shell/system",
+     "severity": "error"
+    },
+    {
+     "id": "KF-VUL-28",
+     "issue": "Predictable random number used for a security value (CWE-327)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 144,
+     "rule": "FF1048 CWE-327 random/random",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-VUL-29",
+     "issue": "Predictable random number used for a security value (CWE-327)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 149,
+     "rule": "FF1048 CWE-327 random/random",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-VUL-30",
+     "issue": "Predictable random number used for a security value (CWE-327)",
+     "file": "src/scan_only/vulnerabilities.cpp",
+     "line": 154,
+     "rule": "FF1048 CWE-327 random/random",
+     "severity": "warning"
+    }
+   ]
+  },
+  {
+   "code": "SEC",
+   "name": "Secrets in the current files",
+   "planted": 30,
+   "tool": "gitleaks",
+   "also_reported_by": [
+    "detect-secrets"
+   ],
+   "metric": "Secrets exposed count; detect-secrets findings",
+   "issues": [
+    {
+     "id": "KF-SEC-01",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.env",
+     "line": 5,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-02",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.env",
+     "line": 7,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-03",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.env",
+     "line": 9,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-04",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.env",
+     "line": 11,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-05",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.env",
+     "line": 13,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-06",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.env",
+     "line": 15,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-07",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.env",
+     "line": 17,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-08",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.env",
+     "line": 19,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-09",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.env",
+     "line": 21,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-10",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.env",
+     "line": 23,
+     "rule": "aws-access-token",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-11",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.toml",
+     "line": 5,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-12",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.toml",
+     "line": 7,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-13",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.toml",
+     "line": 9,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-14",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.toml",
+     "line": 11,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-15",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.toml",
+     "line": 13,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-16",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.toml",
+     "line": 15,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-17",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.toml",
+     "line": 17,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-18",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.toml",
+     "line": 19,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-19",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.toml",
+     "line": 21,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-20",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.toml",
+     "line": 23,
+     "rule": "aws-access-token",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-21",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.properties",
+     "line": 5,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-22",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.properties",
+     "line": 7,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-23",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.properties",
+     "line": 9,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-24",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.properties",
+     "line": 11,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-25",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.properties",
+     "line": 13,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-26",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.properties",
+     "line": 15,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-27",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.properties",
+     "line": 17,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-28",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.properties",
+     "line": 19,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-29",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.properties",
+     "line": 21,
+     "rule": "testable-password-assignment",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-SEC-30",
+     "issue": "Fake password, secret or access key",
+     "file": "config/planted_secrets.properties",
+     "line": 23,
+     "rule": "aws-access-token",
+     "severity": "secret"
+    }
+   ]
+  },
+  {
+   "code": "HIS",
+   "name": "Secrets only in the git history",
+   "planted": 15,
+   "tool": "trufflehog",
+   "also_reported_by": [
+    "gitleaks"
+   ],
+   "metric": "Historical secret count",
+   "issues": [
+    {
+     "id": "KF-HIS-01",
+     "issue": "Fake login that a later commit deleted",
+     "file": "config/legacy.env",
+     "line": 5,
+     "rule": "URI",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-HIS-02",
+     "issue": "Fake login that a later commit deleted",
+     "file": "config/legacy.env",
+     "line": 7,
+     "rule": "URI",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-HIS-03",
+     "issue": "Fake login that a later commit deleted",
+     "file": "config/legacy.env",
+     "line": 9,
+     "rule": "URI",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-HIS-04",
+     "issue": "Fake login that a later commit deleted",
+     "file": "config/legacy.env",
+     "line": 11,
+     "rule": "URI",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-HIS-05",
+     "issue": "Fake login that a later commit deleted",
+     "file": "config/legacy.env",
+     "line": 13,
+     "rule": "URI",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-HIS-06",
+     "issue": "Fake login that a later commit deleted",
+     "file": "config/legacy.env",
+     "line": 15,
+     "rule": "URI",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-HIS-07",
+     "issue": "Fake login that a later commit deleted",
+     "file": "config/legacy.env",
+     "line": 17,
+     "rule": "URI",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-HIS-08",
+     "issue": "Fake login that a later commit deleted",
+     "file": "config/legacy.env",
+     "line": 19,
+     "rule": "URI",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-HIS-09",
+     "issue": "Fake login that a later commit deleted",
+     "file": "config/legacy.env",
+     "line": 21,
+     "rule": "URI",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-HIS-10",
+     "issue": "Fake login that a later commit deleted",
+     "file": "config/legacy.env",
+     "line": 23,
+     "rule": "URI",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-HIS-11",
+     "issue": "Fake login that a later commit deleted",
+     "file": "config/legacy.env",
+     "line": 25,
+     "rule": "URI",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-HIS-12",
+     "issue": "Fake login that a later commit deleted",
+     "file": "config/legacy.env",
+     "line": 27,
+     "rule": "URI",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-HIS-13",
+     "issue": "Fake login that a later commit deleted",
+     "file": "config/legacy.env",
+     "line": 29,
+     "rule": "URI",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-HIS-14",
+     "issue": "Fake login that a later commit deleted",
+     "file": "config/legacy.env",
+     "line": 31,
+     "rule": "URI",
+     "severity": "secret"
+    },
+    {
+     "id": "KF-HIS-15",
+     "issue": "Fake login that a later commit deleted",
+     "file": "config/legacy.env",
+     "line": 33,
+     "rule": "URI",
+     "severity": "secret"
+    }
+   ]
+  },
+  {
+   "code": "PII",
+   "name": "Personal data in the source code",
+   "planted": 30,
+   "tool": "presidio",
+   "also_reported_by": [],
+   "metric": "PII in codebase count",
+   "issues": [
+    {
+     "id": "KF-PII-01",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 9,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-02",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 13,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-03",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 17,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-04",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 21,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-05",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 25,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-06",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 29,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-07",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 33,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-08",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 37,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-09",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 41,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-10",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 45,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-11",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 49,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-12",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 53,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-13",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 57,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-14",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 61,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-15",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 65,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-16",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 69,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-17",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 73,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-18",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 77,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-19",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 81,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-20",
+     "issue": "E-mail address (reserved test domain)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 85,
+     "rule": "EMAIL_ADDRESS",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-21",
+     "issue": "Payment card number (published test number)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 89,
+     "rule": "CREDIT_CARD",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-22",
+     "issue": "Payment card number (published test number)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 93,
+     "rule": "CREDIT_CARD",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-23",
+     "issue": "Payment card number (published test number)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 97,
+     "rule": "CREDIT_CARD",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-24",
+     "issue": "Payment card number (published test number)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 101,
+     "rule": "CREDIT_CARD",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-25",
+     "issue": "Payment card number (published test number)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 105,
+     "rule": "CREDIT_CARD",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-26",
+     "issue": "Payment card number (published test number)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 109,
+     "rule": "CREDIT_CARD",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-27",
+     "issue": "Payment card number (published test number)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 113,
+     "rule": "CREDIT_CARD",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-28",
+     "issue": "Payment card number (published test number)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 117,
+     "rule": "CREDIT_CARD",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-29",
+     "issue": "Payment card number (published test number)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 121,
+     "rule": "CREDIT_CARD",
+     "severity": "pii"
+    },
+    {
+     "id": "KF-PII-30",
+     "issue": "Payment card number (published test number)",
+     "file": "src/scan_only/personal_data.cpp",
+     "line": 125,
+     "rule": "CREDIT_CARD",
+     "severity": "pii"
+    }
+   ]
+  },
+  {
+   "code": "LOG",
+   "name": "Personal data written to logs",
+   "planted": 30,
+   "tool": "semgrep-pii",
+   "also_reported_by": [],
+   "metric": "PII Log Statement Count",
+   "issues": [
+    {
+     "id": "KF-LOG-01",
+     "issue": "Field \"email\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 24,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-02",
+     "issue": "Field \"password\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 29,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-03",
+     "issue": "Field \"ssn\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 34,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-04",
+     "issue": "Field \"date_of_birth\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 39,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-05",
+     "issue": "Field \"student_id\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 44,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-06",
+     "issue": "Field \"tax_id\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 49,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-07",
+     "issue": "Field \"email\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 54,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-08",
+     "issue": "Field \"password\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 59,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-09",
+     "issue": "Field \"ssn\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 64,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-10",
+     "issue": "Field \"date_of_birth\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 69,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-11",
+     "issue": "Field \"student_id\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 74,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-12",
+     "issue": "Field \"tax_id\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 79,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-13",
+     "issue": "Field \"email\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 84,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-14",
+     "issue": "Field \"password\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 89,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-15",
+     "issue": "Field \"ssn\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 94,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-16",
+     "issue": "Field \"date_of_birth\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 99,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-17",
+     "issue": "Field \"student_id\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 104,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-18",
+     "issue": "Field \"tax_id\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 109,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-19",
+     "issue": "Field \"email\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 114,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-20",
+     "issue": "Field \"password\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 119,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-21",
+     "issue": "Field \"ssn\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 124,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-22",
+     "issue": "Field \"date_of_birth\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 129,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-23",
+     "issue": "Field \"student_id\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 134,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-24",
+     "issue": "Field \"tax_id\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 139,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-25",
+     "issue": "Field \"email\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 144,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-26",
+     "issue": "Field \"password\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 149,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-27",
+     "issue": "Field \"ssn\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 154,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-28",
+     "issue": "Field \"date_of_birth\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 159,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-29",
+     "issue": "Field \"student_id\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 164,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    },
+    {
+     "id": "KF-LOG-30",
+     "issue": "Field \"tax_id\" written to the log",
+     "file": "src/scan_only/personal_data_log.cpp",
+     "line": 169,
+     "rule": "pii-log-c-cpp-contact-auth-student",
+     "severity": "ERROR"
+    }
+   ]
+  },
+  {
+   "code": "BUG",
+   "name": "Memory and logic bugs",
+   "planted": 30,
+   "tool": "cppcheck",
+   "also_reported_by": [],
+   "metric": "Violation Density per KLOC",
+   "issues": [
+    {
+     "id": "KF-BUG-01",
+     "issue": "Read past the end of an array",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 10,
+     "rule": "arrayIndexOutOfBounds",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-02",
+     "issue": "Read past the end of an array",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 16,
+     "rule": "arrayIndexOutOfBounds",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-03",
+     "issue": "Read past the end of an array",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 22,
+     "rule": "arrayIndexOutOfBounds",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-04",
+     "issue": "Null pointer is dereferenced",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 28,
+     "rule": "nullPointer",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-05",
+     "issue": "Null pointer is dereferenced",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 34,
+     "rule": "nullPointer",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-06",
+     "issue": "Null pointer is dereferenced",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 40,
+     "rule": "nullPointer",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-07",
+     "issue": "Variable is read before it has a value",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 49,
+     "rule": "uninitvar",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-BUG-08",
+     "issue": "Variable is read before it has a value",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 58,
+     "rule": "uninitvar",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-BUG-09",
+     "issue": "Variable is read before it has a value",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 67,
+     "rule": "uninitvar",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-BUG-10",
+     "issue": "Memory is never released",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 73,
+     "rule": "memleak",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-11",
+     "issue": "Memory is never released",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 79,
+     "rule": "memleak",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-12",
+     "issue": "Memory is never released",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 85,
+     "rule": "memleak",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-13",
+     "issue": "Memory from new[] is released with delete",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 93,
+     "rule": "mismatchAllocDealloc",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-14",
+     "issue": "Memory from new[] is released with delete",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 102,
+     "rule": "mismatchAllocDealloc",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-15",
+     "issue": "Memory from new[] is released with delete",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 111,
+     "rule": "mismatchAllocDealloc",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-16",
+     "issue": "Memory is released twice",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 120,
+     "rule": "doubleFree",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-17",
+     "issue": "Memory is released twice",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 129,
+     "rule": "doubleFree",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-18",
+     "issue": "Memory is released twice",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 138,
+     "rule": "doubleFree",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-19",
+     "issue": "Memory is read after it was released",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 146,
+     "rule": "deallocret",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-20",
+     "issue": "Memory is read after it was released",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 153,
+     "rule": "deallocret",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-21",
+     "issue": "Memory is read after it was released",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 160,
+     "rule": "deallocret",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-22",
+     "issue": "Division by zero",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 166,
+     "rule": "zerodiv",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-23",
+     "issue": "Division by zero",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 172,
+     "rule": "zerodiv",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-24",
+     "issue": "Division by zero",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 178,
+     "rule": "zerodiv",
+     "severity": "error"
+    },
+    {
+     "id": "KF-BUG-25",
+     "issue": "Pointer is used before it is checked for null",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 183,
+     "rule": "nullPointerRedundantCheck",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-BUG-26",
+     "issue": "Pointer is used before it is checked for null",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 192,
+     "rule": "nullPointerRedundantCheck",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-BUG-27",
+     "issue": "Pointer is used before it is checked for null",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 201,
+     "rule": "nullPointerRedundantCheck",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-BUG-28",
+     "issue": "Inner variable hides an outer variable",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 212,
+     "rule": "shadowVariable",
+     "severity": "style"
+    },
+    {
+     "id": "KF-BUG-29",
+     "issue": "Inner variable hides an outer variable",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 223,
+     "rule": "shadowVariable",
+     "severity": "style"
+    },
+    {
+     "id": "KF-BUG-30",
+     "issue": "Inner variable hides an outer variable",
+     "file": "src/scan_only/memory_bugs.cpp",
+     "line": 234,
+     "rule": "shadowVariable",
+     "severity": "style"
+    }
+   ]
+  },
+  {
+   "code": "SAW",
+   "name": "Static-analysis warnings",
+   "planted": 30,
+   "tool": "clang-tidy",
+   "also_reported_by": [],
+   "metric": "Violation Density per KLOC",
+   "issues": [
+    {
+     "id": "KF-SAW-01",
+     "issue": "Integer division used as a floating-point value",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 16,
+     "rule": "bugprone-integer-division",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-02",
+     "issue": "Integer division used as a floating-point value",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 21,
+     "rule": "bugprone-integer-division",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-03",
+     "issue": "Integer division used as a floating-point value",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 26,
+     "rule": "bugprone-integer-division",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-04",
+     "issue": "String is read after it was moved away",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 32,
+     "rule": "bugprone-use-after-move",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-05",
+     "issue": "String is read after it was moved away",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 38,
+     "rule": "bugprone-use-after-move",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-06",
+     "issue": "String is read after it was moved away",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 44,
+     "rule": "bugprone-use-after-move",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-07",
+     "issue": "Macro argument without parentheses",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 48,
+     "rule": "bugprone-macro-parentheses",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-08",
+     "issue": "Macro argument without parentheses",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 54,
+     "rule": "bugprone-macro-parentheses",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-09",
+     "issue": "Macro argument without parentheses",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 60,
+     "rule": "bugprone-macro-parentheses",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-10",
+     "issue": "Loop variable is too small for the limit",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 68,
+     "rule": "bugprone-too-small-loop-variable",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-11",
+     "issue": "Loop variable is too small for the limit",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 77,
+     "rule": "bugprone-too-small-loop-variable",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-12",
+     "issue": "Loop variable is too small for the limit",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 86,
+     "rule": "bugprone-too-small-loop-variable",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-13",
+     "issue": "Two parameters of the same type are easy to swap",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 93,
+     "rule": "bugprone-easily-swappable-parameters",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-14",
+     "issue": "Two parameters of the same type are easy to swap",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 99,
+     "rule": "bugprone-easily-swappable-parameters",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-15",
+     "issue": "Two parameters of the same type are easy to swap",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 105,
+     "rule": "bugprone-easily-swappable-parameters",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-16",
+     "issue": "Value is rounded the wrong way for negative numbers",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 112,
+     "rule": "bugprone-incorrect-roundings",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-17",
+     "issue": "Value is rounded the wrong way for negative numbers",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 117,
+     "rule": "bugprone-incorrect-roundings",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-18",
+     "issue": "Value is rounded the wrong way for negative numbers",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 122,
+     "rule": "bugprone-incorrect-roundings",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-19",
+     "issue": "Return value of a library call is ignored",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 127,
+     "rule": "cert-err33-c",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-20",
+     "issue": "Return value of a library call is ignored",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 132,
+     "rule": "cert-err33-c",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-21",
+     "issue": "Return value of a library call is ignored",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 137,
+     "rule": "cert-err33-c",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-22",
+     "issue": "Library function is not safe with threads",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 142,
+     "rule": "concurrency-mt-unsafe",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-23",
+     "issue": "Library function is not safe with threads",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 148,
+     "rule": "concurrency-mt-unsafe",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-24",
+     "issue": "Library function is not safe with threads",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 154,
+     "rule": "concurrency-mt-unsafe",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-25",
+     "issue": "Nesting makes the function hard to read",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 159,
+     "rule": "readability-function-cognitive-complexity",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-26",
+     "issue": "Nesting makes the function hard to read",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 178,
+     "rule": "readability-function-cognitive-complexity",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-27",
+     "issue": "Nesting makes the function hard to read",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 197,
+     "rule": "readability-function-cognitive-complexity",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-28",
+     "issue": "Signed character is widened to a number",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 217,
+     "rule": "bugprone-signed-char-misuse",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-29",
+     "issue": "Signed character is widened to a number",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 223,
+     "rule": "bugprone-signed-char-misuse",
+     "severity": "warning"
+    },
+    {
+     "id": "KF-SAW-30",
+     "issue": "Signed character is widened to a number",
+     "file": "src/planted/static_analysis.cpp",
+     "line": 229,
+     "rule": "bugprone-signed-char-misuse",
+     "severity": "warning"
+    }
+   ]
+  },
+  {
+   "code": "MIS",
+   "name": "MISRA C:2012 violations",
+   "planted": 30,
+   "tool": "cppcheck",
+   "also_reported_by": [],
+   "metric": "MISRA Compliance",
+   "issues": [
+    {
+     "id": "KF-MIS-01",
+     "issue": "Macro is defined but not used (rule 2.5)",
+     "file": "src/planted/misra_rules.c",
+     "line": 10,
+     "rule": "misra-c2012-2.5",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-02",
+     "issue": "Macro is defined but not used (rule 2.5)",
+     "file": "src/planted/misra_rules.c",
+     "line": 16,
+     "rule": "misra-c2012-2.5",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-03",
+     "issue": "Macro is defined but not used (rule 2.5)",
+     "file": "src/planted/misra_rules.c",
+     "line": 22,
+     "rule": "misra-c2012-2.5",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-04",
+     "issue": "More than one return statement (rule 15.5)",
+     "file": "src/planted/misra_rules.c",
+     "line": 29,
+     "rule": "misra-c2012-15.5",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-05",
+     "issue": "More than one return statement (rule 15.5)",
+     "file": "src/planted/misra_rules.c",
+     "line": 37,
+     "rule": "misra-c2012-15.5",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-06",
+     "issue": "More than one return statement (rule 15.5)",
+     "file": "src/planted/misra_rules.c",
+     "line": 45,
+     "rule": "misra-c2012-15.5",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-07",
+     "issue": "Condition is a number, not true or false (rule 14.4)",
+     "file": "src/planted/misra_rules.c",
+     "line": 53,
+     "rule": "misra-c2012-14.4",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-08",
+     "issue": "Condition is a number, not true or false (rule 14.4)",
+     "file": "src/planted/misra_rules.c",
+     "line": 62,
+     "rule": "misra-c2012-14.4",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-09",
+     "issue": "Condition is a number, not true or false (rule 14.4)",
+     "file": "src/planted/misra_rules.c",
+     "line": 71,
+     "rule": "misra-c2012-14.4",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-10",
+     "issue": "Signed and unsigned values are mixed (rule 10.4)",
+     "file": "src/planted/misra_rules.c",
+     "line": 80,
+     "rule": "misra-c2012-10.4",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-11",
+     "issue": "Signed and unsigned values are mixed (rule 10.4)",
+     "file": "src/planted/misra_rules.c",
+     "line": 86,
+     "rule": "misra-c2012-10.4",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-12",
+     "issue": "Signed and unsigned values are mixed (rule 10.4)",
+     "file": "src/planted/misra_rules.c",
+     "line": 92,
+     "rule": "misra-c2012-10.4",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-13",
+     "issue": "Return value of a function is ignored (rule 17.7)",
+     "file": "src/planted/misra_rules.c",
+     "line": 97,
+     "rule": "misra-c2012-17.7",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-14",
+     "issue": "Return value of a function is ignored (rule 17.7)",
+     "file": "src/planted/misra_rules.c",
+     "line": 103,
+     "rule": "misra-c2012-17.7",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-15",
+     "issue": "Return value of a function is ignored (rule 17.7)",
+     "file": "src/planted/misra_rules.c",
+     "line": 109,
+     "rule": "misra-c2012-17.7",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-16",
+     "issue": "goto statement (rule 15.1)",
+     "file": "src/planted/misra_rules.c",
+     "line": 117,
+     "rule": "misra-c2012-15.1",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-17",
+     "issue": "goto statement (rule 15.1)",
+     "file": "src/planted/misra_rules.c",
+     "line": 128,
+     "rule": "misra-c2012-15.1",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-18",
+     "issue": "goto statement (rule 15.1)",
+     "file": "src/planted/misra_rules.c",
+     "line": 139,
+     "rule": "misra-c2012-15.1",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-19",
+     "issue": "if body without braces (rule 15.6)",
+     "file": "src/planted/misra_rules.c",
+     "line": 149,
+     "rule": "misra-c2012-15.6",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-20",
+     "issue": "if body without braces (rule 15.6)",
+     "file": "src/planted/misra_rules.c",
+     "line": 157,
+     "rule": "misra-c2012-15.6",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-21",
+     "issue": "if body without braces (rule 15.6)",
+     "file": "src/planted/misra_rules.c",
+     "line": 165,
+     "rule": "misra-c2012-15.6",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-22",
+     "issue": "Pointer is moved with + (rule 18.4)",
+     "file": "src/planted/misra_rules.c",
+     "line": 174,
+     "rule": "misra-c2012-18.4",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-23",
+     "issue": "Pointer is moved with + (rule 18.4)",
+     "file": "src/planted/misra_rules.c",
+     "line": 181,
+     "rule": "misra-c2012-18.4",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-24",
+     "issue": "Pointer is moved with + (rule 18.4)",
+     "file": "src/planted/misra_rules.c",
+     "line": 188,
+     "rule": "misra-c2012-18.4",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-25",
+     "issue": "Operator order is not made clear (rule 12.1)",
+     "file": "src/planted/misra_rules.c",
+     "line": 193,
+     "rule": "misra-c2012-12.1",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-26",
+     "issue": "Operator order is not made clear (rule 12.1)",
+     "file": "src/planted/misra_rules.c",
+     "line": 198,
+     "rule": "misra-c2012-12.1",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-27",
+     "issue": "Operator order is not made clear (rule 12.1)",
+     "file": "src/planted/misra_rules.c",
+     "line": 203,
+     "rule": "misra-c2012-12.1",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-28",
+     "issue": "Octal constant (rule 7.1)",
+     "file": "src/planted/misra_rules.c",
+     "line": 208,
+     "rule": "misra-c2012-7.1",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-29",
+     "issue": "Octal constant (rule 7.1)",
+     "file": "src/planted/misra_rules.c",
+     "line": 213,
+     "rule": "misra-c2012-7.1",
+     "severity": "style"
+    },
+    {
+     "id": "KF-MIS-30",
+     "issue": "Function is visible outside this file, but no other C file uses it (rule 8.7)",
+     "file": "tests/call_c_code.c",
+     "line": 12,
+     "rule": "misra-c2012-8.7",
+     "severity": "style"
+    }
+   ]
+  },
+  {
+   "code": "DUP",
+   "name": "Duplicated code",
+   "planted": 30,
+   "tool": "jscpd-c_cpp",
+   "also_reported_by": [
+    "cpd"
+   ],
+   "metric": "Regression Focus Mapping; Structural Cleanliness Score",
+   "issues": [
+    {
+     "id": "KF-DUP-01",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_1.cpp",
+     "line": 8,
+     "rule": "clone of src/scan_only/duplicate_web_1.cpp:170, 16 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-02",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_1.cpp",
+     "line": 26,
+     "rule": "clone of src/scan_only/duplicate_web_1.cpp:152, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-03",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_1.cpp",
+     "line": 44,
+     "rule": "clone of src/scan_only/duplicate_web_1.cpp:134, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-04",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_1.cpp",
+     "line": 62,
+     "rule": "clone of src/scan_only/duplicate_web_1.cpp:116, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-05",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_1.cpp",
+     "line": 80,
+     "rule": "clone of src/scan_only/duplicate_web_1.cpp:98, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-06",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_1.cpp",
+     "line": 98,
+     "rule": "clone of src/scan_only/duplicate_web_1.cpp:80, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-07",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_1.cpp",
+     "line": 116,
+     "rule": "clone of src/scan_only/duplicate_web_1.cpp:62, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-08",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_1.cpp",
+     "line": 134,
+     "rule": "clone of src/scan_only/duplicate_web_1.cpp:44, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-09",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_1.cpp",
+     "line": 152,
+     "rule": "clone of src/scan_only/duplicate_web_1.cpp:26, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-10",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_1.cpp",
+     "line": 170,
+     "rule": "clone of src/scan_only/duplicate_web_1.cpp:8, 16 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-11",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_2.cpp",
+     "line": 8,
+     "rule": "clone of src/scan_only/duplicate_web_2.cpp:170, 16 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-12",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_2.cpp",
+     "line": 26,
+     "rule": "clone of src/scan_only/duplicate_web_2.cpp:152, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-13",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_2.cpp",
+     "line": 44,
+     "rule": "clone of src/scan_only/duplicate_web_2.cpp:134, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-14",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_2.cpp",
+     "line": 62,
+     "rule": "clone of src/scan_only/duplicate_web_2.cpp:116, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-15",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_2.cpp",
+     "line": 80,
+     "rule": "clone of src/scan_only/duplicate_web_2.cpp:98, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-16",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_2.cpp",
+     "line": 98,
+     "rule": "clone of src/scan_only/duplicate_web_2.cpp:80, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-17",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_2.cpp",
+     "line": 116,
+     "rule": "clone of src/scan_only/duplicate_web_2.cpp:62, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-18",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_2.cpp",
+     "line": 134,
+     "rule": "clone of src/scan_only/duplicate_web_2.cpp:44, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-19",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_2.cpp",
+     "line": 152,
+     "rule": "clone of src/scan_only/duplicate_web_2.cpp:26, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-20",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_2.cpp",
+     "line": 170,
+     "rule": "clone of src/scan_only/duplicate_web_2.cpp:8, 16 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-21",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_3.cpp",
+     "line": 8,
+     "rule": "clone of src/scan_only/duplicate_web_3.cpp:170, 16 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-22",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_3.cpp",
+     "line": 26,
+     "rule": "clone of src/scan_only/duplicate_web_3.cpp:152, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-23",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_3.cpp",
+     "line": 44,
+     "rule": "clone of src/scan_only/duplicate_web_3.cpp:134, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-24",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_3.cpp",
+     "line": 62,
+     "rule": "clone of src/scan_only/duplicate_web_3.cpp:116, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-25",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_3.cpp",
+     "line": 80,
+     "rule": "clone of src/scan_only/duplicate_web_3.cpp:98, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-26",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_3.cpp",
+     "line": 98,
+     "rule": "clone of src/scan_only/duplicate_web_3.cpp:80, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-27",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_3.cpp",
+     "line": 116,
+     "rule": "clone of src/scan_only/duplicate_web_3.cpp:62, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-28",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_3.cpp",
+     "line": 134,
+     "rule": "clone of src/scan_only/duplicate_web_3.cpp:44, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-29",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_3.cpp",
+     "line": 152,
+     "rule": "clone of src/scan_only/duplicate_web_3.cpp:26, 18 lines",
+     "severity": "clone"
+    },
+    {
+     "id": "KF-DUP-30",
+     "issue": "The same function body exists in two files",
+     "file": "src/scan_only/duplicate_store_3.cpp",
+     "line": 170,
+     "rule": "clone of src/scan_only/duplicate_web_3.cpp:8, 16 lines",
+     "severity": "clone"
+    }
+   ]
+  },
+  {
+   "code": "CPX",
+   "name": "Functions that are too complex",
+   "planted": 30,
+   "tool": "lizard",
+   "also_reported_by": [],
+   "metric": "Human Cognitive Load; Technical Debt Impact",
+   "issues": [
+    {
+     "id": "KF-CPX-01",
+     "issue": "Cyclomatic complexity 13 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 8,
+     "rule": "kf::classify_invoice CCN=13",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-02",
+     "issue": "Cyclomatic complexity 14 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 50,
+     "rule": "kf::classify_order CCN=14",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-03",
+     "issue": "Cyclomatic complexity 15 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 95,
+     "rule": "kf::classify_sensor CCN=15",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-04",
+     "issue": "Cyclomatic complexity 16 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 143,
+     "rule": "kf::classify_battery CCN=16",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-05",
+     "issue": "Cyclomatic complexity 13 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 194,
+     "rule": "kf::classify_motor CCN=13",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-06",
+     "issue": "Cyclomatic complexity 14 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 236,
+     "rule": "kf::classify_valve CCN=14",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-07",
+     "issue": "Cyclomatic complexity 15 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 281,
+     "rule": "kf::classify_parcel CCN=15",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-08",
+     "issue": "Cyclomatic complexity 16 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 329,
+     "rule": "kf::classify_ticket CCN=16",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-09",
+     "issue": "Cyclomatic complexity 13 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 380,
+     "rule": "kf::classify_route CCN=13",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-10",
+     "issue": "Cyclomatic complexity 14 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 422,
+     "rule": "kf::classify_meter CCN=14",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-11",
+     "issue": "Cyclomatic complexity 15 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 467,
+     "rule": "kf::classify_boiler CCN=15",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-12",
+     "issue": "Cyclomatic complexity 16 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 515,
+     "rule": "kf::classify_camera CCN=16",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-13",
+     "issue": "Cyclomatic complexity 13 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 566,
+     "rule": "kf::classify_printer CCN=13",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-14",
+     "issue": "Cyclomatic complexity 14 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 608,
+     "rule": "kf::classify_scanner CCN=14",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-15",
+     "issue": "Cyclomatic complexity 15 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 653,
+     "rule": "kf::classify_antenna CCN=15",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-16",
+     "issue": "Cyclomatic complexity 16 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 701,
+     "rule": "kf::classify_payroll CCN=16",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-17",
+     "issue": "Cyclomatic complexity 13 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 752,
+     "rule": "kf::classify_voucher CCN=13",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-18",
+     "issue": "Cyclomatic complexity 14 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 794,
+     "rule": "kf::classify_booking CCN=14",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-19",
+     "issue": "Cyclomatic complexity 15 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 839,
+     "rule": "kf::classify_shelf CCN=15",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-20",
+     "issue": "Cyclomatic complexity 16 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 887,
+     "rule": "kf::classify_crane CCN=16",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-21",
+     "issue": "Cyclomatic complexity 13 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 938,
+     "rule": "kf::classify_pump CCN=13",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-22",
+     "issue": "Cyclomatic complexity 14 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 980,
+     "rule": "kf::classify_turbine CCN=14",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-23",
+     "issue": "Cyclomatic complexity 15 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 1025,
+     "rule": "kf::classify_freezer CCN=15",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-24",
+     "issue": "Cyclomatic complexity 16 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 1073,
+     "rule": "kf::classify_elevator CCN=16",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-25",
+     "issue": "Cyclomatic complexity 13 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 1124,
+     "rule": "kf::classify_conveyor CCN=13",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-26",
+     "issue": "Cyclomatic complexity 14 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 1166,
+     "rule": "kf::classify_barrier CCN=14",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-27",
+     "issue": "Cyclomatic complexity 15 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 1211,
+     "rule": "kf::classify_locker CCN=15",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-28",
+     "issue": "Cyclomatic complexity 16 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 1259,
+     "rule": "kf::classify_beacon CCN=16",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-29",
+     "issue": "Cyclomatic complexity 13 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 1310,
+     "rule": "kf::classify_tractor CCN=13",
+     "severity": "complexity"
+    },
+    {
+     "id": "KF-CPX-30",
+     "issue": "Cyclomatic complexity 14 (limit 10)",
+     "file": "src/scan_only/complex_functions.cpp",
+     "line": 1352,
+     "rule": "kf::classify_harbour CCN=14",
+     "severity": "complexity"
+    }
+   ]
+  },
+  {
+   "code": "DED",
+   "name": "Stored values that nothing reads",
+   "planted": 30,
+   "tool": "def-use",
+   "also_reported_by": [],
+   "metric": "Dead Data Identification",
+   "issues": [
+    {
+     "id": "KF-DED-01",
+     "issue": "The first value of invoice_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 11,
+     "rule": "definition without a use in dead_invoice",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-02",
+     "issue": "The first value of order_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 18,
+     "rule": "definition without a use in dead_order",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-03",
+     "issue": "The first value of sensor_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 25,
+     "rule": "definition without a use in dead_sensor",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-04",
+     "issue": "The first value of battery_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 32,
+     "rule": "definition without a use in dead_battery",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-05",
+     "issue": "The first value of motor_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 39,
+     "rule": "definition without a use in dead_motor",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-06",
+     "issue": "The first value of valve_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 46,
+     "rule": "definition without a use in dead_valve",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-07",
+     "issue": "The first value of parcel_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 53,
+     "rule": "definition without a use in dead_parcel",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-08",
+     "issue": "The first value of ticket_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 60,
+     "rule": "definition without a use in dead_ticket",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-09",
+     "issue": "The first value of route_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 67,
+     "rule": "definition without a use in dead_route",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-10",
+     "issue": "The first value of meter_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 74,
+     "rule": "definition without a use in dead_meter",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-11",
+     "issue": "The first value of boiler_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 81,
+     "rule": "definition without a use in dead_boiler",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-12",
+     "issue": "The first value of camera_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 88,
+     "rule": "definition without a use in dead_camera",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-13",
+     "issue": "The first value of printer_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 95,
+     "rule": "definition without a use in dead_printer",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-14",
+     "issue": "The first value of scanner_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 102,
+     "rule": "definition without a use in dead_scanner",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-15",
+     "issue": "The first value of antenna_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 109,
+     "rule": "definition without a use in dead_antenna",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-16",
+     "issue": "The first value of payroll_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 116,
+     "rule": "definition without a use in dead_payroll",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-17",
+     "issue": "The first value of voucher_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 123,
+     "rule": "definition without a use in dead_voucher",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-18",
+     "issue": "The first value of booking_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 130,
+     "rule": "definition without a use in dead_booking",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-19",
+     "issue": "The first value of shelf_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 137,
+     "rule": "definition without a use in dead_shelf",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-20",
+     "issue": "The first value of crane_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 144,
+     "rule": "definition without a use in dead_crane",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-21",
+     "issue": "The first value of pump_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 151,
+     "rule": "definition without a use in dead_pump",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-22",
+     "issue": "The first value of turbine_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 158,
+     "rule": "definition without a use in dead_turbine",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-23",
+     "issue": "The first value of freezer_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 165,
+     "rule": "definition without a use in dead_freezer",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-24",
+     "issue": "The first value of elevator_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 172,
+     "rule": "definition without a use in dead_elevator",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-25",
+     "issue": "The first value of conveyor_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 179,
+     "rule": "definition without a use in dead_conveyor",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-26",
+     "issue": "The first value of barrier_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 186,
+     "rule": "definition without a use in dead_barrier",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-27",
+     "issue": "The first value of locker_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 193,
+     "rule": "definition without a use in dead_locker",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-28",
+     "issue": "The first value of beacon_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 200,
+     "rule": "definition without a use in dead_beacon",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-29",
+     "issue": "The first value of tractor_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 207,
+     "rule": "definition without a use in dead_tractor",
+     "severity": "info"
+    },
+    {
+     "id": "KF-DED-30",
+     "issue": "The first value of harbour_sum is never read",
+     "file": "src/planted/dead_data.cpp",
+     "line": 214,
+     "rule": "definition without a use in dead_harbour",
+     "severity": "info"
+    }
+   ]
+  },
+  {
+   "code": "INC",
+   "name": "Unused included headers",
+   "planted": 30,
+   "tool": "iwyu",
+   "also_reported_by": [
+    "clang-tidy"
+   ],
+   "metric": "Resource Waste Identification",
+   "issues": [
+    {
+     "id": "KF-INC-01",
+     "issue": "<array> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 8,
+     "rule": "remove #include <array>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-02",
+     "issue": "<bitset> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 10,
+     "rule": "remove #include <bitset>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-03",
+     "issue": "<unordered_map> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 12,
+     "rule": "remove #include <unordered_map>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-04",
+     "issue": "<complex> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 14,
+     "rule": "remove #include <complex>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-05",
+     "issue": "<deque> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 16,
+     "rule": "remove #include <deque>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-06",
+     "issue": "<forward_list> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 18,
+     "rule": "remove #include <forward_list>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-07",
+     "issue": "<iomanip> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 20,
+     "rule": "remove #include <iomanip>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-08",
+     "issue": "<list> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 22,
+     "rule": "remove #include <list>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-09",
+     "issue": "<map> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 24,
+     "rule": "remove #include <map>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-10",
+     "issue": "<numeric> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 26,
+     "rule": "remove #include <numeric>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-11",
+     "issue": "<queue> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 28,
+     "rule": "remove #include <queue>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-12",
+     "issue": "<random> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 30,
+     "rule": "remove #include <random>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-13",
+     "issue": "<set> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 32,
+     "rule": "remove #include <set>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-14",
+     "issue": "<stack> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 34,
+     "rule": "remove #include <stack>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-15",
+     "issue": "<valarray> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 36,
+     "rule": "remove #include <valarray>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-16",
+     "issue": "<algorithm> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 38,
+     "rule": "remove #include <algorithm>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-17",
+     "issue": "<chrono> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 40,
+     "rule": "remove #include <chrono>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-18",
+     "issue": "<functional> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 42,
+     "rule": "remove #include <functional>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-19",
+     "issue": "<iterator> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 44,
+     "rule": "remove #include <iterator>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-20",
+     "issue": "<limits> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 46,
+     "rule": "remove #include <limits>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-21",
+     "issue": "<memory> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 48,
+     "rule": "remove #include <memory>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-22",
+     "issue": "<atomic> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 50,
+     "rule": "remove #include <atomic>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-23",
+     "issue": "<optional> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 52,
+     "rule": "remove #include <optional>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-24",
+     "issue": "<tuple> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 54,
+     "rule": "remove #include <tuple>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-25",
+     "issue": "<type_traits> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 56,
+     "rule": "remove #include <type_traits>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-26",
+     "issue": "<typeindex> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 58,
+     "rule": "remove #include <typeindex>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-27",
+     "issue": "<unordered_set> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 60,
+     "rule": "remove #include <unordered_set>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-28",
+     "issue": "<variant> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 62,
+     "rule": "remove #include <variant>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-29",
+     "issue": "<ratio> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 64,
+     "rule": "remove #include <ratio>",
+     "severity": "unneeded"
+    },
+    {
+     "id": "KF-INC-30",
+     "issue": "<any> is not used",
+     "file": "src/planted/unneeded_includes.cpp",
+     "line": 66,
+     "rule": "remove #include <any>",
+     "severity": "unneeded"
+    }
+   ]
+  },
+  {
+   "code": "FMT",
+   "name": "Files that break the code format",
+   "planted": 30,
+   "tool": "clang-format",
+   "also_reported_by": [],
+   "metric": "",
+   "issues": [
+    {
+     "id": "KF-FMT-01",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/invoice.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-02",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/order.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-03",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/sensor.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-04",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/battery.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-05",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/motor.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-06",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/valve.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-07",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/parcel.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-08",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/ticket.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-09",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/route.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-10",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/meter.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-11",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/boiler.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-12",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/camera.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-13",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/printer.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-14",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/scanner.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-15",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/antenna.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-16",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/payroll.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-17",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/voucher.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-18",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/booking.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-19",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/shelf.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-20",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/crane.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-21",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/pump.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-22",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/turbine.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-23",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/freezer.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-24",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/elevator.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-25",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/conveyor.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-26",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/barrier.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-27",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/locker.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-28",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/beacon.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-29",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/tractor.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    },
+    {
+     "id": "KF-FMT-30",
+     "issue": "File ignores the .clang-format rules",
+     "file": "src/scan_only/bad_format/harbour.cpp",
+     "line": null,
+     "rule": "formatting differs",
+     "severity": "style"
+    }
+   ]
+  },
+  {
+   "code": "LIC",
+   "name": "Files without a licence",
+   "planted": 30,
+   "tool": "reuse",
+   "also_reported_by": [],
+   "metric": "Legal Risk Validation",
+   "issues": [
+    {
+     "id": "KF-LIC-01",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/invoice.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-02",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/order.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-03",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/sensor.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-04",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/battery.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-05",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/motor.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-06",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/valve.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-07",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/parcel.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-08",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/ticket.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-09",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/route.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-10",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/meter.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-11",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/boiler.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-12",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/camera.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-13",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/printer.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-14",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/scanner.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-15",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/antenna.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-16",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/payroll.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-17",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/voucher.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-18",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/booking.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-19",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/shelf.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-20",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/crane.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-21",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/pump.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-22",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/turbine.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-23",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/freezer.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-24",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/elevator.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-25",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/conveyor.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-26",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/barrier.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-27",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/locker.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-28",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/beacon.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-29",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/tractor.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    },
+    {
+     "id": "KF-LIC-30",
+     "issue": "File names no licence",
+     "file": "src/scan_only/no_licence/harbour.cpp",
+     "line": null,
+     "rule": "missing_licensing_info",
+     "severity": "non-compliant"
+    }
+   ]
+  },
+  {
+   "code": "DEP",
+   "name": "Dependencies to list",
+   "planted": 15,
+   "tool": "cdxgen",
+   "also_reported_by": [],
+   "metric": "",
+   "issues": [
+    {
+     "id": "KF-DEP-01",
+     "issue": "Dependency must be in the bill of materials",
+     "file": "conanfile.txt",
+     "line": 5,
+     "rule": "pkg:conan/zlib@1.3.1",
+     "severity": ""
+    },
+    {
+     "id": "KF-DEP-02",
+     "issue": "Dependency must be in the bill of materials",
+     "file": "conanfile.txt",
+     "line": 6,
+     "rule": "pkg:conan/fmt@11.0.2",
+     "severity": ""
+    },
+    {
+     "id": "KF-DEP-03",
+     "issue": "Dependency must be in the bill of materials",
+     "file": "conanfile.txt",
+     "line": 7,
+     "rule": "pkg:conan/bzip2@1.0.8",
+     "severity": ""
+    },
+    {
+     "id": "KF-DEP-04",
+     "issue": "Dependency must be in the bill of materials",
+     "file": "conanfile.txt",
+     "line": 8,
+     "rule": "pkg:conan/lz4@1.10.0",
+     "severity": ""
+    },
+    {
+     "id": "KF-DEP-05",
+     "issue": "Dependency must be in the bill of materials",
+     "file": "conanfile.txt",
+     "line": 9,
+     "rule": "pkg:conan/xz_utils@5.4.5",
+     "severity": ""
+    },
+    {
+     "id": "KF-DEP-06",
+     "issue": "Dependency must be in the bill of materials",
+     "file": "conanfile.txt",
+     "line": 10,
+     "rule": "pkg:conan/zstd@1.5.5",
+     "severity": ""
+    },
+    {
+     "id": "KF-DEP-07",
+     "issue": "Dependency must be in the bill of materials",
+     "file": "conanfile.txt",
+     "line": 11,
+     "rule": "pkg:conan/spdlog@1.14.1",
+     "severity": ""
+    },
+    {
+     "id": "KF-DEP-08",
+     "issue": "Dependency must be in the bill of materials",
+     "file": "conanfile.txt",
+     "line": 12,
+     "rule": "pkg:conan/pugixml@1.14",
+     "severity": ""
+    },
+    {
+     "id": "KF-DEP-09",
+     "issue": "Dependency must be in the bill of materials",
+     "file": "conanfile.txt",
+     "line": 13,
+     "rule": "pkg:conan/tinyxml2@10.0.0",
+     "severity": ""
+    },
+    {
+     "id": "KF-DEP-10",
+     "issue": "Dependency must be in the bill of materials",
+     "file": "conanfile.txt",
+     "line": 14,
+     "rule": "pkg:conan/cjson@1.7.18",
+     "severity": ""
+    },
+    {
+     "id": "KF-DEP-11",
+     "issue": "Dependency must be in the bill of materials",
+     "file": "conanfile.txt",
+     "line": 15,
+     "rule": "pkg:conan/expat@2.6.2",
+     "severity": ""
+    },
+    {
+     "id": "KF-DEP-12",
+     "issue": "Dependency must be in the bill of materials",
+     "file": "conanfile.txt",
+     "line": 16,
+     "rule": "pkg:conan/libpng@1.6.43",
+     "severity": ""
+    },
+    {
+     "id": "KF-DEP-13",
+     "issue": "Dependency must be in the bill of materials",
+     "file": "conanfile.txt",
+     "line": 17,
+     "rule": "pkg:conan/sqlite3@3.46.0",
+     "severity": ""
+    },
+    {
+     "id": "KF-DEP-14",
+     "issue": "Dependency must be in the bill of materials",
+     "file": "conanfile.txt",
+     "line": 18,
+     "rule": "pkg:conan/yaml-cpp@0.8.0",
+     "severity": ""
+    },
+    {
+     "id": "KF-DEP-15",
+     "issue": "Dependency must be in the bill of materials",
+     "file": "conanfile.txt",
+     "line": 19,
+     "rule": "pkg:conan/catch2@3.6.0",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "TFL",
+   "name": "Failing unit tests",
+   "planted": 15,
+   "tool": "host-tests",
+   "also_reported_by": [],
+   "metric": "",
+   "issues": [
+    {
+     "id": "KF-TFL-01",
+     "issue": "Unit test with a wrong expected value",
+     "file": "tests/CMakeLists.txt",
+     "line": null,
+     "rule": "test KF-TFL-01 fails",
+     "severity": "fail"
+    },
+    {
+     "id": "KF-TFL-02",
+     "issue": "Unit test with a wrong expected value",
+     "file": "tests/CMakeLists.txt",
+     "line": null,
+     "rule": "test KF-TFL-02 fails",
+     "severity": "fail"
+    },
+    {
+     "id": "KF-TFL-03",
+     "issue": "Unit test with a wrong expected value",
+     "file": "tests/CMakeLists.txt",
+     "line": null,
+     "rule": "test KF-TFL-03 fails",
+     "severity": "fail"
+    },
+    {
+     "id": "KF-TFL-04",
+     "issue": "Unit test with a wrong expected value",
+     "file": "tests/CMakeLists.txt",
+     "line": null,
+     "rule": "test KF-TFL-04 fails",
+     "severity": "fail"
+    },
+    {
+     "id": "KF-TFL-05",
+     "issue": "Unit test with a wrong expected value",
+     "file": "tests/CMakeLists.txt",
+     "line": null,
+     "rule": "test KF-TFL-05 fails",
+     "severity": "fail"
+    },
+    {
+     "id": "KF-TFL-06",
+     "issue": "Unit test with a wrong expected value",
+     "file": "tests/CMakeLists.txt",
+     "line": null,
+     "rule": "test KF-TFL-06 fails",
+     "severity": "fail"
+    },
+    {
+     "id": "KF-TFL-07",
+     "issue": "Unit test with a wrong expected value",
+     "file": "tests/CMakeLists.txt",
+     "line": null,
+     "rule": "test KF-TFL-07 fails",
+     "severity": "fail"
+    },
+    {
+     "id": "KF-TFL-08",
+     "issue": "Unit test with a wrong expected value",
+     "file": "tests/CMakeLists.txt",
+     "line": null,
+     "rule": "test KF-TFL-08 fails",
+     "severity": "fail"
+    },
+    {
+     "id": "KF-TFL-09",
+     "issue": "Unit test with a wrong expected value",
+     "file": "tests/CMakeLists.txt",
+     "line": null,
+     "rule": "test KF-TFL-09 fails",
+     "severity": "fail"
+    },
+    {
+     "id": "KF-TFL-10",
+     "issue": "Unit test with a wrong expected value",
+     "file": "tests/CMakeLists.txt",
+     "line": null,
+     "rule": "test KF-TFL-10 fails",
+     "severity": "fail"
+    },
+    {
+     "id": "KF-TFL-11",
+     "issue": "Unit test with a wrong expected value",
+     "file": "tests/CMakeLists.txt",
+     "line": null,
+     "rule": "test KF-TFL-11 fails",
+     "severity": "fail"
+    },
+    {
+     "id": "KF-TFL-12",
+     "issue": "Unit test with a wrong expected value",
+     "file": "tests/CMakeLists.txt",
+     "line": null,
+     "rule": "test KF-TFL-12 fails",
+     "severity": "fail"
+    },
+    {
+     "id": "KF-TFL-13",
+     "issue": "Unit test with a wrong expected value",
+     "file": "tests/CMakeLists.txt",
+     "line": null,
+     "rule": "test KF-TFL-13 fails",
+     "severity": "fail"
+    },
+    {
+     "id": "KF-TFL-14",
+     "issue": "Unit test with a wrong expected value",
+     "file": "tests/CMakeLists.txt",
+     "line": null,
+     "rule": "test KF-TFL-14 fails",
+     "severity": "fail"
+    },
+    {
+     "id": "KF-TFL-15",
+     "issue": "Unit test with a wrong expected value",
+     "file": "tests/CMakeLists.txt",
+     "line": null,
+     "rule": "test KF-TFL-15 fails",
+     "severity": "fail"
+    }
+   ]
+  },
+  {
+   "code": "TST",
+   "name": "Limits that no test checks",
+   "planted": 30,
+   "tool": "mull",
+   "also_reported_by": [],
+   "metric": "Mutation Kill Rate %",
+   "issues": [
+    {
+     "id": "KF-TST-01",
+     "issue": "The limit of invoice is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 11,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-02",
+     "issue": "The limit of order is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 16,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-03",
+     "issue": "The limit of sensor is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 21,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-04",
+     "issue": "The limit of battery is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 26,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-05",
+     "issue": "The limit of motor is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 31,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-06",
+     "issue": "The limit of valve is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 36,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-07",
+     "issue": "The limit of parcel is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 41,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-08",
+     "issue": "The limit of ticket is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 46,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-09",
+     "issue": "The limit of route is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 51,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-10",
+     "issue": "The limit of meter is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 56,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-11",
+     "issue": "The limit of boiler is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 61,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-12",
+     "issue": "The limit of camera is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 66,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-13",
+     "issue": "The limit of printer is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 71,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-14",
+     "issue": "The limit of scanner is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 76,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-15",
+     "issue": "The limit of antenna is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 81,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-16",
+     "issue": "The limit of payroll is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 86,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-17",
+     "issue": "The limit of voucher is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 91,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-18",
+     "issue": "The limit of booking is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 96,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-19",
+     "issue": "The limit of shelf is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 101,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-20",
+     "issue": "The limit of crane is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 106,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-21",
+     "issue": "The limit of pump is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 111,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-22",
+     "issue": "The limit of turbine is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 116,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-23",
+     "issue": "The limit of freezer is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 121,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-24",
+     "issue": "The limit of elevator is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 126,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-25",
+     "issue": "The limit of conveyor is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 131,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-26",
+     "issue": "The limit of barrier is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 136,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-27",
+     "issue": "The limit of locker is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 141,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-28",
+     "issue": "The limit of beacon is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 146,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-29",
+     "issue": "The limit of tractor is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 151,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    },
+    {
+     "id": "KF-TST-30",
+     "issue": "The limit of harbour is not tested",
+     "file": "src/logic/weakly_tested.cpp",
+     "line": 156,
+     "rule": "cxx_gt_to_ge",
+     "severity": "Survived"
+    }
+   ]
+  },
+  {
+   "code": "COV",
+   "name": "Changed lines without a test",
+   "planted": 30,
+   "tool": "diff-cover",
+   "also_reported_by": [
+    "gcovr"
+   ],
+   "metric": "Fresh Logic Proofing; Statement Coverage %",
+   "issues": [
+    {
+     "id": "KF-COV-01",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 12,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-02",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 20,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-03",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 28,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-04",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 36,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-05",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 44,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-06",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 52,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-07",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 60,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-08",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 68,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-09",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 76,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-10",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 84,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-11",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 92,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-12",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 100,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-13",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 108,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-14",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 116,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-15",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 124,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-16",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 132,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-17",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 140,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-18",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 148,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-19",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 156,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-20",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 164,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-21",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 172,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-22",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 180,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-23",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 188,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-24",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 196,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-25",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 204,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-26",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 212,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-27",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 220,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-28",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 228,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-29",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 236,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    },
+    {
+     "id": "KF-COV-30",
+     "issue": "Changed line that no test runs",
+     "file": "src/logic/fresh.cpp",
+     "line": 244,
+     "rule": "changed line not covered",
+     "severity": "coverage"
+    }
+   ]
+  },
+  {
+   "code": "STK",
+   "name": "Large stack frames",
+   "planted": 15,
+   "tool": "stack-usage",
+   "also_reported_by": [],
+   "metric": "Stack Usage",
+   "issues": [
+    {
+     "id": "KF-STK-01",
+     "issue": "Stack frame of about 2048 bytes",
+     "file": "src/planted/large_stack_frames.cpp",
+     "line": 10,
+     "rule": "int kf::frame_invoice(int): 2048 bytes",
+     "severity": "static"
+    },
+    {
+     "id": "KF-STK-02",
+     "issue": "Stack frame of about 3072 bytes",
+     "file": "src/planted/large_stack_frames.cpp",
+     "line": 19,
+     "rule": "int kf::frame_order(int): 3072 bytes",
+     "severity": "static"
+    },
+    {
+     "id": "KF-STK-03",
+     "issue": "Stack frame of about 4096 bytes",
+     "file": "src/planted/large_stack_frames.cpp",
+     "line": 28,
+     "rule": "int kf::frame_sensor(int): 4096 bytes",
+     "severity": "static"
+    },
+    {
+     "id": "KF-STK-04",
+     "issue": "Stack frame of about 5120 bytes",
+     "file": "src/planted/large_stack_frames.cpp",
+     "line": 37,
+     "rule": "int kf::frame_battery(int): 5120 bytes",
+     "severity": "static"
+    },
+    {
+     "id": "KF-STK-05",
+     "issue": "Stack frame of about 6144 bytes",
+     "file": "src/planted/large_stack_frames.cpp",
+     "line": 46,
+     "rule": "int kf::frame_motor(int): 6144 bytes",
+     "severity": "static"
+    },
+    {
+     "id": "KF-STK-06",
+     "issue": "Stack frame of about 7168 bytes",
+     "file": "src/planted/large_stack_frames.cpp",
+     "line": 55,
+     "rule": "int kf::frame_valve(int): 7168 bytes",
+     "severity": "static"
+    },
+    {
+     "id": "KF-STK-07",
+     "issue": "Stack frame of about 8192 bytes",
+     "file": "src/planted/large_stack_frames.cpp",
+     "line": 64,
+     "rule": "int kf::frame_parcel(int): 8192 bytes",
+     "severity": "static"
+    },
+    {
+     "id": "KF-STK-08",
+     "issue": "Stack frame of about 9216 bytes",
+     "file": "src/planted/large_stack_frames.cpp",
+     "line": 73,
+     "rule": "int kf::frame_ticket(int): 9216 bytes",
+     "severity": "static"
+    },
+    {
+     "id": "KF-STK-09",
+     "issue": "Stack frame of about 10240 bytes",
+     "file": "src/planted/large_stack_frames.cpp",
+     "line": 82,
+     "rule": "int kf::frame_route(int): 10240 bytes",
+     "severity": "static"
+    },
+    {
+     "id": "KF-STK-10",
+     "issue": "Stack frame of about 11264 bytes",
+     "file": "src/planted/large_stack_frames.cpp",
+     "line": 91,
+     "rule": "int kf::frame_meter(int): 11264 bytes",
+     "severity": "static"
+    },
+    {
+     "id": "KF-STK-11",
+     "issue": "Stack frame of about 12288 bytes",
+     "file": "src/planted/large_stack_frames.cpp",
+     "line": 100,
+     "rule": "int kf::frame_boiler(int): 12288 bytes",
+     "severity": "static"
+    },
+    {
+     "id": "KF-STK-12",
+     "issue": "Stack frame of about 13312 bytes",
+     "file": "src/planted/large_stack_frames.cpp",
+     "line": 109,
+     "rule": "int kf::frame_camera(int): 13312 bytes",
+     "severity": "static"
+    },
+    {
+     "id": "KF-STK-13",
+     "issue": "Stack frame of about 14336 bytes",
+     "file": "src/planted/large_stack_frames.cpp",
+     "line": 118,
+     "rule": "int kf::frame_printer(int): 14336 bytes",
+     "severity": "static"
+    },
+    {
+     "id": "KF-STK-14",
+     "issue": "Stack frame of about 15360 bytes",
+     "file": "src/planted/large_stack_frames.cpp",
+     "line": 127,
+     "rule": "int kf::frame_scanner(int): 15360 bytes",
+     "severity": "static"
+    },
+    {
+     "id": "KF-STK-15",
+     "issue": "Stack frame of about 16384 bytes",
+     "file": "src/planted/large_stack_frames.cpp",
+     "line": 136,
+     "rule": "int kf::frame_antenna(int): 16384 bytes",
+     "severity": "static"
+    }
+   ]
+  },
+  {
+   "code": "CHG",
+   "name": "Files changed by a bug fix",
+   "planted": 15,
+   "tool": "git_churn",
+   "also_reported_by": [
+    "pydriller"
+   ],
+   "metric": "Fault Probability Modeling",
+   "issues": [
+    {
+     "id": "KF-CHG-01",
+     "issue": "File was changed by a bug-fix commit",
+     "file": "src/logic/history_invoice.cpp",
+     "line": null,
+     "rule": "changed by 1 bug-fix commit",
+     "severity": "history"
+    },
+    {
+     "id": "KF-CHG-02",
+     "issue": "File was changed by a bug-fix commit",
+     "file": "src/logic/history_order.cpp",
+     "line": null,
+     "rule": "changed by 1 bug-fix commit",
+     "severity": "history"
+    },
+    {
+     "id": "KF-CHG-03",
+     "issue": "File was changed by a bug-fix commit",
+     "file": "src/logic/history_sensor.cpp",
+     "line": null,
+     "rule": "changed by 1 bug-fix commit",
+     "severity": "history"
+    },
+    {
+     "id": "KF-CHG-04",
+     "issue": "File was changed by a bug-fix commit",
+     "file": "src/logic/history_battery.cpp",
+     "line": null,
+     "rule": "changed by 1 bug-fix commit",
+     "severity": "history"
+    },
+    {
+     "id": "KF-CHG-05",
+     "issue": "File was changed by a bug-fix commit",
+     "file": "src/logic/history_motor.cpp",
+     "line": null,
+     "rule": "changed by 1 bug-fix commit",
+     "severity": "history"
+    },
+    {
+     "id": "KF-CHG-06",
+     "issue": "File was changed by a bug-fix commit",
+     "file": "src/logic/history_valve.cpp",
+     "line": null,
+     "rule": "changed by 1 bug-fix commit",
+     "severity": "history"
+    },
+    {
+     "id": "KF-CHG-07",
+     "issue": "File was changed by a bug-fix commit",
+     "file": "src/logic/history_parcel.cpp",
+     "line": null,
+     "rule": "changed by 1 bug-fix commit",
+     "severity": "history"
+    },
+    {
+     "id": "KF-CHG-08",
+     "issue": "File was changed by a bug-fix commit",
+     "file": "src/logic/history_ticket.cpp",
+     "line": null,
+     "rule": "changed by 1 bug-fix commit",
+     "severity": "history"
+    },
+    {
+     "id": "KF-CHG-09",
+     "issue": "File was changed by a bug-fix commit",
+     "file": "src/logic/history_route.cpp",
+     "line": null,
+     "rule": "changed by 1 bug-fix commit",
+     "severity": "history"
+    },
+    {
+     "id": "KF-CHG-10",
+     "issue": "File was changed by a bug-fix commit",
+     "file": "src/logic/history_meter.cpp",
+     "line": null,
+     "rule": "changed by 1 bug-fix commit",
+     "severity": "history"
+    },
+    {
+     "id": "KF-CHG-11",
+     "issue": "File was changed by a bug-fix commit",
+     "file": "src/logic/history_boiler.cpp",
+     "line": null,
+     "rule": "changed by 1 bug-fix commit",
+     "severity": "history"
+    },
+    {
+     "id": "KF-CHG-12",
+     "issue": "File was changed by a bug-fix commit",
+     "file": "src/logic/history_camera.cpp",
+     "line": null,
+     "rule": "changed by 1 bug-fix commit",
+     "severity": "history"
+    },
+    {
+     "id": "KF-CHG-13",
+     "issue": "File was changed by a bug-fix commit",
+     "file": "src/logic/history_printer.cpp",
+     "line": null,
+     "rule": "changed by 1 bug-fix commit",
+     "severity": "history"
+    },
+    {
+     "id": "KF-CHG-14",
+     "issue": "File was changed by a bug-fix commit",
+     "file": "src/logic/history_scanner.cpp",
+     "line": null,
+     "rule": "changed by 1 bug-fix commit",
+     "severity": "history"
+    },
+    {
+     "id": "KF-CHG-15",
+     "issue": "File was changed by a bug-fix commit",
+     "file": "src/logic/history_antenna.cpp",
+     "line": null,
+     "rule": "changed by 1 bug-fix commit",
+     "severity": "history"
+    }
+   ]
+  },
+  {
+   "code": "NET",
+   "name": "Firewall ports open to the internet",
+   "planted": 15,
+   "tool": "checkov",
+   "also_reported_by": [
+    "tfsec",
+    "kics"
+   ],
+   "metric": "Open Firewall Rule Count (IaC)",
+   "issues": [
+    {
+     "id": "KF-NET-01",
+     "issue": "port 22 (SSH) is open to the whole internet",
+     "file": "infra/open_firewall.tf",
+     "line": 6,
+     "rule": "CKV_AWS_24",
+     "severity": "none"
+    },
+    {
+     "id": "KF-NET-02",
+     "issue": "port 3389 (remote desktop) is open to the whole internet",
+     "file": "infra/open_firewall.tf",
+     "line": 17,
+     "rule": "CKV_AWS_25",
+     "severity": "none"
+    },
+    {
+     "id": "KF-NET-03",
+     "issue": "port 80 (web) is open to the whole internet",
+     "file": "infra/open_firewall.tf",
+     "line": 28,
+     "rule": "CKV_AWS_260",
+     "severity": "none"
+    },
+    {
+     "id": "KF-NET-04",
+     "issue": "port 22 (SSH) is open to the whole internet",
+     "file": "infra/open_firewall.tf",
+     "line": 39,
+     "rule": "CKV_AWS_24",
+     "severity": "none"
+    },
+    {
+     "id": "KF-NET-05",
+     "issue": "port 3389 (remote desktop) is open to the whole internet",
+     "file": "infra/open_firewall.tf",
+     "line": 50,
+     "rule": "CKV_AWS_25",
+     "severity": "none"
+    },
+    {
+     "id": "KF-NET-06",
+     "issue": "port 80 (web) is open to the whole internet",
+     "file": "infra/open_firewall.tf",
+     "line": 61,
+     "rule": "CKV_AWS_260",
+     "severity": "none"
+    },
+    {
+     "id": "KF-NET-07",
+     "issue": "port 22 (SSH) is open to the whole internet",
+     "file": "infra/open_firewall.tf",
+     "line": 72,
+     "rule": "CKV_AWS_24",
+     "severity": "none"
+    },
+    {
+     "id": "KF-NET-08",
+     "issue": "port 3389 (remote desktop) is open to the whole internet",
+     "file": "infra/open_firewall.tf",
+     "line": 83,
+     "rule": "CKV_AWS_25",
+     "severity": "none"
+    },
+    {
+     "id": "KF-NET-09",
+     "issue": "port 80 (web) is open to the whole internet",
+     "file": "infra/open_firewall.tf",
+     "line": 94,
+     "rule": "CKV_AWS_260",
+     "severity": "none"
+    },
+    {
+     "id": "KF-NET-10",
+     "issue": "port 22 (SSH) is open to the whole internet",
+     "file": "infra/open_firewall.tf",
+     "line": 105,
+     "rule": "CKV_AWS_24",
+     "severity": "none"
+    },
+    {
+     "id": "KF-NET-11",
+     "issue": "port 3389 (remote desktop) is open to the whole internet",
+     "file": "infra/open_firewall.tf",
+     "line": 116,
+     "rule": "CKV_AWS_25",
+     "severity": "none"
+    },
+    {
+     "id": "KF-NET-12",
+     "issue": "port 80 (web) is open to the whole internet",
+     "file": "infra/open_firewall.tf",
+     "line": 127,
+     "rule": "CKV_AWS_260",
+     "severity": "none"
+    },
+    {
+     "id": "KF-NET-13",
+     "issue": "port 22 (SSH) is open to the whole internet",
+     "file": "infra/open_firewall.tf",
+     "line": 138,
+     "rule": "CKV_AWS_24",
+     "severity": "none"
+    },
+    {
+     "id": "KF-NET-14",
+     "issue": "port 3389 (remote desktop) is open to the whole internet",
+     "file": "infra/open_firewall.tf",
+     "line": 149,
+     "rule": "CKV_AWS_25",
+     "severity": "none"
+    },
+    {
+     "id": "KF-NET-15",
+     "issue": "port 80 (web) is open to the whole internet",
+     "file": "infra/open_firewall.tf",
+     "line": 160,
+     "rule": "CKV_AWS_260",
+     "severity": "none"
+    }
+   ]
+  },
+  {
+   "code": "ENC",
+   "name": "Storage without encryption",
+   "planted": 15,
+   "tool": "checkov",
+   "also_reported_by": [
+    "tfsec",
+    "kics"
+   ],
+   "metric": "Unencrypted Storage Count (IaC)",
+   "issues": [
+    {
+     "id": "KF-ENC-01",
+     "issue": "the volume is not encrypted",
+     "file": "infra/unencrypted_storage.tf",
+     "line": 6,
+     "rule": "CKV_AWS_3",
+     "severity": "none"
+    },
+    {
+     "id": "KF-ENC-02",
+     "issue": "the volume is not encrypted",
+     "file": "infra/unencrypted_storage.tf",
+     "line": 20,
+     "rule": "CKV_AWS_3",
+     "severity": "none"
+    },
+    {
+     "id": "KF-ENC-03",
+     "issue": "the volume is not encrypted",
+     "file": "infra/unencrypted_storage.tf",
+     "line": 34,
+     "rule": "CKV_AWS_3",
+     "severity": "none"
+    },
+    {
+     "id": "KF-ENC-04",
+     "issue": "the volume is not encrypted",
+     "file": "infra/unencrypted_storage.tf",
+     "line": 48,
+     "rule": "CKV_AWS_3",
+     "severity": "none"
+    },
+    {
+     "id": "KF-ENC-05",
+     "issue": "the volume is not encrypted",
+     "file": "infra/unencrypted_storage.tf",
+     "line": 62,
+     "rule": "CKV_AWS_3",
+     "severity": "none"
+    },
+    {
+     "id": "KF-ENC-06",
+     "issue": "the volume is not encrypted",
+     "file": "infra/unencrypted_storage.tf",
+     "line": 76,
+     "rule": "CKV_AWS_3",
+     "severity": "none"
+    },
+    {
+     "id": "KF-ENC-07",
+     "issue": "the volume is not encrypted",
+     "file": "infra/unencrypted_storage.tf",
+     "line": 90,
+     "rule": "CKV_AWS_3",
+     "severity": "none"
+    },
+    {
+     "id": "KF-ENC-08",
+     "issue": "the volume is not encrypted",
+     "file": "infra/unencrypted_storage.tf",
+     "line": 104,
+     "rule": "CKV_AWS_3",
+     "severity": "none"
+    },
+    {
+     "id": "KF-ENC-09",
+     "issue": "the volume is not encrypted",
+     "file": "infra/unencrypted_storage.tf",
+     "line": 118,
+     "rule": "CKV_AWS_3",
+     "severity": "none"
+    },
+    {
+     "id": "KF-ENC-10",
+     "issue": "the volume is not encrypted",
+     "file": "infra/unencrypted_storage.tf",
+     "line": 132,
+     "rule": "CKV_AWS_3",
+     "severity": "none"
+    },
+    {
+     "id": "KF-ENC-11",
+     "issue": "the volume is not encrypted",
+     "file": "infra/unencrypted_storage.tf",
+     "line": 146,
+     "rule": "CKV_AWS_3",
+     "severity": "none"
+    },
+    {
+     "id": "KF-ENC-12",
+     "issue": "the volume is not encrypted",
+     "file": "infra/unencrypted_storage.tf",
+     "line": 160,
+     "rule": "CKV_AWS_3",
+     "severity": "none"
+    },
+    {
+     "id": "KF-ENC-13",
+     "issue": "the volume is not encrypted",
+     "file": "infra/unencrypted_storage.tf",
+     "line": 174,
+     "rule": "CKV_AWS_3",
+     "severity": "none"
+    },
+    {
+     "id": "KF-ENC-14",
+     "issue": "the volume is not encrypted",
+     "file": "infra/unencrypted_storage.tf",
+     "line": 188,
+     "rule": "CKV_AWS_3",
+     "severity": "none"
+    },
+    {
+     "id": "KF-ENC-15",
+     "issue": "the volume is not encrypted",
+     "file": "infra/unencrypted_storage.tf",
+     "line": 202,
+     "rule": "CKV_AWS_3",
+     "severity": "none"
+    }
+   ]
+  },
+  {
+   "code": "PUB",
+   "name": "Storage open to the public",
+   "planted": 15,
+   "tool": "checkov",
+   "also_reported_by": [
+    "kics"
+   ],
+   "metric": "Public Storage Bucket Count (IaC)",
+   "issues": [
+    {
+     "id": "KF-PUB-01",
+     "issue": "new public ACLs are allowed",
+     "file": "infra/public_storage.tf",
+     "line": 6,
+     "rule": "CKV_AWS_53",
+     "severity": "none"
+    },
+    {
+     "id": "KF-PUB-02",
+     "issue": "public bucket policies are allowed",
+     "file": "infra/public_storage.tf",
+     "line": 15,
+     "rule": "CKV_AWS_54",
+     "severity": "none"
+    },
+    {
+     "id": "KF-PUB-03",
+     "issue": "public ACLs are not ignored",
+     "file": "infra/public_storage.tf",
+     "line": 24,
+     "rule": "CKV_AWS_55",
+     "severity": "none"
+    },
+    {
+     "id": "KF-PUB-04",
+     "issue": "public buckets are not restricted",
+     "file": "infra/public_storage.tf",
+     "line": 33,
+     "rule": "CKV_AWS_56",
+     "severity": "none"
+    },
+    {
+     "id": "KF-PUB-05",
+     "issue": "new public ACLs are allowed",
+     "file": "infra/public_storage.tf",
+     "line": 42,
+     "rule": "CKV_AWS_53",
+     "severity": "none"
+    },
+    {
+     "id": "KF-PUB-06",
+     "issue": "public bucket policies are allowed",
+     "file": "infra/public_storage.tf",
+     "line": 51,
+     "rule": "CKV_AWS_54",
+     "severity": "none"
+    },
+    {
+     "id": "KF-PUB-07",
+     "issue": "public ACLs are not ignored",
+     "file": "infra/public_storage.tf",
+     "line": 60,
+     "rule": "CKV_AWS_55",
+     "severity": "none"
+    },
+    {
+     "id": "KF-PUB-08",
+     "issue": "public buckets are not restricted",
+     "file": "infra/public_storage.tf",
+     "line": 69,
+     "rule": "CKV_AWS_56",
+     "severity": "none"
+    },
+    {
+     "id": "KF-PUB-09",
+     "issue": "new public ACLs are allowed",
+     "file": "infra/public_storage.tf",
+     "line": 78,
+     "rule": "CKV_AWS_53",
+     "severity": "none"
+    },
+    {
+     "id": "KF-PUB-10",
+     "issue": "public bucket policies are allowed",
+     "file": "infra/public_storage.tf",
+     "line": 87,
+     "rule": "CKV_AWS_54",
+     "severity": "none"
+    },
+    {
+     "id": "KF-PUB-11",
+     "issue": "public ACLs are not ignored",
+     "file": "infra/public_storage.tf",
+     "line": 96,
+     "rule": "CKV_AWS_55",
+     "severity": "none"
+    },
+    {
+     "id": "KF-PUB-12",
+     "issue": "public buckets are not restricted",
+     "file": "infra/public_storage.tf",
+     "line": 105,
+     "rule": "CKV_AWS_56",
+     "severity": "none"
+    },
+    {
+     "id": "KF-PUB-13",
+     "issue": "new public ACLs are allowed",
+     "file": "infra/public_storage.tf",
+     "line": 114,
+     "rule": "CKV_AWS_53",
+     "severity": "none"
+    },
+    {
+     "id": "KF-PUB-14",
+     "issue": "public bucket policies are allowed",
+     "file": "infra/public_storage.tf",
+     "line": 123,
+     "rule": "CKV_AWS_54",
+     "severity": "none"
+    },
+    {
+     "id": "KF-PUB-15",
+     "issue": "public ACLs are not ignored",
+     "file": "infra/public_storage.tf",
+     "line": 132,
+     "rule": "CKV_AWS_55",
+     "severity": "none"
+    }
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "tool": "flawfinder",
+   "version": "2.0.19",
+   "categories": [
+    "VUL"
+   ],
+   "reports": 30,
+   "confirmed_locally": true,
+   "remark": ""
+  },
+  {
+   "tool": "gitleaks",
+   "version": "8.18.2",
+   "categories": [
+    "SEC",
+    "HIS"
+   ],
+   "reports": 45,
+   "confirmed_locally": true,
+   "remark": "30 secrets in the current files. The scan of the git history finds the 15 deleted ones as well."
+  },
+  {
+   "tool": "detect-secrets",
+   "version": "1.5.0",
+   "categories": [
+    "SEC"
+   ],
+   "reports": 30,
+   "confirmed_locally": true,
+   "remark": "A Testable run can show 31: the tool also reads a file that Testable itself writes into .git (wb_history_window.json)."
+  },
+  {
+   "tool": "trufflehog",
+   "version": "3.95.3",
+   "categories": [
+    "HIS"
+   ],
+   "reports": 15,
+   "confirmed_locally": true,
+   "remark": "Reads the last 120 days of history."
+  },
+  {
+   "tool": "presidio",
+   "version": "2.2.354",
+   "categories": [
+    "PII"
+   ],
+   "reports": 30,
+   "confirmed_locally": true,
+   "remark": "The metric counts e-mail addresses and card numbers only. The raw report also has names and dates that the tool guesses in code; they do not count."
+  },
+  {
+   "tool": "semgrep-pii",
+   "version": "1.95.0",
+   "categories": [
+    "LOG"
+   ],
+   "reports": 30,
+   "confirmed_locally": true,
+   "remark": ""
+  },
+  {
+   "tool": "cppcheck",
+   "version": "2.17.1",
+   "categories": [
+    "BUG",
+    "MIS"
+   ],
+   "reports": 60,
+   "confirmed_locally": true,
+   "remark": "Two categories: 30 bugs and 30 MISRA violations."
+  },
+  {
+   "tool": "clang-tidy",
+   "version": "19.1.7",
+   "categories": [
+    "SAW",
+    "INC"
+   ],
+   "reports": 60,
+   "confirmed_locally": true,
+   "remark": "Two categories: 30 warnings and 30 unused headers. Testable uses its own check list, not a .clang-tidy file."
+  },
+  {
+   "tool": "jscpd-c_cpp",
+   "version": "5.4.1",
+   "categories": [
+    "DUP"
+   ],
+   "reports": 30,
+   "confirmed_locally": true,
+   "remark": ""
+  },
+  {
+   "tool": "cpd",
+   "version": "7.0.0 (PMD)",
+   "categories": [
+    "DUP"
+   ],
+   "reports": 30,
+   "confirmed_locally": true,
+   "remark": ""
+  },
+  {
+   "tool": "lizard",
+   "version": "1.26.1",
+   "categories": [
+    "CPX"
+   ],
+   "reports": 30,
+   "confirmed_locally": true,
+   "remark": ""
+  },
+  {
+   "tool": "def-use",
+   "version": "0.1.0 (libclang 19.1.7)",
+   "categories": [
+    "DED"
+   ],
+   "reports": 30,
+   "confirmed_locally": true,
+   "remark": ""
+  },
+  {
+   "tool": "iwyu",
+   "version": "0.23",
+   "categories": [
+    "INC"
+   ],
+   "reports": 30,
+   "confirmed_locally": true,
+   "remark": "clang-tidy reports the same 30 headers and feeds the metric."
+  },
+  {
+   "tool": "clang-format",
+   "version": "19.1.7",
+   "categories": [
+    "FMT"
+   ],
+   "reports": 30,
+   "confirmed_locally": true,
+   "remark": "No metric reads this tool."
+  },
+  {
+   "tool": "reuse",
+   "version": "5.0.2",
+   "categories": [
+    "LIC"
+   ],
+   "reports": 30,
+   "confirmed_locally": true,
+   "remark": ""
+  },
+  {
+   "tool": "cdxgen",
+   "version": "12.9.3",
+   "categories": [
+    "DEP"
+   ],
+   "reports": 15,
+   "confirmed_locally": true,
+   "remark": "It also lists source files and packages of its own image. Count only the Conan packages. No metric reads this tool."
+  },
+  {
+   "tool": "host-tests",
+   "version": "1.0.0",
+   "categories": [
+    "TFL"
+   ],
+   "reports": 15,
+   "confirmed_locally": true,
+   "remark": "19 tests run: 4 pass and 15 fail on purpose. No metric reads this tool."
+  },
+  {
+   "tool": "mull",
+   "version": "0.39.0 (LLVM 19.1.7)",
+   "categories": [
+    "TST"
+   ],
+   "reports": 30,
+   "confirmed_locally": true,
+   "remark": "142 changed versions of the code are tested: 112 are caught, 30 are not."
+  },
+  {
+   "tool": "diff-cover",
+   "version": "9.2.2",
+   "categories": [
+    "COV"
+   ],
+   "reports": 30,
+   "confirmed_locally": true,
+   "remark": "Holds while the last commit is compared with its parent, as on the first run of a branch."
+  },
+  {
+   "tool": "gcovr",
+   "version": "8.8",
+   "categories": [
+    "COV"
+   ],
+   "reports": 30,
+   "confirmed_locally": true,
+   "remark": "30 lines are not covered in the whole project."
+  },
+  {
+   "tool": "llvm-cov",
+   "version": "19.1.7",
+   "categories": [],
+   "reports": null,
+   "confirmed_locally": true,
+   "remark": "Second source for the coverage percentages. No separate issue count."
+  },
+  {
+   "tool": "stack-usage",
+   "version": "14.2.1 (arm-none-eabi-gcc)",
+   "categories": [
+    "STK"
+   ],
+   "reports": 15,
+   "confirmed_locally": true,
+   "remark": ""
+  },
+  {
+   "tool": "size",
+   "version": "2.43.1 (binutils)",
+   "categories": [],
+   "reports": null,
+   "confirmed_locally": true,
+   "remark": "Reports bytes, not issues."
+  },
+  {
+   "tool": "git_churn",
+   "version": "1.0.0",
+   "categories": [
+    "CHG"
+   ],
+   "reports": 15,
+   "confirmed_locally": true,
+   "remark": "The platform reads the last 120 days of history, so the count holds only while the commits are that new."
+  },
+  {
+   "tool": "pydriller",
+   "version": "2.12",
+   "categories": [
+    "CHG"
+   ],
+   "reports": 15,
+   "confirmed_locally": true,
+   "remark": "Reads the last 120 days of history. No metric reads this tool."
+  },
+  {
+   "tool": "checkov",
+   "version": "3.2.334",
+   "categories": [
+    "NET",
+    "ENC",
+    "PUB"
+   ],
+   "reports": 45,
+   "confirmed_locally": true,
+   "remark": "Three categories with 15 issues each."
+  },
+  {
+   "tool": "tfsec",
+   "version": "1.28.6",
+   "categories": [
+    "NET",
+    "ENC"
+   ],
+   "reports": 30,
+   "confirmed_locally": true,
+   "remark": "It has no rule for the public access block, so it reports 30 of the 45 Terraform issues. No metric reads this tool."
+  },
+  {
+   "tool": "kics",
+   "version": "2.1.3",
+   "categories": [
+    "NET",
+    "ENC",
+    "PUB"
+   ],
+   "reports": 45,
+   "confirmed_locally": true,
+   "remark": "No metric reads this tool."
+  },
+  {
+   "tool": "github-access-control",
+   "version": "",
+   "categories": [],
+   "reports": null,
+   "confirmed_locally": false,
+   "remark": "Checks the settings of the hosted repository. Nothing can be planted in files."
+  },
+  {
+   "tool": "github_branch_protection",
+   "version": "",
+   "categories": [],
+   "reports": null,
+   "confirmed_locally": false,
+   "remark": "Checks the settings of the hosted repository. Nothing can be planted in files."
+  }
+ ],
+ "measured_values": [
+  {
+   "name": "Statement coverage",
+   "tool": "gcovr",
+   "value": 96.5,
+   "unit": "%",
+   "basis": "829 of 859 lines"
+  },
+  {
+   "name": "Branch coverage",
+   "tool": "gcovr",
+   "value": 61.0,
+   "unit": "%",
+   "basis": "452 of 741 branches"
+  },
+  {
+   "name": "Condition coverage (MC/DC)",
+   "tool": "gcovr",
+   "value": 82.9,
+   "unit": "%",
+   "basis": "194 of 234 conditions"
+  },
+  {
+   "name": "Coverage of changed lines",
+   "tool": "diff-cover",
+   "value": 80.4,
+   "unit": "%",
+   "basis": "123 of 153 lines"
+  },
+  {
+   "name": "Mutation kill rate",
+   "tool": "mull",
+   "value": 78.9,
+   "unit": "%",
+   "basis": "112 of 142 mutants"
+  },
+  {
+   "name": "Largest stack frame",
+   "tool": "stack-usage",
+   "value": 16384,
+   "unit": "bytes",
+   "basis": "KF-STK-15"
+  },
+  {
+   "name": "Code and RAM size",
+   "tool": "size",
+   "value": 14883,
+   "unit": "bytes",
+   "basis": "text 9763, data 1024, bss 4096"
+  }
+ ],
+ "planted_total": 570
+}
