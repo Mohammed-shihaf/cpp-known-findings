@@ -7,7 +7,7 @@
 namespace kf {
 
 int fixed_parcel(int parcel) {
-    return parcel + 7;
+    return parcel + 8;
 }
 
 } // namespace kf

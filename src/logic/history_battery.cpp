@@ -7,7 +7,7 @@
 namespace kf {
 
 int fixed_battery(int battery) {
-    return battery + 4;
+    return battery + 5;
 }
 
 } // namespace kf

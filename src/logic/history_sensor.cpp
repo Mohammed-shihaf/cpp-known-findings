@@ -7,7 +7,7 @@
 namespace kf {
 
 int fixed_sensor(int sensor) {
-    return sensor + 3;
+    return sensor + 4;
 }
 
 } // namespace kf

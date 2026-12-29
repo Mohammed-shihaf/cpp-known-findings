@@ -7,7 +7,7 @@
 namespace kf {
 
 int fixed_order(int order) {
-    return order + 2;
+    return order + 3;
 }
 
 } // namespace kf
