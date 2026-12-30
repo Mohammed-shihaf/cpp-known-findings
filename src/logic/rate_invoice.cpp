@@ -8,7 +8,7 @@
 namespace kf {
 
 int rate_invoice(int invoice) {
-    return invoice + 3;
+    return invoice + 7;
 }
 
 } // namespace kf
