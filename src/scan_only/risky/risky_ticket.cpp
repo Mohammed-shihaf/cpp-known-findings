@@ -6,27 +6,27 @@
 namespace kf {
 
 int risky_ticket(int ticket_load, int ticket_limit) {
-    int ticket_risk = 20;
+    int ticket_risk = 23;
     for (int ticket_row = 0; ticket_row < ticket_limit; ++ticket_row) {
-        if (ticket_load > 60) {
+        if (ticket_load > 61) {
             for (int ticket_cell = ticket_row; ticket_cell < ticket_load; ++ticket_cell) {
                 if (ticket_cell % 10 == 0) {
-                    if (ticket_risk < 724) {
+                    if (ticket_risk < 725) {
                         ticket_risk += ticket_cell * 11;
                     }
                 }
             }
         }
     }
-    while (ticket_risk > 444) {
+    while (ticket_risk > 455) {
         if (ticket_risk % 12 == 1) {
             for (int ticket_try = 0; ticket_try < 14; ++ticket_try) {
                 if (ticket_try == ticket_load) {
-                    ticket_risk -= ticket_limit * 6;
+                    ticket_risk -= ticket_limit * 7;
                 }
             }
         }
-        ticket_risk -= 13;
+        ticket_risk -= 14;
     }
     return ticket_risk;
 }

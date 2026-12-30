@@ -8,7 +8,7 @@
 namespace kf {
 
 int rate_ticket(int ticket) {
-    return ticket + 14;
+    return ticket + 15;
 }
 
 } // namespace kf
