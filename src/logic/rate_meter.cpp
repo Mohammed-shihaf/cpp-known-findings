@@ -8,7 +8,7 @@
 namespace kf {
 
 int rate_meter(int meter) {
-    return meter + 12;
+    return meter + 16;
 }
 
 } // namespace kf
