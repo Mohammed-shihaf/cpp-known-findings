@@ -6,27 +6,27 @@
 namespace kf {
 
 int risky_invoice(int invoice_load, int invoice_limit) {
-    int invoice_risk = 1;
+    int invoice_risk = 4;
     for (int invoice_row = 0; invoice_row < invoice_limit; ++invoice_row) {
-        if (invoice_load > 7) {
+        if (invoice_load > 8) {
             for (int invoice_cell = invoice_row; invoice_cell < invoice_load; ++invoice_cell) {
                 if (invoice_cell % 3 == 0) {
-                    if (invoice_risk < 90) {
+                    if (invoice_risk < 91) {
                         invoice_risk += invoice_cell * 4;
                     }
                 }
             }
         }
     }
-    while (invoice_risk > 50) {
+    while (invoice_risk > 61) {
         if (invoice_risk % 5 == 1) {
             for (int invoice_try = 0; invoice_try < 7; ++invoice_try) {
                 if (invoice_try == invoice_load) {
-                    invoice_risk -= invoice_limit * 2;
+                    invoice_risk -= invoice_limit * 3;
                 }
             }
         }
-        invoice_risk -= 2;
+        invoice_risk -= 3;
     }
     return invoice_risk;
 }
