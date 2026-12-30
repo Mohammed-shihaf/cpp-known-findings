@@ -8,7 +8,7 @@
 namespace kf {
 
 int rate_order(int order) {
-    return order + 8;
+    return order + 9;
 }
 
 } // namespace kf
