@@ -6,27 +6,27 @@
 namespace kf {
 
 int risky_motor(int motor_load, int motor_limit) {
-    int motor_risk = 8;
+    int motor_risk = 11;
     for (int motor_row = 0; motor_row < motor_limit; ++motor_row) {
-        if (motor_load > 36) {
+        if (motor_load > 37) {
             for (int motor_cell = motor_row; motor_cell < motor_load; ++motor_cell) {
                 if (motor_cell % 7 == 0) {
-                    if (motor_risk < 451) {
+                    if (motor_risk < 452) {
                         motor_risk += motor_cell * 8;
                     }
                 }
             }
         }
     }
-    while (motor_risk > 261) {
+    while (motor_risk > 272) {
         if (motor_risk % 9 == 1) {
             for (int motor_try = 0; motor_try < 11; ++motor_try) {
                 if (motor_try == motor_load) {
-                    motor_risk -= motor_limit * 3;
+                    motor_risk -= motor_limit * 4;
                 }
             }
         }
-        motor_risk -= 7;
+        motor_risk -= 8;
     }
     return motor_risk;
 }
