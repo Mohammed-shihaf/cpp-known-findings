@@ -8,7 +8,7 @@
 namespace kf {
 
 int rate_parcel(int parcel) {
-    return parcel + 9;
+    return parcel + 13;
 }
 
 } // namespace kf

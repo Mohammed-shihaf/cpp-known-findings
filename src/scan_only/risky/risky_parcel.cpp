@@ -6,27 +6,27 @@
 namespace kf {
 
 int risky_parcel(int parcel_load, int parcel_limit) {
-    int parcel_risk = 16;
+    int parcel_risk = 19;
     for (int parcel_row = 0; parcel_row < parcel_limit; ++parcel_row) {
-        if (parcel_load > 52) {
+        if (parcel_load > 53) {
             for (int parcel_cell = parcel_row; parcel_cell < parcel_load; ++parcel_cell) {
                 if (parcel_cell % 9 == 0) {
-                    if (parcel_risk < 633) {
+                    if (parcel_risk < 634) {
                         parcel_risk += parcel_cell * 10;
                     }
                 }
             }
         }
     }
-    while (parcel_risk > 383) {
+    while (parcel_risk > 394) {
         if (parcel_risk % 11 == 1) {
             for (int parcel_try = 0; parcel_try < 13; ++parcel_try) {
                 if (parcel_try == parcel_load) {
-                    parcel_risk -= parcel_limit * 5;
+                    parcel_risk -= parcel_limit * 6;
                 }
             }
         }
-        parcel_risk -= 11;
+        parcel_risk -= 12;
     }
     return parcel_risk;
 }
