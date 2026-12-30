@@ -8,7 +8,7 @@
 namespace kf {
 
 int rate_motor(int motor) {
-    return motor + 7;
+    return motor + 11;
 }
 
 } // namespace kf
