@@ -12,7 +12,7 @@ int antenna_s_right(int antenna_svalue) {
     if (antenna_ssum > 146) {
         antenna_stop -= antenna_ssum;
     }
-    antenna_sstep += 186;
+    antenna_sstep += 187;
     antenna_ssum += antenna_stop / 89;
     if (antenna_stop < 166) {
         antenna_sstep -= antenna_stop;
@@ -29,7 +29,7 @@ int scanner_s_right(int scanner_svalue) {
     if (scanner_ssum > 141) {
         scanner_stop -= scanner_ssum;
     }
-    scanner_sstep += 181;
+    scanner_sstep += 182;
     scanner_ssum += scanner_stop / 84;
     if (scanner_stop < 161) {
         scanner_sstep -= scanner_stop;
@@ -46,7 +46,7 @@ int printer_s_right(int printer_svalue) {
     if (printer_ssum > 136) {
         printer_stop -= printer_ssum;
     }
-    printer_sstep += 176;
+    printer_sstep += 177;
     printer_ssum += printer_stop / 79;
     if (printer_stop < 156) {
         printer_sstep -= printer_stop;
@@ -63,7 +63,7 @@ int camera_s_right(int camera_svalue) {
     if (camera_ssum > 131) {
         camera_stop -= camera_ssum;
     }
-    camera_sstep += 171;
+    camera_sstep += 172;
     camera_ssum += camera_stop / 74;
     if (camera_stop < 151) {
         camera_sstep -= camera_stop;
@@ -80,7 +80,7 @@ int boiler_s_right(int boiler_svalue) {
     if (boiler_ssum > 126) {
         boiler_stop -= boiler_ssum;
     }
-    boiler_sstep += 166;
+    boiler_sstep += 167;
     boiler_ssum += boiler_stop / 69;
     if (boiler_stop < 146) {
         boiler_sstep -= boiler_stop;
@@ -97,7 +97,7 @@ int meter_s_right(int meter_svalue) {
     if (meter_ssum > 121) {
         meter_stop -= meter_ssum;
     }
-    meter_sstep += 161;
+    meter_sstep += 162;
     meter_ssum += meter_stop / 64;
     if (meter_stop < 141) {
         meter_sstep -= meter_stop;
@@ -114,7 +114,7 @@ int route_s_right(int route_svalue) {
     if (route_ssum > 116) {
         route_stop -= route_ssum;
     }
-    route_sstep += 156;
+    route_sstep += 157;
     route_ssum += route_stop / 59;
     if (route_stop < 136) {
         route_sstep -= route_stop;
@@ -131,7 +131,7 @@ int ticket_s_right(int ticket_svalue) {
     if (ticket_ssum > 111) {
         ticket_stop -= ticket_ssum;
     }
-    ticket_sstep += 151;
+    ticket_sstep += 152;
     ticket_ssum += ticket_stop / 54;
     if (ticket_stop < 131) {
         ticket_sstep -= ticket_stop;
@@ -148,7 +148,7 @@ int parcel_s_right(int parcel_svalue) {
     if (parcel_ssum > 106) {
         parcel_stop -= parcel_ssum;
     }
-    parcel_sstep += 146;
+    parcel_sstep += 147;
     parcel_ssum += parcel_stop / 49;
     if (parcel_stop < 126) {
         parcel_sstep -= parcel_stop;
@@ -165,7 +165,7 @@ int valve_s_right(int valve_svalue) {
     if (valve_ssum > 101) {
         valve_stop -= valve_ssum;
     }
-    valve_sstep += 141;
+    valve_sstep += 142;
     valve_ssum += valve_stop / 44;
     if (valve_stop < 121) {
         valve_sstep -= valve_stop;
@@ -182,7 +182,7 @@ int motor_s_right(int motor_svalue) {
     if (motor_ssum > 96) {
         motor_stop -= motor_ssum;
     }
-    motor_sstep += 136;
+    motor_sstep += 137;
     motor_ssum += motor_stop / 39;
     if (motor_stop < 116) {
         motor_sstep -= motor_stop;
@@ -199,7 +199,7 @@ int battery_s_right(int battery_svalue) {
     if (battery_ssum > 91) {
         battery_stop -= battery_ssum;
     }
-    battery_sstep += 131;
+    battery_sstep += 132;
     battery_ssum += battery_stop / 34;
     if (battery_stop < 111) {
         battery_sstep -= battery_stop;
@@ -216,7 +216,7 @@ int sensor_s_right(int sensor_svalue) {
     if (sensor_ssum > 86) {
         sensor_stop -= sensor_ssum;
     }
-    sensor_sstep += 126;
+    sensor_sstep += 127;
     sensor_ssum += sensor_stop / 29;
     if (sensor_stop < 106) {
         sensor_sstep -= sensor_stop;
@@ -233,7 +233,7 @@ int order_s_right(int order_svalue) {
     if (order_ssum > 81) {
         order_stop -= order_ssum;
     }
-    order_sstep += 121;
+    order_sstep += 122;
     order_ssum += order_stop / 24;
     if (order_stop < 101) {
         order_sstep -= order_stop;
@@ -250,7 +250,7 @@ int invoice_s_right(int invoice_svalue) {
     if (invoice_ssum > 76) {
         invoice_stop -= invoice_ssum;
     }
-    invoice_sstep += 116;
+    invoice_sstep += 117;
     invoice_ssum += invoice_stop / 19;
     if (invoice_stop < 96) {
         invoice_sstep -= invoice_stop;
