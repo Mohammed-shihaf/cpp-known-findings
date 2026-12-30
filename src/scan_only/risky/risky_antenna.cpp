@@ -6,27 +6,27 @@
 namespace kf {
 
 int risky_antenna(int antenna_load, int antenna_limit) {
-    int antenna_risk = 21;
+    int antenna_risk = 24;
     for (int antenna_row = 0; antenna_row < antenna_limit; ++antenna_row) {
-        if (antenna_load > 107) {
+        if (antenna_load > 108) {
             for (int antenna_cell = antenna_row; antenna_cell < antenna_load; ++antenna_cell) {
                 if (antenna_cell % 17 == 0) {
-                    if (antenna_risk < 1352) {
+                    if (antenna_risk < 1353) {
                         antenna_risk += antenna_cell * 18;
                     }
                 }
             }
         }
     }
-    while (antenna_risk > 772) {
+    while (antenna_risk > 783) {
         if (antenna_risk % 19 == 1) {
             for (int antenna_try = 0; antenna_try < 21; ++antenna_try) {
                 if (antenna_try == antenna_load) {
-                    antenna_risk -= antenna_limit * 4;
+                    antenna_risk -= antenna_limit * 5;
                 }
             }
         }
-        antenna_risk -= 18;
+        antenna_risk -= 19;
     }
     return antenna_risk;
 }
