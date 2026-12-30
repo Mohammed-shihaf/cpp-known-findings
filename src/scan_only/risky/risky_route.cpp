@@ -6,27 +6,27 @@
 namespace kf {
 
 int risky_route(int route_load, int route_limit) {
-    int route_risk = 9;
+    int route_risk = 12;
     for (int route_row = 0; route_row < route_limit; ++route_row) {
-        if (route_load > 63) {
+        if (route_load > 64) {
             for (int route_cell = route_row; route_cell < route_load; ++route_cell) {
                 if (route_cell % 11 == 0) {
-                    if (route_risk < 810) {
+                    if (route_risk < 811) {
                         route_risk += route_cell * 12;
                     }
                 }
             }
         }
     }
-    while (route_risk > 450) {
+    while (route_risk > 461) {
         if (route_risk % 13 == 1) {
             for (int route_try = 0; route_try < 15; ++route_try) {
                 if (route_try == route_load) {
-                    route_risk -= route_limit * 2;
+                    route_risk -= route_limit * 3;
                 }
             }
         }
-        route_risk -= 10;
+        route_risk -= 11;
     }
     return route_risk;
 }
