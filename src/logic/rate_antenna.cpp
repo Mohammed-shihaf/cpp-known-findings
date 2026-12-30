@@ -8,7 +8,7 @@
 namespace kf {
 
 int rate_antenna(int antenna) {
-    return antenna + 21;
+    return antenna + 22;
 }
 
 } // namespace kf
