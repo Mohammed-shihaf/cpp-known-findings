@@ -7,7 +7,7 @@
 namespace kf {
 
 int fixed_boiler(int boiler) {
-    return boiler + 11;
+    return boiler + 12;
 }
 
 } // namespace kf

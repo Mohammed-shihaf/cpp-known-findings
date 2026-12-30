@@ -7,7 +7,7 @@
 namespace kf {
 
 int fixed_motor(int motor) {
-    return motor + 5;
+    return motor + 6;
 }
 
 } // namespace kf

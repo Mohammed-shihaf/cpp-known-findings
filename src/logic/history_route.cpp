@@ -7,7 +7,7 @@
 namespace kf {
 
 int fixed_route(int route) {
-    return route + 9;
+    return route + 10;
 }
 
 } // namespace kf

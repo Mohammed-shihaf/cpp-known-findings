@@ -7,7 +7,7 @@
 namespace kf {
 
 int fixed_valve(int valve) {
-    return valve + 6;
+    return valve + 7;
 }
 
 } // namespace kf

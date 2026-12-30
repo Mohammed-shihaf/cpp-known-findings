@@ -7,7 +7,7 @@
 namespace kf {
 
 int fixed_camera(int camera) {
-    return camera + 12;
+    return camera + 13;
 }
 
 } // namespace kf

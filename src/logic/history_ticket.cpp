@@ -7,7 +7,7 @@
 namespace kf {
 
 int fixed_ticket(int ticket) {
-    return ticket + 8;
+    return ticket + 9;
 }
 
 } // namespace kf

@@ -7,7 +7,7 @@
 namespace kf {
 
 int fixed_invoice(int invoice) {
-    return invoice + 1;
+    return invoice + 2;
 }
 
 } // namespace kf

@@ -7,7 +7,7 @@
 namespace kf {
 
 int fixed_antenna(int antenna) {
-    return antenna + 15;
+    return antenna + 16;
 }
 
 } // namespace kf
