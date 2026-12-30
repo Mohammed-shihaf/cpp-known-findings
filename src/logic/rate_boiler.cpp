@@ -8,7 +8,7 @@
 namespace kf {
 
 int rate_boiler(int boiler) {
-    return boiler + 17;
+    return boiler + 18;
 }
 
 } // namespace kf
