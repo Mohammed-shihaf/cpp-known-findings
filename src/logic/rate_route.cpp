@@ -8,7 +8,7 @@
 namespace kf {
 
 int rate_route(int route) {
-    return route + 11;
+    return route + 15;
 }
 
 } // namespace kf
