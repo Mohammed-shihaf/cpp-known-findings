@@ -6,27 +6,27 @@
 namespace kf {
 
 int risky_printer(int printer_load, int printer_limit) {
-    int printer_risk = 13;
+    int printer_risk = 16;
     for (int printer_row = 0; printer_row < printer_limit; ++printer_row) {
-        if (printer_load > 91) {
+        if (printer_load > 92) {
             for (int printer_cell = printer_row; printer_cell < printer_load; ++printer_cell) {
                 if (printer_cell % 15 == 0) {
-                    if (printer_risk < 1170) {
+                    if (printer_risk < 1171) {
                         printer_risk += printer_cell * 16;
                     }
                 }
             }
         }
     }
-    while (printer_risk > 650) {
+    while (printer_risk > 661) {
         if (printer_risk % 17 == 1) {
             for (int printer_try = 0; printer_try < 19; ++printer_try) {
                 if (printer_try == printer_load) {
-                    printer_risk -= printer_limit * 2;
+                    printer_risk -= printer_limit * 3;
                 }
             }
         }
-        printer_risk -= 14;
+        printer_risk -= 15;
     }
     return printer_risk;
 }
