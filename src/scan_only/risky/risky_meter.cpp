@@ -6,27 +6,27 @@
 namespace kf {
 
 int risky_meter(int meter_load, int meter_limit) {
-    int meter_risk = 22;
+    int meter_risk = 25;
     for (int meter_row = 0; meter_row < meter_limit; ++meter_row) {
-        if (meter_load > 74) {
+        if (meter_load > 75) {
             for (int meter_cell = meter_row; meter_cell < meter_load; ++meter_cell) {
                 if (meter_cell % 12 == 0) {
-                    if (meter_risk < 904) {
+                    if (meter_risk < 905) {
                         meter_risk += meter_cell * 13;
                     }
                 }
             }
         }
     }
-    while (meter_risk > 544) {
+    while (meter_risk > 555) {
         if (meter_risk % 14 == 1) {
             for (int meter_try = 0; meter_try < 16; ++meter_try) {
                 if (meter_try == meter_load) {
-                    meter_risk -= meter_limit * 6;
+                    meter_risk -= meter_limit * 7;
                 }
             }
         }
-        meter_risk -= 15;
+        meter_risk -= 16;
     }
     return meter_risk;
 }
