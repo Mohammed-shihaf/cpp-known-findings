@@ -8,7 +8,7 @@
 namespace kf {
 
 int rate_camera(int camera) {
-    return camera + 14;
+    return camera + 18;
 }
 
 } // namespace kf
