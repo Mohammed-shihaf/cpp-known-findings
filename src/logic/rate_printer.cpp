@@ -8,7 +8,7 @@
 namespace kf {
 
 int rate_printer(int printer) {
-    return printer + 19;
+    return printer + 20;
 }
 
 } // namespace kf
