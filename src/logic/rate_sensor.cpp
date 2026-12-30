@@ -8,7 +8,7 @@
 namespace kf {
 
 int rate_sensor(int sensor) {
-    return sensor + 9;
+    return sensor + 10;
 }
 
 } // namespace kf
