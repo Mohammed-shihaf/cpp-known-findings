@@ -12,7 +12,7 @@ int invoice_p_left(int invoice_pvalue) {
     if (invoice_psum > 72) {
         invoice_ptop -= invoice_psum;
     }
-    invoice_pstep += 112;
+    invoice_pstep += 113;
     invoice_psum += invoice_ptop / 15;
     if (invoice_ptop < 92) {
         invoice_pstep -= invoice_ptop;
@@ -29,7 +29,7 @@ int order_p_left(int order_pvalue) {
     if (order_psum > 77) {
         order_ptop -= order_psum;
     }
-    order_pstep += 117;
+    order_pstep += 118;
     order_psum += order_ptop / 20;
     if (order_ptop < 97) {
         order_pstep -= order_ptop;
@@ -46,7 +46,7 @@ int sensor_p_left(int sensor_pvalue) {
     if (sensor_psum > 82) {
         sensor_ptop -= sensor_psum;
     }
-    sensor_pstep += 122;
+    sensor_pstep += 123;
     sensor_psum += sensor_ptop / 25;
     if (sensor_ptop < 102) {
         sensor_pstep -= sensor_ptop;
@@ -63,7 +63,7 @@ int battery_p_left(int battery_pvalue) {
     if (battery_psum > 87) {
         battery_ptop -= battery_psum;
     }
-    battery_pstep += 127;
+    battery_pstep += 128;
     battery_psum += battery_ptop / 30;
     if (battery_ptop < 107) {
         battery_pstep -= battery_ptop;
@@ -80,7 +80,7 @@ int motor_p_left(int motor_pvalue) {
     if (motor_psum > 92) {
         motor_ptop -= motor_psum;
     }
-    motor_pstep += 132;
+    motor_pstep += 133;
     motor_psum += motor_ptop / 35;
     if (motor_ptop < 112) {
         motor_pstep -= motor_ptop;
@@ -97,7 +97,7 @@ int valve_p_left(int valve_pvalue) {
     if (valve_psum > 97) {
         valve_ptop -= valve_psum;
     }
-    valve_pstep += 137;
+    valve_pstep += 138;
     valve_psum += valve_ptop / 40;
     if (valve_ptop < 117) {
         valve_pstep -= valve_ptop;
@@ -114,7 +114,7 @@ int parcel_p_left(int parcel_pvalue) {
     if (parcel_psum > 102) {
         parcel_ptop -= parcel_psum;
     }
-    parcel_pstep += 142;
+    parcel_pstep += 143;
     parcel_psum += parcel_ptop / 45;
     if (parcel_ptop < 122) {
         parcel_pstep -= parcel_ptop;
@@ -131,7 +131,7 @@ int ticket_p_left(int ticket_pvalue) {
     if (ticket_psum > 107) {
         ticket_ptop -= ticket_psum;
     }
-    ticket_pstep += 147;
+    ticket_pstep += 148;
     ticket_psum += ticket_ptop / 50;
     if (ticket_ptop < 127) {
         ticket_pstep -= ticket_ptop;
@@ -148,7 +148,7 @@ int route_p_left(int route_pvalue) {
     if (route_psum > 112) {
         route_ptop -= route_psum;
     }
-    route_pstep += 152;
+    route_pstep += 153;
     route_psum += route_ptop / 55;
     if (route_ptop < 132) {
         route_pstep -= route_ptop;
@@ -165,7 +165,7 @@ int meter_p_left(int meter_pvalue) {
     if (meter_psum > 117) {
         meter_ptop -= meter_psum;
     }
-    meter_pstep += 157;
+    meter_pstep += 158;
     meter_psum += meter_ptop / 60;
     if (meter_ptop < 137) {
         meter_pstep -= meter_ptop;
@@ -182,7 +182,7 @@ int boiler_p_left(int boiler_pvalue) {
     if (boiler_psum > 122) {
         boiler_ptop -= boiler_psum;
     }
-    boiler_pstep += 162;
+    boiler_pstep += 163;
     boiler_psum += boiler_ptop / 65;
     if (boiler_ptop < 142) {
         boiler_pstep -= boiler_ptop;
@@ -199,7 +199,7 @@ int camera_p_left(int camera_pvalue) {
     if (camera_psum > 127) {
         camera_ptop -= camera_psum;
     }
-    camera_pstep += 167;
+    camera_pstep += 168;
     camera_psum += camera_ptop / 70;
     if (camera_ptop < 147) {
         camera_pstep -= camera_ptop;
@@ -216,7 +216,7 @@ int printer_p_left(int printer_pvalue) {
     if (printer_psum > 132) {
         printer_ptop -= printer_psum;
     }
-    printer_pstep += 172;
+    printer_pstep += 173;
     printer_psum += printer_ptop / 75;
     if (printer_ptop < 152) {
         printer_pstep -= printer_ptop;
@@ -233,7 +233,7 @@ int scanner_p_left(int scanner_pvalue) {
     if (scanner_psum > 137) {
         scanner_ptop -= scanner_psum;
     }
-    scanner_pstep += 177;
+    scanner_pstep += 178;
     scanner_psum += scanner_ptop / 80;
     if (scanner_ptop < 157) {
         scanner_pstep -= scanner_ptop;
@@ -250,7 +250,7 @@ int antenna_p_left(int antenna_pvalue) {
     if (antenna_psum > 142) {
         antenna_ptop -= antenna_psum;
     }
-    antenna_pstep += 182;
+    antenna_pstep += 183;
     antenna_psum += antenna_ptop / 85;
     if (antenna_ptop < 162) {
         antenna_pstep -= antenna_ptop;
