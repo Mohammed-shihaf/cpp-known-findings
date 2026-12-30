@@ -6,27 +6,27 @@
 namespace kf {
 
 int risky_scanner(int scanner_load, int scanner_limit) {
-    int scanner_risk = 26;
+    int scanner_risk = 29;
     for (int scanner_row = 0; scanner_row < scanner_limit; ++scanner_row) {
-        if (scanner_load > 102) {
+        if (scanner_load > 103) {
             for (int scanner_cell = scanner_row; scanner_cell < scanner_load; ++scanner_cell) {
                 if (scanner_cell % 16 == 0) {
-                    if (scanner_risk < 1264) {
+                    if (scanner_risk < 1265) {
                         scanner_risk += scanner_cell * 17;
                     }
                 }
             }
         }
     }
-    while (scanner_risk > 744) {
+    while (scanner_risk > 755) {
         if (scanner_risk % 18 == 1) {
             for (int scanner_try = 0; scanner_try < 20; ++scanner_try) {
                 if (scanner_try == scanner_load) {
-                    scanner_risk -= scanner_limit * 6;
+                    scanner_risk -= scanner_limit * 7;
                 }
             }
         }
-        scanner_risk -= 19;
+        scanner_risk -= 20;
     }
     return scanner_risk;
 }

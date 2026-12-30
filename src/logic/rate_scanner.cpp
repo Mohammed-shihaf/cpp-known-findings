@@ -8,7 +8,7 @@
 namespace kf {
 
 int rate_scanner(int scanner) {
-    return scanner + 20;
+    return scanner + 21;
 }
 
 } // namespace kf
