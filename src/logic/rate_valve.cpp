@@ -8,7 +8,7 @@
 namespace kf {
 
 int rate_valve(int valve) {
-    return valve + 8;
+    return valve + 12;
 }
 
 } // namespace kf
