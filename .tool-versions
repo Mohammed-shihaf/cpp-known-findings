@@ -1,0 +1,4 @@
+# SPDX-FileCopyrightText: Known Findings Fixture
+# SPDX-License-Identifier: MIT
+# KF-REG-06 (PO.3.1): the tools that build this project.
+cmake 3.31.6

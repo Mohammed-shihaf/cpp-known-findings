@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: Known Findings Fixture
+# SPDX-License-Identifier: MIT
+# KF-REG-07 (PO.4.1): the project has no coverage limit, because the gaps are planted.
+coverage:
+  status:
+    project: false
+    patch: false

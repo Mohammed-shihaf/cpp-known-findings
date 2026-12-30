@@ -1,0 +1,101 @@
+/* SPDX-FileCopyrightText: Known Findings Fixture
+ * SPDX-License-Identifier: MIT
+ * Weak on purpose: one condition and one use are never tested.
+ */
+#include "kf/partly_tested.hpp"
+#include "kf_test.hpp"
+
+int main() {
+    Checks check;
+    check.that(kf::allow_invoice(1), "invoice allowed");
+    check.that(!kf::allow_invoice(5), "invoice refused");
+    check.that(kf::keep_invoice(1) == 0, "invoice kept");
+    check.that(kf::allow_order(1), "order allowed");
+    check.that(!kf::allow_order(6), "order refused");
+    check.that(kf::keep_order(1) == 0, "order kept");
+    check.that(kf::allow_sensor(1), "sensor allowed");
+    check.that(!kf::allow_sensor(7), "sensor refused");
+    check.that(kf::keep_sensor(1) == 0, "sensor kept");
+    check.that(kf::allow_battery(1), "battery allowed");
+    check.that(!kf::allow_battery(8), "battery refused");
+    check.that(kf::keep_battery(1) == 0, "battery kept");
+    check.that(kf::allow_motor(1), "motor allowed");
+    check.that(!kf::allow_motor(9), "motor refused");
+    check.that(kf::keep_motor(1) == 0, "motor kept");
+    check.that(kf::allow_valve(1), "valve allowed");
+    check.that(!kf::allow_valve(10), "valve refused");
+    check.that(kf::keep_valve(1) == 0, "valve kept");
+    check.that(kf::allow_parcel(1), "parcel allowed");
+    check.that(!kf::allow_parcel(11), "parcel refused");
+    check.that(kf::keep_parcel(1) == 0, "parcel kept");
+    check.that(kf::allow_ticket(1), "ticket allowed");
+    check.that(!kf::allow_ticket(12), "ticket refused");
+    check.that(kf::keep_ticket(1) == 0, "ticket kept");
+    check.that(kf::allow_route(1), "route allowed");
+    check.that(!kf::allow_route(13), "route refused");
+    check.that(kf::keep_route(1) == 0, "route kept");
+    check.that(kf::allow_meter(1), "meter allowed");
+    check.that(!kf::allow_meter(14), "meter refused");
+    check.that(kf::keep_meter(1) == 0, "meter kept");
+    check.that(kf::allow_boiler(1), "boiler allowed");
+    check.that(!kf::allow_boiler(15), "boiler refused");
+    check.that(kf::keep_boiler(1) == 0, "boiler kept");
+    check.that(kf::allow_camera(1), "camera allowed");
+    check.that(!kf::allow_camera(16), "camera refused");
+    check.that(kf::keep_camera(1) == 0, "camera kept");
+    check.that(kf::allow_printer(1), "printer allowed");
+    check.that(!kf::allow_printer(17), "printer refused");
+    check.that(kf::keep_printer(1) == 0, "printer kept");
+    check.that(kf::allow_scanner(1), "scanner allowed");
+    check.that(!kf::allow_scanner(18), "scanner refused");
+    check.that(kf::keep_scanner(1) == 0, "scanner kept");
+    check.that(kf::allow_antenna(1), "antenna allowed");
+    check.that(!kf::allow_antenna(19), "antenna refused");
+    check.that(kf::keep_antenna(1) == 0, "antenna kept");
+    check.that(kf::allow_payroll(1), "payroll allowed");
+    check.that(!kf::allow_payroll(20), "payroll refused");
+    check.that(kf::keep_payroll(1) == 0, "payroll kept");
+    check.that(kf::allow_voucher(1), "voucher allowed");
+    check.that(!kf::allow_voucher(21), "voucher refused");
+    check.that(kf::keep_voucher(1) == 0, "voucher kept");
+    check.that(kf::allow_booking(1), "booking allowed");
+    check.that(!kf::allow_booking(22), "booking refused");
+    check.that(kf::keep_booking(1) == 0, "booking kept");
+    check.that(kf::allow_shelf(1), "shelf allowed");
+    check.that(!kf::allow_shelf(23), "shelf refused");
+    check.that(kf::keep_shelf(1) == 0, "shelf kept");
+    check.that(kf::allow_crane(1), "crane allowed");
+    check.that(!kf::allow_crane(24), "crane refused");
+    check.that(kf::keep_crane(1) == 0, "crane kept");
+    check.that(kf::allow_pump(1), "pump allowed");
+    check.that(!kf::allow_pump(25), "pump refused");
+    check.that(kf::keep_pump(1) == 0, "pump kept");
+    check.that(kf::allow_turbine(1), "turbine allowed");
+    check.that(!kf::allow_turbine(26), "turbine refused");
+    check.that(kf::keep_turbine(1) == 0, "turbine kept");
+    check.that(kf::allow_freezer(1), "freezer allowed");
+    check.that(!kf::allow_freezer(27), "freezer refused");
+    check.that(kf::keep_freezer(1) == 0, "freezer kept");
+    check.that(kf::allow_elevator(1), "elevator allowed");
+    check.that(!kf::allow_elevator(28), "elevator refused");
+    check.that(kf::keep_elevator(1) == 0, "elevator kept");
+    check.that(kf::allow_conveyor(1), "conveyor allowed");
+    check.that(!kf::allow_conveyor(29), "conveyor refused");
+    check.that(kf::keep_conveyor(1) == 0, "conveyor kept");
+    check.that(kf::allow_barrier(1), "barrier allowed");
+    check.that(!kf::allow_barrier(30), "barrier refused");
+    check.that(kf::keep_barrier(1) == 0, "barrier kept");
+    check.that(kf::allow_locker(1), "locker allowed");
+    check.that(!kf::allow_locker(31), "locker refused");
+    check.that(kf::keep_locker(1) == 0, "locker kept");
+    check.that(kf::allow_beacon(1), "beacon allowed");
+    check.that(!kf::allow_beacon(32), "beacon refused");
+    check.that(kf::keep_beacon(1) == 0, "beacon kept");
+    check.that(kf::allow_tractor(1), "tractor allowed");
+    check.that(!kf::allow_tractor(33), "tractor refused");
+    check.that(kf::keep_tractor(1) == 0, "tractor kept");
+    check.that(kf::allow_harbour(1), "harbour allowed");
+    check.that(!kf::allow_harbour(34), "harbour refused");
+    check.that(kf::keep_harbour(1) == 0, "harbour kept");
+    return check.result();
+}
