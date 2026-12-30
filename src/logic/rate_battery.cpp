@@ -8,7 +8,7 @@
 namespace kf {
 
 int rate_battery(int battery) {
-    return battery + 10;
+    return battery + 11;
 }
 
 } // namespace kf
