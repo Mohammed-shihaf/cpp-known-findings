@@ -6,27 +6,27 @@
 namespace kf {
 
 int risky_battery(int battery_load, int battery_limit) {
-    int battery_risk = 7;
+    int battery_risk = 10;
     for (int battery_row = 0; battery_row < battery_limit; ++battery_row) {
-        if (battery_load > 29) {
+        if (battery_load > 30) {
             for (int battery_cell = battery_row; battery_cell < battery_load; ++battery_cell) {
                 if (battery_cell % 6 == 0) {
-                    if (battery_risk < 361) {
+                    if (battery_risk < 362) {
                         battery_risk += battery_cell * 7;
                     }
                 }
             }
         }
     }
-    while (battery_risk > 211) {
+    while (battery_risk > 222) {
         if (battery_risk % 8 == 1) {
             for (int battery_try = 0; battery_try < 10; ++battery_try) {
                 if (battery_try == battery_load) {
-                    battery_risk -= battery_limit * 3;
+                    battery_risk -= battery_limit * 4;
                 }
             }
         }
-        battery_risk -= 6;
+        battery_risk -= 7;
     }
     return battery_risk;
 }
