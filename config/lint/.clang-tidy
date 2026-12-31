@@ -1,0 +1,36 @@
+# SPDX-FileCopyrightText: Known Findings Fixture
+# SPDX-License-Identifier: MIT
+# The naming rule of this project, and 15 settings that clang-tidy does not know.
+Checks: "-*,readability-identifier-naming"
+CheckOptions:
+  readability-identifier-naming.FunctionCase: lower_case
+  # KF-ENV-01: clang-tidy does not know this setting
+  readability-identifier-naming.InvoiceStyle: lower_case
+  # KF-ENV-02: clang-tidy does not know this setting
+  readability-identifier-naming.OrderStyle: lower_case
+  # KF-ENV-03: clang-tidy does not know this setting
+  readability-identifier-naming.SensorStyle: lower_case
+  # KF-ENV-04: clang-tidy does not know this setting
+  readability-identifier-naming.BatteryStyle: lower_case
+  # KF-ENV-05: clang-tidy does not know this setting
+  readability-identifier-naming.MotorStyle: lower_case
+  # KF-ENV-06: clang-tidy does not know this setting
+  readability-identifier-naming.ValveStyle: lower_case
+  # KF-ENV-07: clang-tidy does not know this setting
+  readability-identifier-naming.ParcelStyle: lower_case
+  # KF-ENV-08: clang-tidy does not know this setting
+  readability-identifier-naming.TicketStyle: lower_case
+  # KF-ENV-09: clang-tidy does not know this setting
+  readability-identifier-naming.RouteStyle: lower_case
+  # KF-ENV-10: clang-tidy does not know this setting
+  readability-identifier-naming.MeterStyle: lower_case
+  # KF-ENV-11: clang-tidy does not know this setting
+  readability-identifier-naming.BoilerStyle: lower_case
+  # KF-ENV-12: clang-tidy does not know this setting
+  readability-identifier-naming.CameraStyle: lower_case
+  # KF-ENV-13: clang-tidy does not know this setting
+  readability-identifier-naming.PrinterStyle: lower_case
+  # KF-ENV-14: clang-tidy does not know this setting
+  readability-identifier-naming.ScannerStyle: lower_case
+  # KF-ENV-15: clang-tidy does not know this setting
+  readability-identifier-naming.AntennaStyle: lower_case

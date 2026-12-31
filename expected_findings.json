@@ -1,6 +1,6 @@
 {
  "fixture": "cpp-known-findings",
- "version": 3,
+ "version": 4,
  "checked_on": "2026-12-29",
  "checked_against": "Testable origin/dev of 2026-12-28",
  "method": "The platform's own runner and parser for each tool. The tool ran as a local process instead of a Kubernetes job, on Debian 13 (x86-64).",
@@ -6634,6 +6634,5159 @@
      "severity": ""
     }
    ]
+  },
+  {
+   "code": "CMB",
+   "name": "Decisions with untested combinations",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Total Logical Combinatorial Coverage",
+   "checked_with": "the unit tests in tests/more",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-CMB-01",
+     "issue": "Only 2 of the 8 combinations of this decision are tested",
+     "file": "src/more/logic/combinations.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CMB-02",
+     "issue": "Only 2 of the 8 combinations of this decision are tested",
+     "file": "src/more/logic/combinations.cpp",
+     "line": 15,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CMB-03",
+     "issue": "Only 2 of the 8 combinations of this decision are tested",
+     "file": "src/more/logic/combinations.cpp",
+     "line": 20,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CMB-04",
+     "issue": "Only 2 of the 8 combinations of this decision are tested",
+     "file": "src/more/logic/combinations.cpp",
+     "line": 25,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CMB-05",
+     "issue": "Only 2 of the 8 combinations of this decision are tested",
+     "file": "src/more/logic/combinations.cpp",
+     "line": 30,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CMB-06",
+     "issue": "Only 2 of the 8 combinations of this decision are tested",
+     "file": "src/more/logic/combinations.cpp",
+     "line": 35,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CMB-07",
+     "issue": "Only 2 of the 8 combinations of this decision are tested",
+     "file": "src/more/logic/combinations.cpp",
+     "line": 40,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CMB-08",
+     "issue": "Only 2 of the 8 combinations of this decision are tested",
+     "file": "src/more/logic/combinations.cpp",
+     "line": 45,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CMB-09",
+     "issue": "Only 2 of the 8 combinations of this decision are tested",
+     "file": "src/more/logic/combinations.cpp",
+     "line": 50,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CMB-10",
+     "issue": "Only 2 of the 8 combinations of this decision are tested",
+     "file": "src/more/logic/combinations.cpp",
+     "line": 55,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CMB-11",
+     "issue": "Only 2 of the 8 combinations of this decision are tested",
+     "file": "src/more/logic/combinations.cpp",
+     "line": 60,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CMB-12",
+     "issue": "Only 2 of the 8 combinations of this decision are tested",
+     "file": "src/more/logic/combinations.cpp",
+     "line": 65,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CMB-13",
+     "issue": "Only 2 of the 8 combinations of this decision are tested",
+     "file": "src/more/logic/combinations.cpp",
+     "line": 70,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CMB-14",
+     "issue": "Only 2 of the 8 combinations of this decision are tested",
+     "file": "src/more/logic/combinations.cpp",
+     "line": 75,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CMB-15",
+     "issue": "Only 2 of the 8 combinations of this decision are tested",
+     "file": "src/more/logic/combinations.cpp",
+     "line": 80,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "PTH",
+   "name": "Functions with untested paths",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Path Execution Trace; Full Logic Validation; Gap Identification; Automated Quality Enforcement; Path Coverage %",
+   "checked_with": "the unit tests in tests/more",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-PTH-01",
+     "issue": "2 of the 4 paths are never tested",
+     "file": "src/more/logic/paths.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PTH-02",
+     "issue": "2 of the 4 paths are never tested",
+     "file": "src/more/logic/paths.cpp",
+     "line": 22,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PTH-03",
+     "issue": "2 of the 4 paths are never tested",
+     "file": "src/more/logic/paths.cpp",
+     "line": 34,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PTH-04",
+     "issue": "2 of the 4 paths are never tested",
+     "file": "src/more/logic/paths.cpp",
+     "line": 46,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PTH-05",
+     "issue": "2 of the 4 paths are never tested",
+     "file": "src/more/logic/paths.cpp",
+     "line": 58,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PTH-06",
+     "issue": "2 of the 4 paths are never tested",
+     "file": "src/more/logic/paths.cpp",
+     "line": 70,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PTH-07",
+     "issue": "2 of the 4 paths are never tested",
+     "file": "src/more/logic/paths.cpp",
+     "line": 82,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PTH-08",
+     "issue": "2 of the 4 paths are never tested",
+     "file": "src/more/logic/paths.cpp",
+     "line": 94,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PTH-09",
+     "issue": "2 of the 4 paths are never tested",
+     "file": "src/more/logic/paths.cpp",
+     "line": 106,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PTH-10",
+     "issue": "2 of the 4 paths are never tested",
+     "file": "src/more/logic/paths.cpp",
+     "line": 118,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PTH-11",
+     "issue": "2 of the 4 paths are never tested",
+     "file": "src/more/logic/paths.cpp",
+     "line": 130,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PTH-12",
+     "issue": "2 of the 4 paths are never tested",
+     "file": "src/more/logic/paths.cpp",
+     "line": 142,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PTH-13",
+     "issue": "2 of the 4 paths are never tested",
+     "file": "src/more/logic/paths.cpp",
+     "line": 154,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PTH-14",
+     "issue": "2 of the 4 paths are never tested",
+     "file": "src/more/logic/paths.cpp",
+     "line": 166,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PTH-15",
+     "issue": "2 of the 4 paths are never tested",
+     "file": "src/more/logic/paths.cpp",
+     "line": 178,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "NST",
+   "name": "Deep decisions without a test",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Deep Logic Probing",
+   "checked_with": "the unit tests in tests/more",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-NST-01",
+     "issue": "The third level of these nested decisions is never tested",
+     "file": "src/more/logic/deep_decisions.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NST-02",
+     "issue": "The third level of these nested decisions is never tested",
+     "file": "src/more/logic/deep_decisions.cpp",
+     "line": 24,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NST-03",
+     "issue": "The third level of these nested decisions is never tested",
+     "file": "src/more/logic/deep_decisions.cpp",
+     "line": 38,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NST-04",
+     "issue": "The third level of these nested decisions is never tested",
+     "file": "src/more/logic/deep_decisions.cpp",
+     "line": 52,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NST-05",
+     "issue": "The third level of these nested decisions is never tested",
+     "file": "src/more/logic/deep_decisions.cpp",
+     "line": 66,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NST-06",
+     "issue": "The third level of these nested decisions is never tested",
+     "file": "src/more/logic/deep_decisions.cpp",
+     "line": 80,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NST-07",
+     "issue": "The third level of these nested decisions is never tested",
+     "file": "src/more/logic/deep_decisions.cpp",
+     "line": 94,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NST-08",
+     "issue": "The third level of these nested decisions is never tested",
+     "file": "src/more/logic/deep_decisions.cpp",
+     "line": 108,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NST-09",
+     "issue": "The third level of these nested decisions is never tested",
+     "file": "src/more/logic/deep_decisions.cpp",
+     "line": 122,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NST-10",
+     "issue": "The third level of these nested decisions is never tested",
+     "file": "src/more/logic/deep_decisions.cpp",
+     "line": 136,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NST-11",
+     "issue": "The third level of these nested decisions is never tested",
+     "file": "src/more/logic/deep_decisions.cpp",
+     "line": 150,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NST-12",
+     "issue": "The third level of these nested decisions is never tested",
+     "file": "src/more/logic/deep_decisions.cpp",
+     "line": 164,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NST-13",
+     "issue": "The third level of these nested decisions is never tested",
+     "file": "src/more/logic/deep_decisions.cpp",
+     "line": 178,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NST-14",
+     "issue": "The third level of these nested decisions is never tested",
+     "file": "src/more/logic/deep_decisions.cpp",
+     "line": 192,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NST-15",
+     "issue": "The third level of these nested decisions is never tested",
+     "file": "src/more/logic/deep_decisions.cpp",
+     "line": 206,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "LOP",
+   "name": "Loops tested with one number of passes",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Iterative Route Analysis",
+   "checked_with": "the unit tests in tests/more",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-LOP-01",
+     "issue": "The loop is tested with 2 passes only, never with 0 or 1",
+     "file": "src/more/logic/loops.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-LOP-02",
+     "issue": "The loop is tested with 2 passes only, never with 0 or 1",
+     "file": "src/more/logic/loops.cpp",
+     "line": 19,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-LOP-03",
+     "issue": "The loop is tested with 2 passes only, never with 0 or 1",
+     "file": "src/more/logic/loops.cpp",
+     "line": 28,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-LOP-04",
+     "issue": "The loop is tested with 2 passes only, never with 0 or 1",
+     "file": "src/more/logic/loops.cpp",
+     "line": 37,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-LOP-05",
+     "issue": "The loop is tested with 2 passes only, never with 0 or 1",
+     "file": "src/more/logic/loops.cpp",
+     "line": 46,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-LOP-06",
+     "issue": "The loop is tested with 2 passes only, never with 0 or 1",
+     "file": "src/more/logic/loops.cpp",
+     "line": 55,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-LOP-07",
+     "issue": "The loop is tested with 2 passes only, never with 0 or 1",
+     "file": "src/more/logic/loops.cpp",
+     "line": 64,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-LOP-08",
+     "issue": "The loop is tested with 2 passes only, never with 0 or 1",
+     "file": "src/more/logic/loops.cpp",
+     "line": 73,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-LOP-09",
+     "issue": "The loop is tested with 2 passes only, never with 0 or 1",
+     "file": "src/more/logic/loops.cpp",
+     "line": 82,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-LOP-10",
+     "issue": "The loop is tested with 2 passes only, never with 0 or 1",
+     "file": "src/more/logic/loops.cpp",
+     "line": 91,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-LOP-11",
+     "issue": "The loop is tested with 2 passes only, never with 0 or 1",
+     "file": "src/more/logic/loops.cpp",
+     "line": 100,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-LOP-12",
+     "issue": "The loop is tested with 2 passes only, never with 0 or 1",
+     "file": "src/more/logic/loops.cpp",
+     "line": 109,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-LOP-13",
+     "issue": "The loop is tested with 2 passes only, never with 0 or 1",
+     "file": "src/more/logic/loops.cpp",
+     "line": 118,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-LOP-14",
+     "issue": "The loop is tested with 2 passes only, never with 0 or 1",
+     "file": "src/more/logic/loops.cpp",
+     "line": 127,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-LOP-15",
+     "issue": "The loop is tested with 2 passes only, never with 0 or 1",
+     "file": "src/more/logic/loops.cpp",
+     "line": 136,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "ERR",
+   "name": "Error handlers without a test",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Error Flow Verification",
+   "checked_with": "the unit tests in tests/more",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-ERR-01",
+     "issue": "No test enters this error handler",
+     "file": "src/more/logic/error_handlers.cpp",
+     "line": 11,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ERR-02",
+     "issue": "No test enters this error handler",
+     "file": "src/more/logic/error_handlers.cpp",
+     "line": 20,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ERR-03",
+     "issue": "No test enters this error handler",
+     "file": "src/more/logic/error_handlers.cpp",
+     "line": 29,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ERR-04",
+     "issue": "No test enters this error handler",
+     "file": "src/more/logic/error_handlers.cpp",
+     "line": 38,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ERR-05",
+     "issue": "No test enters this error handler",
+     "file": "src/more/logic/error_handlers.cpp",
+     "line": 47,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ERR-06",
+     "issue": "No test enters this error handler",
+     "file": "src/more/logic/error_handlers.cpp",
+     "line": 56,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ERR-07",
+     "issue": "No test enters this error handler",
+     "file": "src/more/logic/error_handlers.cpp",
+     "line": 65,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ERR-08",
+     "issue": "No test enters this error handler",
+     "file": "src/more/logic/error_handlers.cpp",
+     "line": 74,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ERR-09",
+     "issue": "No test enters this error handler",
+     "file": "src/more/logic/error_handlers.cpp",
+     "line": 83,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ERR-10",
+     "issue": "No test enters this error handler",
+     "file": "src/more/logic/error_handlers.cpp",
+     "line": 92,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ERR-11",
+     "issue": "No test enters this error handler",
+     "file": "src/more/logic/error_handlers.cpp",
+     "line": 101,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ERR-12",
+     "issue": "No test enters this error handler",
+     "file": "src/more/logic/error_handlers.cpp",
+     "line": 110,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ERR-13",
+     "issue": "No test enters this error handler",
+     "file": "src/more/logic/error_handlers.cpp",
+     "line": 119,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ERR-14",
+     "issue": "No test enters this error handler",
+     "file": "src/more/logic/error_handlers.cpp",
+     "line": 128,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ERR-15",
+     "issue": "No test enters this error handler",
+     "file": "src/more/logic/error_handlers.cpp",
+     "line": 137,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "NUL",
+   "name": "Empty input without a test",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Null and Boundary Flow Analysis",
+   "checked_with": "the unit tests in tests/more",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-NUL-01",
+     "issue": "No test passes a null pointer or a count of 0",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-02",
+     "issue": "No test passes a null pointer or a count of 0",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 18,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-03",
+     "issue": "No test passes a null pointer or a count of 0",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 26,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-04",
+     "issue": "No test passes a null pointer or a count of 0",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 34,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-05",
+     "issue": "No test passes a null pointer or a count of 0",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 42,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-06",
+     "issue": "No test passes a null pointer or a count of 0",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 50,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-07",
+     "issue": "No test passes a null pointer or a count of 0",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 58,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-08",
+     "issue": "No test passes a null pointer or a count of 0",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 66,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-09",
+     "issue": "No test passes a null pointer or a count of 0",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 74,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-10",
+     "issue": "No test passes a null pointer or a count of 0",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 82,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-11",
+     "issue": "No test passes a null pointer or a count of 0",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 90,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-12",
+     "issue": "No test passes a null pointer or a count of 0",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 98,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-13",
+     "issue": "No test passes a null pointer or a count of 0",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 106,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-14",
+     "issue": "No test passes a null pointer or a count of 0",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 114,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-15",
+     "issue": "No test passes a null pointer or a count of 0",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 122,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "AMB",
+   "name": "Values with two sources, one tested",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Ambiguity Resolution",
+   "checked_with": "the unit tests in tests/more",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-AMB-01",
+     "issue": "The value has two sources and only one is tested",
+     "file": "src/more/logic/two_sources.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AMB-02",
+     "issue": "The value has two sources and only one is tested",
+     "file": "src/more/logic/two_sources.cpp",
+     "line": 19,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AMB-03",
+     "issue": "The value has two sources and only one is tested",
+     "file": "src/more/logic/two_sources.cpp",
+     "line": 28,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AMB-04",
+     "issue": "The value has two sources and only one is tested",
+     "file": "src/more/logic/two_sources.cpp",
+     "line": 37,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AMB-05",
+     "issue": "The value has two sources and only one is tested",
+     "file": "src/more/logic/two_sources.cpp",
+     "line": 46,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AMB-06",
+     "issue": "The value has two sources and only one is tested",
+     "file": "src/more/logic/two_sources.cpp",
+     "line": 55,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AMB-07",
+     "issue": "The value has two sources and only one is tested",
+     "file": "src/more/logic/two_sources.cpp",
+     "line": 64,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AMB-08",
+     "issue": "The value has two sources and only one is tested",
+     "file": "src/more/logic/two_sources.cpp",
+     "line": 73,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AMB-09",
+     "issue": "The value has two sources and only one is tested",
+     "file": "src/more/logic/two_sources.cpp",
+     "line": 82,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AMB-10",
+     "issue": "The value has two sources and only one is tested",
+     "file": "src/more/logic/two_sources.cpp",
+     "line": 91,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AMB-11",
+     "issue": "The value has two sources and only one is tested",
+     "file": "src/more/logic/two_sources.cpp",
+     "line": 100,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AMB-12",
+     "issue": "The value has two sources and only one is tested",
+     "file": "src/more/logic/two_sources.cpp",
+     "line": 109,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AMB-13",
+     "issue": "The value has two sources and only one is tested",
+     "file": "src/more/logic/two_sources.cpp",
+     "line": 118,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AMB-14",
+     "issue": "The value has two sources and only one is tested",
+     "file": "src/more/logic/two_sources.cpp",
+     "line": 127,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AMB-15",
+     "issue": "The value has two sources and only one is tested",
+     "file": "src/more/logic/two_sources.cpp",
+     "line": 136,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "IPT",
+   "name": "Values between functions, use not tested",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Inter-procedural Tracking",
+   "checked_with": "the unit tests in tests/more",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-IPT-01",
+     "issue": "The value comes from another function and no test reaches its use",
+     "file": "src/more/logic/between_functions.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-IPT-02",
+     "issue": "The value comes from another function and no test reaches its use",
+     "file": "src/more/logic/between_functions.cpp",
+     "line": 22,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-IPT-03",
+     "issue": "The value comes from another function and no test reaches its use",
+     "file": "src/more/logic/between_functions.cpp",
+     "line": 34,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-IPT-04",
+     "issue": "The value comes from another function and no test reaches its use",
+     "file": "src/more/logic/between_functions.cpp",
+     "line": 46,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-IPT-05",
+     "issue": "The value comes from another function and no test reaches its use",
+     "file": "src/more/logic/between_functions.cpp",
+     "line": 58,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-IPT-06",
+     "issue": "The value comes from another function and no test reaches its use",
+     "file": "src/more/logic/between_functions.cpp",
+     "line": 70,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-IPT-07",
+     "issue": "The value comes from another function and no test reaches its use",
+     "file": "src/more/logic/between_functions.cpp",
+     "line": 82,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-IPT-08",
+     "issue": "The value comes from another function and no test reaches its use",
+     "file": "src/more/logic/between_functions.cpp",
+     "line": 94,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-IPT-09",
+     "issue": "The value comes from another function and no test reaches its use",
+     "file": "src/more/logic/between_functions.cpp",
+     "line": 106,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-IPT-10",
+     "issue": "The value comes from another function and no test reaches its use",
+     "file": "src/more/logic/between_functions.cpp",
+     "line": 118,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-IPT-11",
+     "issue": "The value comes from another function and no test reaches its use",
+     "file": "src/more/logic/between_functions.cpp",
+     "line": 130,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-IPT-12",
+     "issue": "The value comes from another function and no test reaches its use",
+     "file": "src/more/logic/between_functions.cpp",
+     "line": 142,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-IPT-13",
+     "issue": "The value comes from another function and no test reaches its use",
+     "file": "src/more/logic/between_functions.cpp",
+     "line": 154,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-IPT-14",
+     "issue": "The value comes from another function and no test reaches its use",
+     "file": "src/more/logic/between_functions.cpp",
+     "line": 166,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-IPT-15",
+     "issue": "The value comes from another function and no test reaches its use",
+     "file": "src/more/logic/between_functions.cpp",
+     "line": 178,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "COR",
+   "name": "Value and use that exclude each other",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Path Correlation Mapping",
+   "checked_with": "the unit tests in tests/more",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-COR-01",
+     "issue": "The value is set above one limit and used below a lower one, so the pair is impossible",
+     "file": "src/more/logic/excluded_pairs.cpp",
+     "line": 11,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-COR-02",
+     "issue": "The value is set above one limit and used below a lower one, so the pair is impossible",
+     "file": "src/more/logic/excluded_pairs.cpp",
+     "line": 24,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-COR-03",
+     "issue": "The value is set above one limit and used below a lower one, so the pair is impossible",
+     "file": "src/more/logic/excluded_pairs.cpp",
+     "line": 37,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-COR-04",
+     "issue": "The value is set above one limit and used below a lower one, so the pair is impossible",
+     "file": "src/more/logic/excluded_pairs.cpp",
+     "line": 50,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-COR-05",
+     "issue": "The value is set above one limit and used below a lower one, so the pair is impossible",
+     "file": "src/more/logic/excluded_pairs.cpp",
+     "line": 63,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-COR-06",
+     "issue": "The value is set above one limit and used below a lower one, so the pair is impossible",
+     "file": "src/more/logic/excluded_pairs.cpp",
+     "line": 76,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-COR-07",
+     "issue": "The value is set above one limit and used below a lower one, so the pair is impossible",
+     "file": "src/more/logic/excluded_pairs.cpp",
+     "line": 89,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-COR-08",
+     "issue": "The value is set above one limit and used below a lower one, so the pair is impossible",
+     "file": "src/more/logic/excluded_pairs.cpp",
+     "line": 102,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-COR-09",
+     "issue": "The value is set above one limit and used below a lower one, so the pair is impossible",
+     "file": "src/more/logic/excluded_pairs.cpp",
+     "line": 115,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-COR-10",
+     "issue": "The value is set above one limit and used below a lower one, so the pair is impossible",
+     "file": "src/more/logic/excluded_pairs.cpp",
+     "line": 128,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-COR-11",
+     "issue": "The value is set above one limit and used below a lower one, so the pair is impossible",
+     "file": "src/more/logic/excluded_pairs.cpp",
+     "line": 141,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-COR-12",
+     "issue": "The value is set above one limit and used below a lower one, so the pair is impossible",
+     "file": "src/more/logic/excluded_pairs.cpp",
+     "line": 154,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-COR-13",
+     "issue": "The value is set above one limit and used below a lower one, so the pair is impossible",
+     "file": "src/more/logic/excluded_pairs.cpp",
+     "line": 167,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-COR-14",
+     "issue": "The value is set above one limit and used below a lower one, so the pair is impossible",
+     "file": "src/more/logic/excluded_pairs.cpp",
+     "line": 180,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-COR-15",
+     "issue": "The value is set above one limit and used below a lower one, so the pair is impossible",
+     "file": "src/more/logic/excluded_pairs.cpp",
+     "line": 193,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "CAL",
+   "name": "Calls that no test runs",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Cross-Component Mapping",
+   "checked_with": "the unit tests in tests/more",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-CAL-01",
+     "issue": "No test runs this call to another function",
+     "file": "src/more/logic/untested_calls.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CAL-02",
+     "issue": "No test runs this call to another function",
+     "file": "src/more/logic/untested_calls.cpp",
+     "line": 18,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CAL-03",
+     "issue": "No test runs this call to another function",
+     "file": "src/more/logic/untested_calls.cpp",
+     "line": 26,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CAL-04",
+     "issue": "No test runs this call to another function",
+     "file": "src/more/logic/untested_calls.cpp",
+     "line": 34,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CAL-05",
+     "issue": "No test runs this call to another function",
+     "file": "src/more/logic/untested_calls.cpp",
+     "line": 42,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CAL-06",
+     "issue": "No test runs this call to another function",
+     "file": "src/more/logic/untested_calls.cpp",
+     "line": 50,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CAL-07",
+     "issue": "No test runs this call to another function",
+     "file": "src/more/logic/untested_calls.cpp",
+     "line": 58,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CAL-08",
+     "issue": "No test runs this call to another function",
+     "file": "src/more/logic/untested_calls.cpp",
+     "line": 66,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CAL-09",
+     "issue": "No test runs this call to another function",
+     "file": "src/more/logic/untested_calls.cpp",
+     "line": 74,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CAL-10",
+     "issue": "No test runs this call to another function",
+     "file": "src/more/logic/untested_calls.cpp",
+     "line": 82,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CAL-11",
+     "issue": "No test runs this call to another function",
+     "file": "src/more/logic/untested_calls.cpp",
+     "line": 90,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CAL-12",
+     "issue": "No test runs this call to another function",
+     "file": "src/more/logic/untested_calls.cpp",
+     "line": 98,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CAL-13",
+     "issue": "No test runs this call to another function",
+     "file": "src/more/logic/untested_calls.cpp",
+     "line": 106,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CAL-14",
+     "issue": "No test runs this call to another function",
+     "file": "src/more/logic/untested_calls.cpp",
+     "line": 114,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CAL-15",
+     "issue": "No test runs this call to another function",
+     "file": "src/more/logic/untested_calls.cpp",
+     "line": 122,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "UNC",
+   "name": "Functions that no test calls",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Test Case Granularity",
+   "checked_with": "the unit tests in tests/more",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-UNC-01",
+     "issue": "No test calls this function",
+     "file": "src/more/logic/untested_functions.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UNC-02",
+     "issue": "No test calls this function",
+     "file": "src/more/logic/untested_functions.cpp",
+     "line": 15,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UNC-03",
+     "issue": "No test calls this function",
+     "file": "src/more/logic/untested_functions.cpp",
+     "line": 20,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UNC-04",
+     "issue": "No test calls this function",
+     "file": "src/more/logic/untested_functions.cpp",
+     "line": 25,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UNC-05",
+     "issue": "No test calls this function",
+     "file": "src/more/logic/untested_functions.cpp",
+     "line": 30,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UNC-06",
+     "issue": "No test calls this function",
+     "file": "src/more/logic/untested_functions.cpp",
+     "line": 35,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UNC-07",
+     "issue": "No test calls this function",
+     "file": "src/more/logic/untested_functions.cpp",
+     "line": 40,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UNC-08",
+     "issue": "No test calls this function",
+     "file": "src/more/logic/untested_functions.cpp",
+     "line": 45,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UNC-09",
+     "issue": "No test calls this function",
+     "file": "src/more/logic/untested_functions.cpp",
+     "line": 50,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UNC-10",
+     "issue": "No test calls this function",
+     "file": "src/more/logic/untested_functions.cpp",
+     "line": 55,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UNC-11",
+     "issue": "No test calls this function",
+     "file": "src/more/logic/untested_functions.cpp",
+     "line": 60,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UNC-12",
+     "issue": "No test calls this function",
+     "file": "src/more/logic/untested_functions.cpp",
+     "line": 65,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UNC-13",
+     "issue": "No test calls this function",
+     "file": "src/more/logic/untested_functions.cpp",
+     "line": 70,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UNC-14",
+     "issue": "No test calls this function",
+     "file": "src/more/logic/untested_functions.cpp",
+     "line": 75,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UNC-15",
+     "issue": "No test calls this function",
+     "file": "src/more/logic/untested_functions.cpp",
+     "line": 80,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "UCF",
+   "name": "Functions that nothing calls",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Ghost Code Discovery",
+   "checked_with": "the ID in the file",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-UCF-01",
+     "issue": "Nothing in the project calls this function",
+     "file": "src/more/logic/uncalled_functions.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UCF-02",
+     "issue": "Nothing in the project calls this function",
+     "file": "src/more/logic/uncalled_functions.cpp",
+     "line": 15,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UCF-03",
+     "issue": "Nothing in the project calls this function",
+     "file": "src/more/logic/uncalled_functions.cpp",
+     "line": 20,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UCF-04",
+     "issue": "Nothing in the project calls this function",
+     "file": "src/more/logic/uncalled_functions.cpp",
+     "line": 25,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UCF-05",
+     "issue": "Nothing in the project calls this function",
+     "file": "src/more/logic/uncalled_functions.cpp",
+     "line": 30,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UCF-06",
+     "issue": "Nothing in the project calls this function",
+     "file": "src/more/logic/uncalled_functions.cpp",
+     "line": 35,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UCF-07",
+     "issue": "Nothing in the project calls this function",
+     "file": "src/more/logic/uncalled_functions.cpp",
+     "line": 40,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UCF-08",
+     "issue": "Nothing in the project calls this function",
+     "file": "src/more/logic/uncalled_functions.cpp",
+     "line": 45,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UCF-09",
+     "issue": "Nothing in the project calls this function",
+     "file": "src/more/logic/uncalled_functions.cpp",
+     "line": 50,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UCF-10",
+     "issue": "Nothing in the project calls this function",
+     "file": "src/more/logic/uncalled_functions.cpp",
+     "line": 55,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UCF-11",
+     "issue": "Nothing in the project calls this function",
+     "file": "src/more/logic/uncalled_functions.cpp",
+     "line": 60,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UCF-12",
+     "issue": "Nothing in the project calls this function",
+     "file": "src/more/logic/uncalled_functions.cpp",
+     "line": 65,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UCF-13",
+     "issue": "Nothing in the project calls this function",
+     "file": "src/more/logic/uncalled_functions.cpp",
+     "line": 70,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UCF-14",
+     "issue": "Nothing in the project calls this function",
+     "file": "src/more/logic/uncalled_functions.cpp",
+     "line": 75,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-UCF-15",
+     "issue": "Nothing in the project calls this function",
+     "file": "src/more/logic/uncalled_functions.cpp",
+     "line": 80,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "URC",
+   "name": "Statements that can never run",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [
+    "cppcheck"
+   ],
+   "metric": "Unreachable Logic Identification",
+   "checked_with": "clang -Wunreachable-code",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-URC-01",
+     "issue": "The statement after the return can never run",
+     "file": "src/more/logic/unreachable.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-URC-02",
+     "issue": "The statement after the return can never run",
+     "file": "src/more/logic/unreachable.cpp",
+     "line": 16,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-URC-03",
+     "issue": "The statement after the return can never run",
+     "file": "src/more/logic/unreachable.cpp",
+     "line": 22,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-URC-04",
+     "issue": "The statement after the return can never run",
+     "file": "src/more/logic/unreachable.cpp",
+     "line": 28,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-URC-05",
+     "issue": "The statement after the return can never run",
+     "file": "src/more/logic/unreachable.cpp",
+     "line": 34,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-URC-06",
+     "issue": "The statement after the return can never run",
+     "file": "src/more/logic/unreachable.cpp",
+     "line": 40,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-URC-07",
+     "issue": "The statement after the return can never run",
+     "file": "src/more/logic/unreachable.cpp",
+     "line": 46,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-URC-08",
+     "issue": "The statement after the return can never run",
+     "file": "src/more/logic/unreachable.cpp",
+     "line": 52,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-URC-09",
+     "issue": "The statement after the return can never run",
+     "file": "src/more/logic/unreachable.cpp",
+     "line": 58,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-URC-10",
+     "issue": "The statement after the return can never run",
+     "file": "src/more/logic/unreachable.cpp",
+     "line": 64,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-URC-11",
+     "issue": "The statement after the return can never run",
+     "file": "src/more/logic/unreachable.cpp",
+     "line": 70,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-URC-12",
+     "issue": "The statement after the return can never run",
+     "file": "src/more/logic/unreachable.cpp",
+     "line": 76,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-URC-13",
+     "issue": "The statement after the return can never run",
+     "file": "src/more/logic/unreachable.cpp",
+     "line": 82,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-URC-14",
+     "issue": "The statement after the return can never run",
+     "file": "src/more/logic/unreachable.cpp",
+     "line": 88,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-URC-15",
+     "issue": "The statement after the return can never run",
+     "file": "src/more/logic/unreachable.cpp",
+     "line": 94,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "AST",
+   "name": "Tests that check nothing",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Surface-Level Correctness",
+   "checked_with": "the ID in the file",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-AST-01",
+     "issue": "This test checks nothing, so it cannot fail",
+     "file": "tests/more/test_more.cpp",
+     "line": 11,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AST-02",
+     "issue": "This test checks nothing, so it cannot fail",
+     "file": "tests/more/test_more.cpp",
+     "line": 16,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AST-03",
+     "issue": "This test checks nothing, so it cannot fail",
+     "file": "tests/more/test_more.cpp",
+     "line": 21,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AST-04",
+     "issue": "This test checks nothing, so it cannot fail",
+     "file": "tests/more/test_more.cpp",
+     "line": 26,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AST-05",
+     "issue": "This test checks nothing, so it cannot fail",
+     "file": "tests/more/test_more.cpp",
+     "line": 31,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AST-06",
+     "issue": "This test checks nothing, so it cannot fail",
+     "file": "tests/more/test_more.cpp",
+     "line": 36,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AST-07",
+     "issue": "This test checks nothing, so it cannot fail",
+     "file": "tests/more/test_more.cpp",
+     "line": 41,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AST-08",
+     "issue": "This test checks nothing, so it cannot fail",
+     "file": "tests/more/test_more.cpp",
+     "line": 46,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AST-09",
+     "issue": "This test checks nothing, so it cannot fail",
+     "file": "tests/more/test_more.cpp",
+     "line": 51,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AST-10",
+     "issue": "This test checks nothing, so it cannot fail",
+     "file": "tests/more/test_more.cpp",
+     "line": 56,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AST-11",
+     "issue": "This test checks nothing, so it cannot fail",
+     "file": "tests/more/test_more.cpp",
+     "line": 61,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AST-12",
+     "issue": "This test checks nothing, so it cannot fail",
+     "file": "tests/more/test_more.cpp",
+     "line": 66,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AST-13",
+     "issue": "This test checks nothing, so it cannot fail",
+     "file": "tests/more/test_more.cpp",
+     "line": 71,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AST-14",
+     "issue": "This test checks nothing, so it cannot fail",
+     "file": "tests/more/test_more.cpp",
+     "line": 76,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AST-15",
+     "issue": "This test checks nothing, so it cannot fail",
+     "file": "tests/more/test_more.cpp",
+     "line": 81,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "ENT",
+   "name": "Entry points with unchecked input",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Entry Point Sanitization",
+   "checked_with": "semgrep rules on the source text",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-ENT-01",
+     "issue": "Request text goes into a database statement without a check",
+     "file": "src/more/scan/entry_points.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENT-02",
+     "issue": "Request text goes into a database statement without a check",
+     "file": "src/more/scan/entry_points.cpp",
+     "line": 15,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENT-03",
+     "issue": "Request text goes into a database statement without a check",
+     "file": "src/more/scan/entry_points.cpp",
+     "line": 20,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENT-04",
+     "issue": "Request text goes into a database statement without a check",
+     "file": "src/more/scan/entry_points.cpp",
+     "line": 25,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENT-05",
+     "issue": "Request text goes into a database statement without a check",
+     "file": "src/more/scan/entry_points.cpp",
+     "line": 30,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENT-06",
+     "issue": "Request text goes into a database statement without a check",
+     "file": "src/more/scan/entry_points.cpp",
+     "line": 35,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENT-07",
+     "issue": "Request text goes into a database statement without a check",
+     "file": "src/more/scan/entry_points.cpp",
+     "line": 40,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENT-08",
+     "issue": "Request text goes into a database statement without a check",
+     "file": "src/more/scan/entry_points.cpp",
+     "line": 45,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENT-09",
+     "issue": "Request text goes into a database statement without a check",
+     "file": "src/more/scan/entry_points.cpp",
+     "line": 50,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENT-10",
+     "issue": "Request text goes into a database statement without a check",
+     "file": "src/more/scan/entry_points.cpp",
+     "line": 55,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENT-11",
+     "issue": "Request text goes into a database statement without a check",
+     "file": "src/more/scan/entry_points.cpp",
+     "line": 60,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENT-12",
+     "issue": "Request text goes into a database statement without a check",
+     "file": "src/more/scan/entry_points.cpp",
+     "line": 65,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENT-13",
+     "issue": "Request text goes into a database statement without a check",
+     "file": "src/more/scan/entry_points.cpp",
+     "line": 70,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENT-14",
+     "issue": "Request text goes into a database statement without a check",
+     "file": "src/more/scan/entry_points.cpp",
+     "line": 75,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENT-15",
+     "issue": "Request text goes into a database statement without a check",
+     "file": "src/more/scan/entry_points.cpp",
+     "line": 80,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "SEN",
+   "name": "Secrets that reach a log",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Sensitive Information Tracking",
+   "checked_with": "semgrep rules on the source text",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-SEN-01",
+     "issue": "A secret value is written to the log",
+     "file": "src/more/scan/secret_to_log.cpp",
+     "line": 11,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SEN-02",
+     "issue": "A secret value is written to the log",
+     "file": "src/more/scan/secret_to_log.cpp",
+     "line": 16,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SEN-03",
+     "issue": "A secret value is written to the log",
+     "file": "src/more/scan/secret_to_log.cpp",
+     "line": 21,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SEN-04",
+     "issue": "A secret value is written to the log",
+     "file": "src/more/scan/secret_to_log.cpp",
+     "line": 26,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SEN-05",
+     "issue": "A secret value is written to the log",
+     "file": "src/more/scan/secret_to_log.cpp",
+     "line": 31,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SEN-06",
+     "issue": "A secret value is written to the log",
+     "file": "src/more/scan/secret_to_log.cpp",
+     "line": 36,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SEN-07",
+     "issue": "A secret value is written to the log",
+     "file": "src/more/scan/secret_to_log.cpp",
+     "line": 41,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SEN-08",
+     "issue": "A secret value is written to the log",
+     "file": "src/more/scan/secret_to_log.cpp",
+     "line": 46,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SEN-09",
+     "issue": "A secret value is written to the log",
+     "file": "src/more/scan/secret_to_log.cpp",
+     "line": 51,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SEN-10",
+     "issue": "A secret value is written to the log",
+     "file": "src/more/scan/secret_to_log.cpp",
+     "line": 56,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SEN-11",
+     "issue": "A secret value is written to the log",
+     "file": "src/more/scan/secret_to_log.cpp",
+     "line": 61,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SEN-12",
+     "issue": "A secret value is written to the log",
+     "file": "src/more/scan/secret_to_log.cpp",
+     "line": 66,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SEN-13",
+     "issue": "A secret value is written to the log",
+     "file": "src/more/scan/secret_to_log.cpp",
+     "line": 71,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SEN-14",
+     "issue": "A secret value is written to the log",
+     "file": "src/more/scan/secret_to_log.cpp",
+     "line": 76,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SEN-15",
+     "issue": "A secret value is written to the log",
+     "file": "src/more/scan/secret_to_log.cpp",
+     "line": 81,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "ACL",
+   "name": "Sensitive operations without a permission check",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Access Control Verification",
+   "checked_with": "semgrep rules on the source text",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-ACL-01",
+     "issue": "Records are deleted without a check of the user",
+     "file": "src/more/scan/no_permission_check.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ACL-02",
+     "issue": "Records are deleted without a check of the user",
+     "file": "src/more/scan/no_permission_check.cpp",
+     "line": 15,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ACL-03",
+     "issue": "Records are deleted without a check of the user",
+     "file": "src/more/scan/no_permission_check.cpp",
+     "line": 20,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ACL-04",
+     "issue": "Records are deleted without a check of the user",
+     "file": "src/more/scan/no_permission_check.cpp",
+     "line": 25,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ACL-05",
+     "issue": "Records are deleted without a check of the user",
+     "file": "src/more/scan/no_permission_check.cpp",
+     "line": 30,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ACL-06",
+     "issue": "Records are deleted without a check of the user",
+     "file": "src/more/scan/no_permission_check.cpp",
+     "line": 35,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ACL-07",
+     "issue": "Records are deleted without a check of the user",
+     "file": "src/more/scan/no_permission_check.cpp",
+     "line": 40,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ACL-08",
+     "issue": "Records are deleted without a check of the user",
+     "file": "src/more/scan/no_permission_check.cpp",
+     "line": 45,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ACL-09",
+     "issue": "Records are deleted without a check of the user",
+     "file": "src/more/scan/no_permission_check.cpp",
+     "line": 50,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ACL-10",
+     "issue": "Records are deleted without a check of the user",
+     "file": "src/more/scan/no_permission_check.cpp",
+     "line": 55,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ACL-11",
+     "issue": "Records are deleted without a check of the user",
+     "file": "src/more/scan/no_permission_check.cpp",
+     "line": 60,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ACL-12",
+     "issue": "Records are deleted without a check of the user",
+     "file": "src/more/scan/no_permission_check.cpp",
+     "line": 65,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ACL-13",
+     "issue": "Records are deleted without a check of the user",
+     "file": "src/more/scan/no_permission_check.cpp",
+     "line": 70,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ACL-14",
+     "issue": "Records are deleted without a check of the user",
+     "file": "src/more/scan/no_permission_check.cpp",
+     "line": 75,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ACL-15",
+     "issue": "Records are deleted without a check of the user",
+     "file": "src/more/scan/no_permission_check.cpp",
+     "line": 80,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "SUR",
+   "name": "Addresses open to everybody",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Exploit Surface Identification",
+   "checked_with": "semgrep rules on the source text",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-SUR-01",
+     "issue": "This address is open without a login",
+     "file": "src/more/scan/open_addresses.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUR-02",
+     "issue": "This address is open without a login",
+     "file": "src/more/scan/open_addresses.cpp",
+     "line": 18,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUR-03",
+     "issue": "This address is open without a login",
+     "file": "src/more/scan/open_addresses.cpp",
+     "line": 26,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUR-04",
+     "issue": "This address is open without a login",
+     "file": "src/more/scan/open_addresses.cpp",
+     "line": 34,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUR-05",
+     "issue": "This address is open without a login",
+     "file": "src/more/scan/open_addresses.cpp",
+     "line": 42,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUR-06",
+     "issue": "This address is open without a login",
+     "file": "src/more/scan/open_addresses.cpp",
+     "line": 50,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUR-07",
+     "issue": "This address is open without a login",
+     "file": "src/more/scan/open_addresses.cpp",
+     "line": 58,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUR-08",
+     "issue": "This address is open without a login",
+     "file": "src/more/scan/open_addresses.cpp",
+     "line": 66,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUR-09",
+     "issue": "This address is open without a login",
+     "file": "src/more/scan/open_addresses.cpp",
+     "line": 74,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUR-10",
+     "issue": "This address is open without a login",
+     "file": "src/more/scan/open_addresses.cpp",
+     "line": 82,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUR-11",
+     "issue": "This address is open without a login",
+     "file": "src/more/scan/open_addresses.cpp",
+     "line": 90,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUR-12",
+     "issue": "This address is open without a login",
+     "file": "src/more/scan/open_addresses.cpp",
+     "line": 98,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUR-13",
+     "issue": "This address is open without a login",
+     "file": "src/more/scan/open_addresses.cpp",
+     "line": 106,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUR-14",
+     "issue": "This address is open without a login",
+     "file": "src/more/scan/open_addresses.cpp",
+     "line": 114,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUR-15",
+     "issue": "This address is open without a login",
+     "file": "src/more/scan/open_addresses.cpp",
+     "line": 122,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "EVT",
+   "name": "Security events without a log entry",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Audit Trail Verification",
+   "checked_with": "a pattern search of the source text",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-EVT-01",
+     "issue": "A refused login leaves no log entry",
+     "file": "src/more/scan/silent_security_events.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-EVT-02",
+     "issue": "A refused login leaves no log entry",
+     "file": "src/more/scan/silent_security_events.cpp",
+     "line": 15,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-EVT-03",
+     "issue": "A refused login leaves no log entry",
+     "file": "src/more/scan/silent_security_events.cpp",
+     "line": 20,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-EVT-04",
+     "issue": "A refused login leaves no log entry",
+     "file": "src/more/scan/silent_security_events.cpp",
+     "line": 25,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-EVT-05",
+     "issue": "A refused login leaves no log entry",
+     "file": "src/more/scan/silent_security_events.cpp",
+     "line": 30,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-EVT-06",
+     "issue": "A refused login leaves no log entry",
+     "file": "src/more/scan/silent_security_events.cpp",
+     "line": 35,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-EVT-07",
+     "issue": "A refused login leaves no log entry",
+     "file": "src/more/scan/silent_security_events.cpp",
+     "line": 40,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-EVT-08",
+     "issue": "A refused login leaves no log entry",
+     "file": "src/more/scan/silent_security_events.cpp",
+     "line": 45,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-EVT-09",
+     "issue": "A refused login leaves no log entry",
+     "file": "src/more/scan/silent_security_events.cpp",
+     "line": 50,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-EVT-10",
+     "issue": "A refused login leaves no log entry",
+     "file": "src/more/scan/silent_security_events.cpp",
+     "line": 55,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-EVT-11",
+     "issue": "A refused login leaves no log entry",
+     "file": "src/more/scan/silent_security_events.cpp",
+     "line": 60,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-EVT-12",
+     "issue": "A refused login leaves no log entry",
+     "file": "src/more/scan/silent_security_events.cpp",
+     "line": 65,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-EVT-13",
+     "issue": "A refused login leaves no log entry",
+     "file": "src/more/scan/silent_security_events.cpp",
+     "line": 70,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-EVT-14",
+     "issue": "A refused login leaves no log entry",
+     "file": "src/more/scan/silent_security_events.cpp",
+     "line": 75,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-EVT-15",
+     "issue": "A refused login leaves no log entry",
+     "file": "src/more/scan/silent_security_events.cpp",
+     "line": 80,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "MUT",
+   "name": "Private lists that other code can change",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Data Integrity Audit",
+   "checked_with": "a pattern search of the source text",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-MUT-01",
+     "issue": "The function gives out a private list that the caller can change",
+     "file": "src/more/scan/shared_internals.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-MUT-02",
+     "issue": "The function gives out a private list that the caller can change",
+     "file": "src/more/scan/shared_internals.cpp",
+     "line": 19,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-MUT-03",
+     "issue": "The function gives out a private list that the caller can change",
+     "file": "src/more/scan/shared_internals.cpp",
+     "line": 28,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-MUT-04",
+     "issue": "The function gives out a private list that the caller can change",
+     "file": "src/more/scan/shared_internals.cpp",
+     "line": 37,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-MUT-05",
+     "issue": "The function gives out a private list that the caller can change",
+     "file": "src/more/scan/shared_internals.cpp",
+     "line": 46,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-MUT-06",
+     "issue": "The function gives out a private list that the caller can change",
+     "file": "src/more/scan/shared_internals.cpp",
+     "line": 55,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-MUT-07",
+     "issue": "The function gives out a private list that the caller can change",
+     "file": "src/more/scan/shared_internals.cpp",
+     "line": 64,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-MUT-08",
+     "issue": "The function gives out a private list that the caller can change",
+     "file": "src/more/scan/shared_internals.cpp",
+     "line": 73,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-MUT-09",
+     "issue": "The function gives out a private list that the caller can change",
+     "file": "src/more/scan/shared_internals.cpp",
+     "line": 82,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-MUT-10",
+     "issue": "The function gives out a private list that the caller can change",
+     "file": "src/more/scan/shared_internals.cpp",
+     "line": 91,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-MUT-11",
+     "issue": "The function gives out a private list that the caller can change",
+     "file": "src/more/scan/shared_internals.cpp",
+     "line": 100,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-MUT-12",
+     "issue": "The function gives out a private list that the caller can change",
+     "file": "src/more/scan/shared_internals.cpp",
+     "line": 109,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-MUT-13",
+     "issue": "The function gives out a private list that the caller can change",
+     "file": "src/more/scan/shared_internals.cpp",
+     "line": 118,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-MUT-14",
+     "issue": "The function gives out a private list that the caller can change",
+     "file": "src/more/scan/shared_internals.cpp",
+     "line": 127,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-MUT-15",
+     "issue": "The function gives out a private list that the caller can change",
+     "file": "src/more/scan/shared_internals.cpp",
+     "line": 136,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "NLP",
+   "name": "Loops inside loops",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Nested Loop Depth Count",
+   "checked_with": "a pattern search of the source text",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-NLP-01",
+     "issue": "A loop runs inside another loop",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 9,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NLP-02",
+     "issue": "A loop runs inside another loop",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 20,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NLP-03",
+     "issue": "A loop runs inside another loop",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 31,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NLP-04",
+     "issue": "A loop runs inside another loop",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 42,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NLP-05",
+     "issue": "A loop runs inside another loop",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 53,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NLP-06",
+     "issue": "A loop runs inside another loop",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 64,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NLP-07",
+     "issue": "A loop runs inside another loop",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 75,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NLP-08",
+     "issue": "A loop runs inside another loop",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 86,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NLP-09",
+     "issue": "A loop runs inside another loop",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 97,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NLP-10",
+     "issue": "A loop runs inside another loop",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 108,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NLP-11",
+     "issue": "A loop runs inside another loop",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 119,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NLP-12",
+     "issue": "A loop runs inside another loop",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 130,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NLP-13",
+     "issue": "A loop runs inside another loop",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 141,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NLP-14",
+     "issue": "A loop runs inside another loop",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 152,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NLP-15",
+     "issue": "A loop runs inside another loop",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 163,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "NPO",
+   "name": "One database query per item",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "N+1 Query Anti-Pattern Count",
+   "checked_with": "semgrep rules on the source text",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-NPO-01",
+     "issue": "The loop sends one query for each item",
+     "file": "src/more/scan/query_per_item.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NPO-02",
+     "issue": "The loop sends one query for each item",
+     "file": "src/more/scan/query_per_item.cpp",
+     "line": 20,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NPO-03",
+     "issue": "The loop sends one query for each item",
+     "file": "src/more/scan/query_per_item.cpp",
+     "line": 30,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NPO-04",
+     "issue": "The loop sends one query for each item",
+     "file": "src/more/scan/query_per_item.cpp",
+     "line": 40,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NPO-05",
+     "issue": "The loop sends one query for each item",
+     "file": "src/more/scan/query_per_item.cpp",
+     "line": 50,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NPO-06",
+     "issue": "The loop sends one query for each item",
+     "file": "src/more/scan/query_per_item.cpp",
+     "line": 60,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NPO-07",
+     "issue": "The loop sends one query for each item",
+     "file": "src/more/scan/query_per_item.cpp",
+     "line": 70,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NPO-08",
+     "issue": "The loop sends one query for each item",
+     "file": "src/more/scan/query_per_item.cpp",
+     "line": 80,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NPO-09",
+     "issue": "The loop sends one query for each item",
+     "file": "src/more/scan/query_per_item.cpp",
+     "line": 90,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NPO-10",
+     "issue": "The loop sends one query for each item",
+     "file": "src/more/scan/query_per_item.cpp",
+     "line": 100,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NPO-11",
+     "issue": "The loop sends one query for each item",
+     "file": "src/more/scan/query_per_item.cpp",
+     "line": 110,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NPO-12",
+     "issue": "The loop sends one query for each item",
+     "file": "src/more/scan/query_per_item.cpp",
+     "line": 120,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NPO-13",
+     "issue": "The loop sends one query for each item",
+     "file": "src/more/scan/query_per_item.cpp",
+     "line": 130,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NPO-14",
+     "issue": "The loop sends one query for each item",
+     "file": "src/more/scan/query_per_item.cpp",
+     "line": 140,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NPO-15",
+     "issue": "The loop sends one query for each item",
+     "file": "src/more/scan/query_per_item.cpp",
+     "line": 150,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "ALC",
+   "name": "Large memory blocks requested in a loop",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Large Allocation in Loop Count",
+   "checked_with": "a pattern search of the source text",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-ALC-01",
+     "issue": "Each pass of the loop requests a new large block",
+     "file": "src/more/scan/allocation_in_loop.cpp",
+     "line": 11,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALC-02",
+     "issue": "Each pass of the loop requests a new large block",
+     "file": "src/more/scan/allocation_in_loop.cpp",
+     "line": 21,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALC-03",
+     "issue": "Each pass of the loop requests a new large block",
+     "file": "src/more/scan/allocation_in_loop.cpp",
+     "line": 31,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALC-04",
+     "issue": "Each pass of the loop requests a new large block",
+     "file": "src/more/scan/allocation_in_loop.cpp",
+     "line": 41,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALC-05",
+     "issue": "Each pass of the loop requests a new large block",
+     "file": "src/more/scan/allocation_in_loop.cpp",
+     "line": 51,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALC-06",
+     "issue": "Each pass of the loop requests a new large block",
+     "file": "src/more/scan/allocation_in_loop.cpp",
+     "line": 61,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALC-07",
+     "issue": "Each pass of the loop requests a new large block",
+     "file": "src/more/scan/allocation_in_loop.cpp",
+     "line": 71,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALC-08",
+     "issue": "Each pass of the loop requests a new large block",
+     "file": "src/more/scan/allocation_in_loop.cpp",
+     "line": 81,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALC-09",
+     "issue": "Each pass of the loop requests a new large block",
+     "file": "src/more/scan/allocation_in_loop.cpp",
+     "line": 91,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALC-10",
+     "issue": "Each pass of the loop requests a new large block",
+     "file": "src/more/scan/allocation_in_loop.cpp",
+     "line": 101,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALC-11",
+     "issue": "Each pass of the loop requests a new large block",
+     "file": "src/more/scan/allocation_in_loop.cpp",
+     "line": 111,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALC-12",
+     "issue": "Each pass of the loop requests a new large block",
+     "file": "src/more/scan/allocation_in_loop.cpp",
+     "line": 121,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALC-13",
+     "issue": "Each pass of the loop requests a new large block",
+     "file": "src/more/scan/allocation_in_loop.cpp",
+     "line": 131,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALC-14",
+     "issue": "Each pass of the loop requests a new large block",
+     "file": "src/more/scan/allocation_in_loop.cpp",
+     "line": 141,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALC-15",
+     "issue": "Each pass of the loop requests a new large block",
+     "file": "src/more/scan/allocation_in_loop.cpp",
+     "line": 151,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "RAC",
+   "name": "Shared values without a lock",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Race Condition Risk Count",
+   "checked_with": "ThreadSanitizer",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-RAC-01",
+     "issue": "Two threads change the same value without a lock",
+     "file": "src/more/scan/races.cpp",
+     "line": 26,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RAC-02",
+     "issue": "Two threads change the same value without a lock",
+     "file": "src/more/scan/races.cpp",
+     "line": 35,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RAC-03",
+     "issue": "Two threads change the same value without a lock",
+     "file": "src/more/scan/races.cpp",
+     "line": 44,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RAC-04",
+     "issue": "Two threads change the same value without a lock",
+     "file": "src/more/scan/races.cpp",
+     "line": 53,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RAC-05",
+     "issue": "Two threads change the same value without a lock",
+     "file": "src/more/scan/races.cpp",
+     "line": 62,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RAC-06",
+     "issue": "Two threads change the same value without a lock",
+     "file": "src/more/scan/races.cpp",
+     "line": 71,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RAC-07",
+     "issue": "Two threads change the same value without a lock",
+     "file": "src/more/scan/races.cpp",
+     "line": 80,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RAC-08",
+     "issue": "Two threads change the same value without a lock",
+     "file": "src/more/scan/races.cpp",
+     "line": 89,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RAC-09",
+     "issue": "Two threads change the same value without a lock",
+     "file": "src/more/scan/races.cpp",
+     "line": 98,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RAC-10",
+     "issue": "Two threads change the same value without a lock",
+     "file": "src/more/scan/races.cpp",
+     "line": 107,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RAC-11",
+     "issue": "Two threads change the same value without a lock",
+     "file": "src/more/scan/races.cpp",
+     "line": 116,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RAC-12",
+     "issue": "Two threads change the same value without a lock",
+     "file": "src/more/scan/races.cpp",
+     "line": 125,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RAC-13",
+     "issue": "Two threads change the same value without a lock",
+     "file": "src/more/scan/races.cpp",
+     "line": 134,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RAC-14",
+     "issue": "Two threads change the same value without a lock",
+     "file": "src/more/scan/races.cpp",
+     "line": 143,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RAC-15",
+     "issue": "Two threads change the same value without a lock",
+     "file": "src/more/scan/races.cpp",
+     "line": 152,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "NAM",
+   "name": "Names that break the naming rule",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Semantic Consistency Score",
+   "checked_with": "clang-tidy",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-NAM-01",
+     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
+     "file": "src/more/scan/names.cpp",
+     "line": 9,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NAM-02",
+     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
+     "file": "src/more/scan/names.cpp",
+     "line": 14,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NAM-03",
+     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
+     "file": "src/more/scan/names.cpp",
+     "line": 19,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NAM-04",
+     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
+     "file": "src/more/scan/names.cpp",
+     "line": 24,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NAM-05",
+     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
+     "file": "src/more/scan/names.cpp",
+     "line": 29,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NAM-06",
+     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
+     "file": "src/more/scan/names.cpp",
+     "line": 34,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NAM-07",
+     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
+     "file": "src/more/scan/names.cpp",
+     "line": 39,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NAM-08",
+     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
+     "file": "src/more/scan/names.cpp",
+     "line": 44,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NAM-09",
+     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
+     "file": "src/more/scan/names.cpp",
+     "line": 49,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NAM-10",
+     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
+     "file": "src/more/scan/names.cpp",
+     "line": 54,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NAM-11",
+     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
+     "file": "src/more/scan/names.cpp",
+     "line": 59,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NAM-12",
+     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
+     "file": "src/more/scan/names.cpp",
+     "line": 64,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NAM-13",
+     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
+     "file": "src/more/scan/names.cpp",
+     "line": 69,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NAM-14",
+     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
+     "file": "src/more/scan/names.cpp",
+     "line": 74,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NAM-15",
+     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
+     "file": "src/more/scan/names.cpp",
+     "line": 79,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "SUP",
+   "name": "Warnings marked as false alarms",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Accuracy Tuning",
+   "checked_with": "the ID in the file",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-SUP-01",
+     "issue": "A warning is switched off without a reason",
+     "file": "src/more/scan/false_alarms.cpp",
+     "line": 9,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUP-02",
+     "issue": "A warning is switched off without a reason",
+     "file": "src/more/scan/false_alarms.cpp",
+     "line": 14,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUP-03",
+     "issue": "A warning is switched off without a reason",
+     "file": "src/more/scan/false_alarms.cpp",
+     "line": 19,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUP-04",
+     "issue": "A warning is switched off without a reason",
+     "file": "src/more/scan/false_alarms.cpp",
+     "line": 24,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUP-05",
+     "issue": "A warning is switched off without a reason",
+     "file": "src/more/scan/false_alarms.cpp",
+     "line": 29,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUP-06",
+     "issue": "A warning is switched off without a reason",
+     "file": "src/more/scan/false_alarms.cpp",
+     "line": 34,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUP-07",
+     "issue": "A warning is switched off without a reason",
+     "file": "src/more/scan/false_alarms.cpp",
+     "line": 39,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUP-08",
+     "issue": "A warning is switched off without a reason",
+     "file": "src/more/scan/false_alarms.cpp",
+     "line": 44,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUP-09",
+     "issue": "A warning is switched off without a reason",
+     "file": "src/more/scan/false_alarms.cpp",
+     "line": 49,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUP-10",
+     "issue": "A warning is switched off without a reason",
+     "file": "src/more/scan/false_alarms.cpp",
+     "line": 54,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUP-11",
+     "issue": "A warning is switched off without a reason",
+     "file": "src/more/scan/false_alarms.cpp",
+     "line": 59,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUP-12",
+     "issue": "A warning is switched off without a reason",
+     "file": "src/more/scan/false_alarms.cpp",
+     "line": 64,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUP-13",
+     "issue": "A warning is switched off without a reason",
+     "file": "src/more/scan/false_alarms.cpp",
+     "line": 69,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUP-14",
+     "issue": "A warning is switched off without a reason",
+     "file": "src/more/scan/false_alarms.cpp",
+     "line": 74,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-SUP-15",
+     "issue": "A warning is switched off without a reason",
+     "file": "src/more/scan/false_alarms.cpp",
+     "line": 79,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "PRJ",
+   "name": "Code that breaks a rule of this project",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Project-Specific Enforcement",
+   "checked_with": "semgrep rules on the source text",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-PRJ-01",
+     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
+     "file": "src/more/scan/project_rule.cpp",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRJ-02",
+     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
+     "file": "src/more/scan/project_rule.cpp",
+     "line": 15,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRJ-03",
+     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
+     "file": "src/more/scan/project_rule.cpp",
+     "line": 20,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRJ-04",
+     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
+     "file": "src/more/scan/project_rule.cpp",
+     "line": 25,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRJ-05",
+     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
+     "file": "src/more/scan/project_rule.cpp",
+     "line": 30,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRJ-06",
+     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
+     "file": "src/more/scan/project_rule.cpp",
+     "line": 35,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRJ-07",
+     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
+     "file": "src/more/scan/project_rule.cpp",
+     "line": 40,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRJ-08",
+     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
+     "file": "src/more/scan/project_rule.cpp",
+     "line": 45,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRJ-09",
+     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
+     "file": "src/more/scan/project_rule.cpp",
+     "line": 50,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRJ-10",
+     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
+     "file": "src/more/scan/project_rule.cpp",
+     "line": 55,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRJ-11",
+     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
+     "file": "src/more/scan/project_rule.cpp",
+     "line": 60,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRJ-12",
+     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
+     "file": "src/more/scan/project_rule.cpp",
+     "line": 65,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRJ-13",
+     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
+     "file": "src/more/scan/project_rule.cpp",
+     "line": 70,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRJ-14",
+     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
+     "file": "src/more/scan/project_rule.cpp",
+     "line": 75,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRJ-15",
+     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
+     "file": "src/more/scan/project_rule.cpp",
+     "line": 80,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "BLD",
+   "name": "Code that makes the build slow",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Build Duration (seconds)",
+   "checked_with": "build time with and without this file",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-BLD-01",
+     "issue": "The compiler must run this long calculation during the build",
+     "file": "src/more/build/slow_build.cpp",
+     "line": 17,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-BLD-02",
+     "issue": "The compiler must run this long calculation during the build",
+     "file": "src/more/build/slow_build.cpp",
+     "line": 20,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-BLD-03",
+     "issue": "The compiler must run this long calculation during the build",
+     "file": "src/more/build/slow_build.cpp",
+     "line": 23,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-BLD-04",
+     "issue": "The compiler must run this long calculation during the build",
+     "file": "src/more/build/slow_build.cpp",
+     "line": 26,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-BLD-05",
+     "issue": "The compiler must run this long calculation during the build",
+     "file": "src/more/build/slow_build.cpp",
+     "line": 29,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-BLD-06",
+     "issue": "The compiler must run this long calculation during the build",
+     "file": "src/more/build/slow_build.cpp",
+     "line": 32,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-BLD-07",
+     "issue": "The compiler must run this long calculation during the build",
+     "file": "src/more/build/slow_build.cpp",
+     "line": 35,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-BLD-08",
+     "issue": "The compiler must run this long calculation during the build",
+     "file": "src/more/build/slow_build.cpp",
+     "line": 38,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-BLD-09",
+     "issue": "The compiler must run this long calculation during the build",
+     "file": "src/more/build/slow_build.cpp",
+     "line": 41,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-BLD-10",
+     "issue": "The compiler must run this long calculation during the build",
+     "file": "src/more/build/slow_build.cpp",
+     "line": 44,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-BLD-11",
+     "issue": "The compiler must run this long calculation during the build",
+     "file": "src/more/build/slow_build.cpp",
+     "line": 47,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-BLD-12",
+     "issue": "The compiler must run this long calculation during the build",
+     "file": "src/more/build/slow_build.cpp",
+     "line": 50,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-BLD-13",
+     "issue": "The compiler must run this long calculation during the build",
+     "file": "src/more/build/slow_build.cpp",
+     "line": 53,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-BLD-14",
+     "issue": "The compiler must run this long calculation during the build",
+     "file": "src/more/build/slow_build.cpp",
+     "line": 56,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-BLD-15",
+     "issue": "The compiler must run this long calculation during the build",
+     "file": "src/more/build/slow_build.cpp",
+     "line": 59,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "CIR",
+   "name": "Files that include each other in a circle",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Circular Dependency Count",
+   "checked_with": "clang-tidy",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-CIR-01",
+     "issue": "Two files include each other",
+     "file": "include/kf/more/circle/invoice_head.hpp",
+     "line": 3,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CIR-02",
+     "issue": "Two files include each other",
+     "file": "include/kf/more/circle/order_head.hpp",
+     "line": 3,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CIR-03",
+     "issue": "Two files include each other",
+     "file": "include/kf/more/circle/sensor_head.hpp",
+     "line": 3,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CIR-04",
+     "issue": "Two files include each other",
+     "file": "include/kf/more/circle/battery_head.hpp",
+     "line": 3,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CIR-05",
+     "issue": "Two files include each other",
+     "file": "include/kf/more/circle/motor_head.hpp",
+     "line": 3,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CIR-06",
+     "issue": "Two files include each other",
+     "file": "include/kf/more/circle/valve_head.hpp",
+     "line": 3,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CIR-07",
+     "issue": "Two files include each other",
+     "file": "include/kf/more/circle/parcel_head.hpp",
+     "line": 3,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CIR-08",
+     "issue": "Two files include each other",
+     "file": "include/kf/more/circle/ticket_head.hpp",
+     "line": 3,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CIR-09",
+     "issue": "Two files include each other",
+     "file": "include/kf/more/circle/route_head.hpp",
+     "line": 3,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CIR-10",
+     "issue": "Two files include each other",
+     "file": "include/kf/more/circle/meter_head.hpp",
+     "line": 3,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CIR-11",
+     "issue": "Two files include each other",
+     "file": "include/kf/more/circle/boiler_head.hpp",
+     "line": 3,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CIR-12",
+     "issue": "Two files include each other",
+     "file": "include/kf/more/circle/camera_head.hpp",
+     "line": 3,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CIR-13",
+     "issue": "Two files include each other",
+     "file": "include/kf/more/circle/printer_head.hpp",
+     "line": 3,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CIR-14",
+     "issue": "Two files include each other",
+     "file": "include/kf/more/circle/scanner_head.hpp",
+     "line": 3,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-CIR-15",
+     "issue": "Two files include each other",
+     "file": "include/kf/more/circle/antenna_head.hpp",
+     "line": 3,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "ENV",
+   "name": "Lint settings that are not valid",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Environment Standardization",
+   "checked_with": "clang-tidy --verify-config",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-ENV-01",
+     "issue": "Clang-tidy does not know this setting",
+     "file": "config/lint/.clang-tidy",
+     "line": 8,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENV-02",
+     "issue": "Clang-tidy does not know this setting",
+     "file": "config/lint/.clang-tidy",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENV-03",
+     "issue": "Clang-tidy does not know this setting",
+     "file": "config/lint/.clang-tidy",
+     "line": 12,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENV-04",
+     "issue": "Clang-tidy does not know this setting",
+     "file": "config/lint/.clang-tidy",
+     "line": 14,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENV-05",
+     "issue": "Clang-tidy does not know this setting",
+     "file": "config/lint/.clang-tidy",
+     "line": 16,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENV-06",
+     "issue": "Clang-tidy does not know this setting",
+     "file": "config/lint/.clang-tidy",
+     "line": 18,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENV-07",
+     "issue": "Clang-tidy does not know this setting",
+     "file": "config/lint/.clang-tidy",
+     "line": 20,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENV-08",
+     "issue": "Clang-tidy does not know this setting",
+     "file": "config/lint/.clang-tidy",
+     "line": 22,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENV-09",
+     "issue": "Clang-tidy does not know this setting",
+     "file": "config/lint/.clang-tidy",
+     "line": 24,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENV-10",
+     "issue": "Clang-tidy does not know this setting",
+     "file": "config/lint/.clang-tidy",
+     "line": 26,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENV-11",
+     "issue": "Clang-tidy does not know this setting",
+     "file": "config/lint/.clang-tidy",
+     "line": 28,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENV-12",
+     "issue": "Clang-tidy does not know this setting",
+     "file": "config/lint/.clang-tidy",
+     "line": 30,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENV-13",
+     "issue": "Clang-tidy does not know this setting",
+     "file": "config/lint/.clang-tidy",
+     "line": 32,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENV-14",
+     "issue": "Clang-tidy does not know this setting",
+     "file": "config/lint/.clang-tidy",
+     "line": 34,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ENV-15",
+     "issue": "Clang-tidy does not know this setting",
+     "file": "config/lint/.clang-tidy",
+     "line": 36,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "GAT",
+   "name": "Lint jobs that cannot stop a change",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Automated Gatekeeping",
+   "checked_with": "the setting in the file",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-GAT-01",
+     "issue": "The lint job may fail and the pipeline still passes",
+     "file": ".gitlab-ci.yml",
+     "line": 5,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-GAT-02",
+     "issue": "The lint job may fail and the pipeline still passes",
+     "file": ".gitlab-ci.yml",
+     "line": 12,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-GAT-03",
+     "issue": "The lint job may fail and the pipeline still passes",
+     "file": ".gitlab-ci.yml",
+     "line": 19,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-GAT-04",
+     "issue": "The lint job may fail and the pipeline still passes",
+     "file": ".gitlab-ci.yml",
+     "line": 26,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-GAT-05",
+     "issue": "The lint job may fail and the pipeline still passes",
+     "file": ".gitlab-ci.yml",
+     "line": 33,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-GAT-06",
+     "issue": "The lint job may fail and the pipeline still passes",
+     "file": ".gitlab-ci.yml",
+     "line": 40,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-GAT-07",
+     "issue": "The lint job may fail and the pipeline still passes",
+     "file": ".gitlab-ci.yml",
+     "line": 47,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-GAT-08",
+     "issue": "The lint job may fail and the pipeline still passes",
+     "file": ".gitlab-ci.yml",
+     "line": 54,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-GAT-09",
+     "issue": "The lint job may fail and the pipeline still passes",
+     "file": ".gitlab-ci.yml",
+     "line": 61,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-GAT-10",
+     "issue": "The lint job may fail and the pipeline still passes",
+     "file": ".gitlab-ci.yml",
+     "line": 68,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-GAT-11",
+     "issue": "The lint job may fail and the pipeline still passes",
+     "file": ".gitlab-ci.yml",
+     "line": 75,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-GAT-12",
+     "issue": "The lint job may fail and the pipeline still passes",
+     "file": ".gitlab-ci.yml",
+     "line": 82,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-GAT-13",
+     "issue": "The lint job may fail and the pipeline still passes",
+     "file": ".gitlab-ci.yml",
+     "line": 89,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-GAT-14",
+     "issue": "The lint job may fail and the pipeline still passes",
+     "file": ".gitlab-ci.yml",
+     "line": 96,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-GAT-15",
+     "issue": "The lint job may fail and the pipeline still passes",
+     "file": ".gitlab-ci.yml",
+     "line": 103,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "PRE",
+   "name": "Commit checks that never block",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Pre-Commit Block Rate",
+   "checked_with": "the setting in the file",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-PRE-01",
+     "issue": "This check runs only by hand, so it never blocks a commit",
+     "file": ".pre-commit-config.yaml",
+     "line": 8,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRE-02",
+     "issue": "This check runs only by hand, so it never blocks a commit",
+     "file": ".pre-commit-config.yaml",
+     "line": 14,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRE-03",
+     "issue": "This check runs only by hand, so it never blocks a commit",
+     "file": ".pre-commit-config.yaml",
+     "line": 20,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRE-04",
+     "issue": "This check runs only by hand, so it never blocks a commit",
+     "file": ".pre-commit-config.yaml",
+     "line": 26,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRE-05",
+     "issue": "This check runs only by hand, so it never blocks a commit",
+     "file": ".pre-commit-config.yaml",
+     "line": 32,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRE-06",
+     "issue": "This check runs only by hand, so it never blocks a commit",
+     "file": ".pre-commit-config.yaml",
+     "line": 38,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRE-07",
+     "issue": "This check runs only by hand, so it never blocks a commit",
+     "file": ".pre-commit-config.yaml",
+     "line": 44,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRE-08",
+     "issue": "This check runs only by hand, so it never blocks a commit",
+     "file": ".pre-commit-config.yaml",
+     "line": 50,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRE-09",
+     "issue": "This check runs only by hand, so it never blocks a commit",
+     "file": ".pre-commit-config.yaml",
+     "line": 56,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRE-10",
+     "issue": "This check runs only by hand, so it never blocks a commit",
+     "file": ".pre-commit-config.yaml",
+     "line": 62,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRE-11",
+     "issue": "This check runs only by hand, so it never blocks a commit",
+     "file": ".pre-commit-config.yaml",
+     "line": 68,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRE-12",
+     "issue": "This check runs only by hand, so it never blocks a commit",
+     "file": ".pre-commit-config.yaml",
+     "line": 74,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRE-13",
+     "issue": "This check runs only by hand, so it never blocks a commit",
+     "file": ".pre-commit-config.yaml",
+     "line": 80,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRE-14",
+     "issue": "This check runs only by hand, so it never blocks a commit",
+     "file": ".pre-commit-config.yaml",
+     "line": 86,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRE-15",
+     "issue": "This check runs only by hand, so it never blocks a commit",
+     "file": ".pre-commit-config.yaml",
+     "line": 92,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "OLD",
+   "name": "Old libraries with a known weakness",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Supply Chain Security; Known CVE Count; Mitigation Effort Ranking; Version Lag Assessment; Trust Integrity Verification",
+   "checked_with": "the public CVE records",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-OLD-01",
+     "issue": "Old version with a known weakness and no checksum",
+     "file": "third_party/old_packages.txt",
+     "line": 6,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-OLD-02",
+     "issue": "Old version with a known weakness and no checksum",
+     "file": "third_party/old_packages.txt",
+     "line": 8,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-OLD-03",
+     "issue": "Old version with a known weakness and no checksum",
+     "file": "third_party/old_packages.txt",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-OLD-04",
+     "issue": "Old version with a known weakness and no checksum",
+     "file": "third_party/old_packages.txt",
+     "line": 12,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-OLD-05",
+     "issue": "Old version with a known weakness and no checksum",
+     "file": "third_party/old_packages.txt",
+     "line": 14,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-OLD-06",
+     "issue": "Old version with a known weakness and no checksum",
+     "file": "third_party/old_packages.txt",
+     "line": 16,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-OLD-07",
+     "issue": "Old version with a known weakness and no checksum",
+     "file": "third_party/old_packages.txt",
+     "line": 18,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-OLD-08",
+     "issue": "Old version with a known weakness and no checksum",
+     "file": "third_party/old_packages.txt",
+     "line": 20,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-OLD-09",
+     "issue": "Old version with a known weakness and no checksum",
+     "file": "third_party/old_packages.txt",
+     "line": 22,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-OLD-10",
+     "issue": "Old version with a known weakness and no checksum",
+     "file": "third_party/old_packages.txt",
+     "line": 24,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-OLD-11",
+     "issue": "Old version with a known weakness and no checksum",
+     "file": "third_party/old_packages.txt",
+     "line": 26,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-OLD-12",
+     "issue": "Old version with a known weakness and no checksum",
+     "file": "third_party/old_packages.txt",
+     "line": 28,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-OLD-13",
+     "issue": "Old version with a known weakness and no checksum",
+     "file": "third_party/old_packages.txt",
+     "line": 30,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-OLD-14",
+     "issue": "Old version with a known weakness and no checksum",
+     "file": "third_party/old_packages.txt",
+     "line": 32,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-OLD-15",
+     "issue": "Old version with a known weakness and no checksum",
+     "file": "third_party/old_packages.txt",
+     "line": 34,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "ARC",
+   "name": "Libraries that nobody maintains",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Community Vitality Tracking",
+   "checked_with": "the archived mark on GitHub",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-ARC-01",
+     "issue": "The project is archived",
+     "file": "third_party/stopped_projects.txt",
+     "line": 5,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ARC-02",
+     "issue": "The project is archived",
+     "file": "third_party/stopped_projects.txt",
+     "line": 7,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ARC-03",
+     "issue": "The project is archived",
+     "file": "third_party/stopped_projects.txt",
+     "line": 9,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ARC-04",
+     "issue": "The project is archived",
+     "file": "third_party/stopped_projects.txt",
+     "line": 11,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ARC-05",
+     "issue": "The project is archived",
+     "file": "third_party/stopped_projects.txt",
+     "line": 13,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ARC-06",
+     "issue": "The project is archived",
+     "file": "third_party/stopped_projects.txt",
+     "line": 15,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ARC-07",
+     "issue": "The project is archived",
+     "file": "third_party/stopped_projects.txt",
+     "line": 17,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ARC-08",
+     "issue": "The project is archived",
+     "file": "third_party/stopped_projects.txt",
+     "line": 19,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ARC-09",
+     "issue": "The project is archived",
+     "file": "third_party/stopped_projects.txt",
+     "line": 21,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ARC-10",
+     "issue": "The project is archived",
+     "file": "third_party/stopped_projects.txt",
+     "line": 23,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ARC-11",
+     "issue": "The project is archived",
+     "file": "third_party/stopped_projects.txt",
+     "line": 25,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ARC-12",
+     "issue": "The project is archived",
+     "file": "third_party/stopped_projects.txt",
+     "line": 27,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ARC-13",
+     "issue": "The project is archived",
+     "file": "third_party/stopped_projects.txt",
+     "line": 29,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ARC-14",
+     "issue": "The project is archived",
+     "file": "third_party/stopped_projects.txt",
+     "line": 31,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ARC-15",
+     "issue": "The project is archived",
+     "file": "third_party/stopped_projects.txt",
+     "line": 33,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "HID",
+   "name": "Packages that nobody chose",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Hidden Relationship Mapping",
+   "checked_with": "the ID in the file",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-HID-01",
+     "issue": "Package that only another package asks for",
+     "file": "third_party/hidden_packages.txt",
+     "line": 6,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-HID-02",
+     "issue": "Package that only another package asks for",
+     "file": "third_party/hidden_packages.txt",
+     "line": 8,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-HID-03",
+     "issue": "Package that only another package asks for",
+     "file": "third_party/hidden_packages.txt",
+     "line": 10,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-HID-04",
+     "issue": "Package that only another package asks for",
+     "file": "third_party/hidden_packages.txt",
+     "line": 12,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-HID-05",
+     "issue": "Package that only another package asks for",
+     "file": "third_party/hidden_packages.txt",
+     "line": 14,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-HID-06",
+     "issue": "Package that only another package asks for",
+     "file": "third_party/hidden_packages.txt",
+     "line": 16,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-HID-07",
+     "issue": "Package that only another package asks for",
+     "file": "third_party/hidden_packages.txt",
+     "line": 18,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-HID-08",
+     "issue": "Package that only another package asks for",
+     "file": "third_party/hidden_packages.txt",
+     "line": 20,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-HID-09",
+     "issue": "Package that only another package asks for",
+     "file": "third_party/hidden_packages.txt",
+     "line": 22,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-HID-10",
+     "issue": "Package that only another package asks for",
+     "file": "third_party/hidden_packages.txt",
+     "line": 24,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-HID-11",
+     "issue": "Package that only another package asks for",
+     "file": "third_party/hidden_packages.txt",
+     "line": 26,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-HID-12",
+     "issue": "Package that only another package asks for",
+     "file": "third_party/hidden_packages.txt",
+     "line": 28,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-HID-13",
+     "issue": "Package that only another package asks for",
+     "file": "third_party/hidden_packages.txt",
+     "line": 30,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-HID-14",
+     "issue": "Package that only another package asks for",
+     "file": "third_party/hidden_packages.txt",
+     "line": 32,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-HID-15",
+     "issue": "Package that only another package asks for",
+     "file": "third_party/hidden_packages.txt",
+     "line": 34,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "ALR",
+   "name": "Libraries without update alerts",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Real-Time Alerting",
+   "checked_with": "the ID in the file",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-ALR-01",
+     "issue": "Update alerts are switched off for this library",
+     "file": "third_party/renovate.json5",
+     "line": 7,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-02",
+     "issue": "Update alerts are switched off for this library",
+     "file": "third_party/renovate.json5",
+     "line": 9,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-03",
+     "issue": "Update alerts are switched off for this library",
+     "file": "third_party/renovate.json5",
+     "line": 11,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-04",
+     "issue": "Update alerts are switched off for this library",
+     "file": "third_party/renovate.json5",
+     "line": 13,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-05",
+     "issue": "Update alerts are switched off for this library",
+     "file": "third_party/renovate.json5",
+     "line": 15,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-06",
+     "issue": "Update alerts are switched off for this library",
+     "file": "third_party/renovate.json5",
+     "line": 17,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-07",
+     "issue": "Update alerts are switched off for this library",
+     "file": "third_party/renovate.json5",
+     "line": 19,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-08",
+     "issue": "Update alerts are switched off for this library",
+     "file": "third_party/renovate.json5",
+     "line": 21,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-09",
+     "issue": "Update alerts are switched off for this library",
+     "file": "third_party/renovate.json5",
+     "line": 23,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-10",
+     "issue": "Update alerts are switched off for this library",
+     "file": "third_party/renovate.json5",
+     "line": 25,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-11",
+     "issue": "Update alerts are switched off for this library",
+     "file": "third_party/renovate.json5",
+     "line": 27,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-12",
+     "issue": "Update alerts are switched off for this library",
+     "file": "third_party/renovate.json5",
+     "line": 29,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-13",
+     "issue": "Update alerts are switched off for this library",
+     "file": "third_party/renovate.json5",
+     "line": 31,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-14",
+     "issue": "Update alerts are switched off for this library",
+     "file": "third_party/renovate.json5",
+     "line": 33,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-15",
+     "issue": "Update alerts are switched off for this library",
+     "file": "third_party/renovate.json5",
+     "line": 35,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "ADM",
+   "name": "Accounts with too many rights",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Overprivileged Account Count",
+   "checked_with": "the ID in the file",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-ADM-01",
+     "issue": "This account is an administrator without need",
+     "file": "infra/github_access.tf",
+     "line": 5,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ADM-02",
+     "issue": "This account is an administrator without need",
+     "file": "infra/github_access.tf",
+     "line": 21,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ADM-03",
+     "issue": "This account is an administrator without need",
+     "file": "infra/github_access.tf",
+     "line": 37,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ADM-04",
+     "issue": "This account is an administrator without need",
+     "file": "infra/github_access.tf",
+     "line": 53,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ADM-05",
+     "issue": "This account is an administrator without need",
+     "file": "infra/github_access.tf",
+     "line": 69,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ADM-06",
+     "issue": "This account is an administrator without need",
+     "file": "infra/github_access.tf",
+     "line": 85,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ADM-07",
+     "issue": "This account is an administrator without need",
+     "file": "infra/github_access.tf",
+     "line": 101,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ADM-08",
+     "issue": "This account is an administrator without need",
+     "file": "infra/github_access.tf",
+     "line": 117,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ADM-09",
+     "issue": "This account is an administrator without need",
+     "file": "infra/github_access.tf",
+     "line": 133,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ADM-10",
+     "issue": "This account is an administrator without need",
+     "file": "infra/github_access.tf",
+     "line": 149,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ADM-11",
+     "issue": "This account is an administrator without need",
+     "file": "infra/github_access.tf",
+     "line": 165,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ADM-12",
+     "issue": "This account is an administrator without need",
+     "file": "infra/github_access.tf",
+     "line": 181,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ADM-13",
+     "issue": "This account is an administrator without need",
+     "file": "infra/github_access.tf",
+     "line": 197,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ADM-14",
+     "issue": "This account is an administrator without need",
+     "file": "infra/github_access.tf",
+     "line": 213,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ADM-15",
+     "issue": "This account is an administrator without need",
+     "file": "infra/github_access.tf",
+     "line": 229,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "RVW",
+   "name": "Branches without a review",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [
+    "checkov",
+    "tfsec"
+   ],
+   "metric": "Unreviewed Change Count",
+   "checked_with": "the ID in the file",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-RVW-01",
+     "issue": "A change reaches this branch without a review",
+     "file": "infra/github_access.tf",
+     "line": 12,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RVW-02",
+     "issue": "A change reaches this branch without a review",
+     "file": "infra/github_access.tf",
+     "line": 28,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RVW-03",
+     "issue": "A change reaches this branch without a review",
+     "file": "infra/github_access.tf",
+     "line": 44,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RVW-04",
+     "issue": "A change reaches this branch without a review",
+     "file": "infra/github_access.tf",
+     "line": 60,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RVW-05",
+     "issue": "A change reaches this branch without a review",
+     "file": "infra/github_access.tf",
+     "line": 76,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RVW-06",
+     "issue": "A change reaches this branch without a review",
+     "file": "infra/github_access.tf",
+     "line": 92,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RVW-07",
+     "issue": "A change reaches this branch without a review",
+     "file": "infra/github_access.tf",
+     "line": 108,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RVW-08",
+     "issue": "A change reaches this branch without a review",
+     "file": "infra/github_access.tf",
+     "line": 124,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RVW-09",
+     "issue": "A change reaches this branch without a review",
+     "file": "infra/github_access.tf",
+     "line": 140,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RVW-10",
+     "issue": "A change reaches this branch without a review",
+     "file": "infra/github_access.tf",
+     "line": 156,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RVW-11",
+     "issue": "A change reaches this branch without a review",
+     "file": "infra/github_access.tf",
+     "line": 172,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RVW-12",
+     "issue": "A change reaches this branch without a review",
+     "file": "infra/github_access.tf",
+     "line": 188,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RVW-13",
+     "issue": "A change reaches this branch without a review",
+     "file": "infra/github_access.tf",
+     "line": 204,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RVW-14",
+     "issue": "A change reaches this branch without a review",
+     "file": "infra/github_access.tf",
+     "line": 220,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-RVW-15",
+     "issue": "A change reaches this branch without a review",
+     "file": "infra/github_access.tf",
+     "line": 236,
+     "rule": "",
+     "severity": ""
+    }
+   ]
+  },
+  {
+   "code": "AUD",
+   "name": "Commits without a recorded analysis result",
+   "planted": 15,
+   "tool": "",
+   "also_reported_by": [],
+   "metric": "Quality Audit Trail",
+   "checked_with": "the check list of each commit on GitHub",
+   "version_4": true,
+   "issues": [
+    {
+     "id": "KF-AUD-01",
+     "issue": "No analysis result is recorded for this commit",
+     "file": "commit d898eac",
+     "line": null,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AUD-02",
+     "issue": "No analysis result is recorded for this commit",
+     "file": "commit c161b59",
+     "line": null,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AUD-03",
+     "issue": "No analysis result is recorded for this commit",
+     "file": "commit 8ad7c3e",
+     "line": null,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AUD-04",
+     "issue": "No analysis result is recorded for this commit",
+     "file": "commit 20a6c16",
+     "line": null,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AUD-05",
+     "issue": "No analysis result is recorded for this commit",
+     "file": "commit 7f07f7e",
+     "line": null,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AUD-06",
+     "issue": "No analysis result is recorded for this commit",
+     "file": "commit 33f3f66",
+     "line": null,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AUD-07",
+     "issue": "No analysis result is recorded for this commit",
+     "file": "commit 84f7273",
+     "line": null,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AUD-08",
+     "issue": "No analysis result is recorded for this commit",
+     "file": "commit f5130dd",
+     "line": null,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AUD-09",
+     "issue": "No analysis result is recorded for this commit",
+     "file": "commit a9fd134",
+     "line": null,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AUD-10",
+     "issue": "No analysis result is recorded for this commit",
+     "file": "commit a691565",
+     "line": null,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AUD-11",
+     "issue": "No analysis result is recorded for this commit",
+     "file": "commit 90140d1",
+     "line": null,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AUD-12",
+     "issue": "No analysis result is recorded for this commit",
+     "file": "commit 8ab2ef5",
+     "line": null,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AUD-13",
+     "issue": "No analysis result is recorded for this commit",
+     "file": "commit 8f7564c",
+     "line": null,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AUD-14",
+     "issue": "No analysis result is recorded for this commit",
+     "file": "commit 53f699f",
+     "line": null,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-AUD-15",
+     "issue": "No analysis result is recorded for this commit",
+     "file": "commit c8db8f5",
+     "line": null,
+     "rule": "",
+     "severity": ""
+    }
+   ]
   }
  ],
  "tools": [
@@ -6703,11 +11856,12 @@
    "version": "2.17.1",
    "categories": [
     "BUG",
-    "MIS"
+    "MIS",
+    "URC"
    ],
-   "reports": 60,
+   "reports": 75,
    "confirmed_locally": true,
-   "remark": "Two categories: 30 bugs and 30 MISRA violations."
+   "remark": "Two categories: 30 bugs and 30 MISRA violations. Version 4 adds the 15 unreachable statements."
   },
   {
    "tool": "clang-tidy",
@@ -6892,22 +12046,24 @@
    "categories": [
     "NET",
     "ENC",
-    "PUB"
+    "PUB",
+    "RVW"
    ],
-   "reports": 45,
+   "reports": 75,
    "confirmed_locally": true,
-   "remark": "Three categories with 15 issues each."
+   "remark": "Three categories with 15 issues each. Version 4 adds 30: two findings for each of the 15 branches without a review."
   },
   {
    "tool": "tfsec",
    "version": "1.28.6",
    "categories": [
     "NET",
-    "ENC"
+    "ENC",
+    "RVW"
    ],
-   "reports": 30,
+   "reports": 45,
    "confirmed_locally": true,
-   "remark": "It has no rule for the public access block, so it reports 30 of the 45 Terraform issues. No metric reads this tool."
+   "remark": "It has no rule for the public access block, so it reports 30 of the 45 Terraform issues. No metric reads this tool. Version 4 adds the 15 branches without a review."
   },
   {
    "tool": "kics",
@@ -6938,7 +12094,7 @@
    "remark": "Checks the settings of the hosted repository. Nothing can be planted in files."
   }
  ],
- "planted_total": 781,
+ "planted_total": 1366,
  "new_in_version_3": {
   "checked_on": "2026-12-30",
   "method": "Testable's own history, clone-history and compliance code ran on this repository. GCC 15 gcov, clang-tidy 22 and jscpd 4.0.8 checked the code. cppcheck, mull, lizard 1.26 and reuse did not run again."
@@ -6993,5 +12149,9 @@
    "unit": "bytes",
    "basis": "text 9763, data 1024, bss 4096"
   }
- ]
+ ],
+ "new_in_version_4": {
+  "checked_on": "2026-12-31",
+  "method": "No C/C++ run of Testable has shown a value for the metrics of these categories yet. Each category was checked with the method in checked_with."
+ }
 }

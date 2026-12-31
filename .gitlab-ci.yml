@@ -1,0 +1,107 @@
+# Planted: 15 lint jobs that cannot stop a bad change.
+stages: [lint]
+
+# KF-GAT-01: the lint job may fail and the pipeline still passes
+lint-invoice:
+  stage: lint
+  allow_failure: true
+  script:
+    - clang-tidy src/logic/rate_invoice.cpp -- -Iinclude -std=c++17
+
+# KF-GAT-02: the lint job may fail and the pipeline still passes
+lint-order:
+  stage: lint
+  allow_failure: true
+  script:
+    - clang-tidy src/logic/rate_order.cpp -- -Iinclude -std=c++17
+
+# KF-GAT-03: the lint job may fail and the pipeline still passes
+lint-sensor:
+  stage: lint
+  allow_failure: true
+  script:
+    - clang-tidy src/logic/rate_sensor.cpp -- -Iinclude -std=c++17
+
+# KF-GAT-04: the lint job may fail and the pipeline still passes
+lint-battery:
+  stage: lint
+  allow_failure: true
+  script:
+    - clang-tidy src/logic/rate_battery.cpp -- -Iinclude -std=c++17
+
+# KF-GAT-05: the lint job may fail and the pipeline still passes
+lint-motor:
+  stage: lint
+  allow_failure: true
+  script:
+    - clang-tidy src/logic/rate_motor.cpp -- -Iinclude -std=c++17
+
+# KF-GAT-06: the lint job may fail and the pipeline still passes
+lint-valve:
+  stage: lint
+  allow_failure: true
+  script:
+    - clang-tidy src/logic/rate_valve.cpp -- -Iinclude -std=c++17
+
+# KF-GAT-07: the lint job may fail and the pipeline still passes
+lint-parcel:
+  stage: lint
+  allow_failure: true
+  script:
+    - clang-tidy src/logic/rate_parcel.cpp -- -Iinclude -std=c++17
+
+# KF-GAT-08: the lint job may fail and the pipeline still passes
+lint-ticket:
+  stage: lint
+  allow_failure: true
+  script:
+    - clang-tidy src/logic/rate_ticket.cpp -- -Iinclude -std=c++17
+
+# KF-GAT-09: the lint job may fail and the pipeline still passes
+lint-route:
+  stage: lint
+  allow_failure: true
+  script:
+    - clang-tidy src/logic/rate_route.cpp -- -Iinclude -std=c++17
+
+# KF-GAT-10: the lint job may fail and the pipeline still passes
+lint-meter:
+  stage: lint
+  allow_failure: true
+  script:
+    - clang-tidy src/logic/rate_meter.cpp -- -Iinclude -std=c++17
+
+# KF-GAT-11: the lint job may fail and the pipeline still passes
+lint-boiler:
+  stage: lint
+  allow_failure: true
+  script:
+    - clang-tidy src/logic/rate_boiler.cpp -- -Iinclude -std=c++17
+
+# KF-GAT-12: the lint job may fail and the pipeline still passes
+lint-camera:
+  stage: lint
+  allow_failure: true
+  script:
+    - clang-tidy src/logic/rate_camera.cpp -- -Iinclude -std=c++17
+
+# KF-GAT-13: the lint job may fail and the pipeline still passes
+lint-printer:
+  stage: lint
+  allow_failure: true
+  script:
+    - clang-tidy src/logic/rate_printer.cpp -- -Iinclude -std=c++17
+
+# KF-GAT-14: the lint job may fail and the pipeline still passes
+lint-scanner:
+  stage: lint
+  allow_failure: true
+  script:
+    - clang-tidy src/logic/rate_scanner.cpp -- -Iinclude -std=c++17
+
+# KF-GAT-15: the lint job may fail and the pipeline still passes
+lint-antenna:
+  stage: lint
+  allow_failure: true
+  script:
+    - clang-tidy src/logic/rate_antenna.cpp -- -Iinclude -std=c++17

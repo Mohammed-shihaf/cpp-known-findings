@@ -4,7 +4,7 @@ SPDX-License-Identifier: MIT
 -->
 # Expected findings
 
-This repository holds **781 planted issues** in 35 categories: the 570 of version 2 and 211 new ones for the metrics that had none. Every issue is counted once. The same data is in [expected_findings.json](expected_findings.json).
+This repository holds **1366 planted issues** in 74 categories: the 781 of version 3 and 585 new ones in 39 categories (see "New in version 4"). Every issue is counted once. The same data is in [expected_findings.json](expected_findings.json).
 
 Checked on 2026-12-29 against Testable origin/dev of 2026-12-28. The platform's own runner and parser for each tool. The tool ran as a local process instead of a Kubernetes job, on Debian 13 (x86-64).
 
@@ -70,7 +70,7 @@ No file can give a value to these metrics: CIS Benchmark (the checks carry no CI
 | trufflehog | 3.95.3 | 15 | Reads the last 120 days of history. |
 | presidio | 2.2.354 | 30 | The metric counts e-mail addresses and card numbers only. The raw report also has names and dates that the tool guesses in code; they do not count. |
 | semgrep-pii | 1.95.0 | 30 | - |
-| cppcheck | 2.17.1 | 60 | Two categories: 30 bugs and 30 MISRA violations. |
+| cppcheck | 2.17.1 | 75 | Two categories: 30 bugs and 30 MISRA violations. Version 4 adds the 15 unreachable statements. |
 | clang-tidy | 19.1.7 | 60 | Two categories: 30 warnings and 30 unused headers. Testable uses its own check list, not a .clang-tidy file. |
 | jscpd-c_cpp | 5.4.1 | 30 | - |
 | cpd | 7.0.0 (PMD) | 30 | - |
@@ -89,8 +89,8 @@ No file can give a value to these metrics: CIS Benchmark (the checks carry no CI
 | size | 2.43.1 (binutils) | - | Reports bytes, not issues. |
 | git_churn | 1.0.0 | 15 | The platform reads the last 120 days of history, so the count holds only while the commits are that new. |
 | pydriller | 2.12 | 15 | Reads the last 120 days of history. No metric reads this tool. |
-| checkov | 3.2.334 | 45 | Three categories with 15 issues each. |
-| tfsec | 1.28.6 | 30 | It has no rule for the public access block, so it reports 30 of the 45 Terraform issues. No metric reads this tool. |
+| checkov | 3.2.334 | 75 | Three categories with 15 issues each. Version 4 adds 30: two findings for each of the 15 branches without a review. |
+| tfsec | 1.28.6 | 45 | It has no rule for the public access block, so it reports 30 of the 45 Terraform issues. No metric reads this tool. Version 4 adds the 15 branches without a review. |
 | kics | 2.1.3 | 45 | No metric reads this tool. |
 | github-access-control | - | - | Checks the settings of the hosted repository. Nothing can be planted in files. Not confirmed. |
 | github_branch_protection | - | - | Checks the settings of the hosted repository. Nothing can be planted in files. Not confirmed. |
@@ -1066,3 +1066,830 @@ These tools give a value, not a list of issues. The values come from the local c
 | KF-REG-14 | Evidence for SSDF practice PS.2.1 | SHA256SUMS | 3 | Regulatory Alignment |
 | KF-REG-15 | Evidence for SSDF practice PS.3.1 | CHANGELOG.md | 7 | Regulatory Alignment |
 | KF-REG-16 | Evidence for SSDF practice RV.3.1 | docs/postmortem.md | 7 | Regulatory Alignment |
+
+## New in version 4
+
+These 39 categories are for metrics that no C/C++ run of Testable has given a value so far. So the metrics have no expected value yet. Three tools already report some of these issues ("Also reported by"). "Checked with" says how the evidence was confirmed on 2026-12-31.
+
+| Category | Issue IDs | Planted | Checked with | Also reported by | Metric |
+|---|---|---|---|---|---|
+| Decisions with untested combinations | KF-CMB-01 to 15 | 15 | the unit tests in tests/more | - | Total Logical Combinatorial Coverage |
+| Functions with untested paths | KF-PTH-01 to 15 | 15 | the unit tests in tests/more | - | Path Execution Trace; Full Logic Validation; Gap Identification; Automated Quality Enforcement; Path Coverage % |
+| Deep decisions without a test | KF-NST-01 to 15 | 15 | the unit tests in tests/more | - | Deep Logic Probing |
+| Loops tested with one number of passes | KF-LOP-01 to 15 | 15 | the unit tests in tests/more | - | Iterative Route Analysis |
+| Error handlers without a test | KF-ERR-01 to 15 | 15 | the unit tests in tests/more | - | Error Flow Verification |
+| Empty input without a test | KF-NUL-01 to 15 | 15 | the unit tests in tests/more | - | Null and Boundary Flow Analysis |
+| Values with two sources, one tested | KF-AMB-01 to 15 | 15 | the unit tests in tests/more | - | Ambiguity Resolution |
+| Values between functions, use not tested | KF-IPT-01 to 15 | 15 | the unit tests in tests/more | - | Inter-procedural Tracking |
+| Value and use that exclude each other | KF-COR-01 to 15 | 15 | the unit tests in tests/more | - | Path Correlation Mapping |
+| Calls that no test runs | KF-CAL-01 to 15 | 15 | the unit tests in tests/more | - | Cross-Component Mapping |
+| Functions that no test calls | KF-UNC-01 to 15 | 15 | the unit tests in tests/more | - | Test Case Granularity |
+| Functions that nothing calls | KF-UCF-01 to 15 | 15 | the ID in the file | - | Ghost Code Discovery |
+| Statements that can never run | KF-URC-01 to 15 | 15 | clang -Wunreachable-code | cppcheck | Unreachable Logic Identification |
+| Tests that check nothing | KF-AST-01 to 15 | 15 | the ID in the file | - | Surface-Level Correctness |
+| Entry points with unchecked input | KF-ENT-01 to 15 | 15 | semgrep rules on the source text | - | Entry Point Sanitization |
+| Secrets that reach a log | KF-SEN-01 to 15 | 15 | semgrep rules on the source text | - | Sensitive Information Tracking |
+| Sensitive operations without a permission check | KF-ACL-01 to 15 | 15 | semgrep rules on the source text | - | Access Control Verification |
+| Addresses open to everybody | KF-SUR-01 to 15 | 15 | semgrep rules on the source text | - | Exploit Surface Identification |
+| Security events without a log entry | KF-EVT-01 to 15 | 15 | a pattern search of the source text | - | Audit Trail Verification |
+| Private lists that other code can change | KF-MUT-01 to 15 | 15 | a pattern search of the source text | - | Data Integrity Audit |
+| Loops inside loops | KF-NLP-01 to 15 | 15 | a pattern search of the source text | - | Nested Loop Depth Count |
+| One database query per item | KF-NPO-01 to 15 | 15 | semgrep rules on the source text | - | N+1 Query Anti-Pattern Count |
+| Large memory blocks requested in a loop | KF-ALC-01 to 15 | 15 | a pattern search of the source text | - | Large Allocation in Loop Count |
+| Shared values without a lock | KF-RAC-01 to 15 | 15 | ThreadSanitizer | - | Race Condition Risk Count |
+| Names that break the naming rule | KF-NAM-01 to 15 | 15 | clang-tidy | - | Semantic Consistency Score |
+| Warnings marked as false alarms | KF-SUP-01 to 15 | 15 | the ID in the file | - | Accuracy Tuning |
+| Code that breaks a rule of this project | KF-PRJ-01 to 15 | 15 | semgrep rules on the source text | - | Project-Specific Enforcement |
+| Code that makes the build slow | KF-BLD-01 to 15 | 15 | build time with and without this file | - | Build Duration (seconds) |
+| Files that include each other in a circle | KF-CIR-01 to 15 | 15 | clang-tidy | - | Circular Dependency Count |
+| Lint settings that are not valid | KF-ENV-01 to 15 | 15 | clang-tidy --verify-config | - | Environment Standardization |
+| Lint jobs that cannot stop a change | KF-GAT-01 to 15 | 15 | the setting in the file | - | Automated Gatekeeping |
+| Commit checks that never block | KF-PRE-01 to 15 | 15 | the setting in the file | - | Pre-Commit Block Rate |
+| Old libraries with a known weakness | KF-OLD-01 to 15 | 15 | the public CVE records | - | Supply Chain Security; Known CVE Count; Mitigation Effort Ranking; Version Lag Assessment; Trust Integrity Verification |
+| Libraries that nobody maintains | KF-ARC-01 to 15 | 15 | the archived mark on GitHub | - | Community Vitality Tracking |
+| Packages that nobody chose | KF-HID-01 to 15 | 15 | the ID in the file | - | Hidden Relationship Mapping |
+| Libraries without update alerts | KF-ALR-01 to 15 | 15 | the ID in the file | - | Real-Time Alerting |
+| Accounts with too many rights | KF-ADM-01 to 15 | 15 | the ID in the file | - | Overprivileged Account Count |
+| Branches without a review | KF-RVW-01 to 15 | 15 | the ID in the file | checkov, tfsec | Unreviewed Change Count |
+| Commits without a recorded analysis result | KF-AUD-01 to 15 | 15 | the check list of each commit on GitHub | - | Quality Audit Trail |
+| **Total** | | **585** | | | |
+
+### Decisions with untested combinations: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-CMB-01 | Only 2 of the 8 combinations of this decision are tested | src/more/logic/combinations.cpp | 10 |
+| KF-CMB-02 | Only 2 of the 8 combinations of this decision are tested | src/more/logic/combinations.cpp | 15 |
+| KF-CMB-03 | Only 2 of the 8 combinations of this decision are tested | src/more/logic/combinations.cpp | 20 |
+| KF-CMB-04 | Only 2 of the 8 combinations of this decision are tested | src/more/logic/combinations.cpp | 25 |
+| KF-CMB-05 | Only 2 of the 8 combinations of this decision are tested | src/more/logic/combinations.cpp | 30 |
+| KF-CMB-06 | Only 2 of the 8 combinations of this decision are tested | src/more/logic/combinations.cpp | 35 |
+| KF-CMB-07 | Only 2 of the 8 combinations of this decision are tested | src/more/logic/combinations.cpp | 40 |
+| KF-CMB-08 | Only 2 of the 8 combinations of this decision are tested | src/more/logic/combinations.cpp | 45 |
+| KF-CMB-09 | Only 2 of the 8 combinations of this decision are tested | src/more/logic/combinations.cpp | 50 |
+| KF-CMB-10 | Only 2 of the 8 combinations of this decision are tested | src/more/logic/combinations.cpp | 55 |
+| KF-CMB-11 | Only 2 of the 8 combinations of this decision are tested | src/more/logic/combinations.cpp | 60 |
+| KF-CMB-12 | Only 2 of the 8 combinations of this decision are tested | src/more/logic/combinations.cpp | 65 |
+| KF-CMB-13 | Only 2 of the 8 combinations of this decision are tested | src/more/logic/combinations.cpp | 70 |
+| KF-CMB-14 | Only 2 of the 8 combinations of this decision are tested | src/more/logic/combinations.cpp | 75 |
+| KF-CMB-15 | Only 2 of the 8 combinations of this decision are tested | src/more/logic/combinations.cpp | 80 |
+
+### Functions with untested paths: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-PTH-01 | 2 of the 4 paths are never tested | src/more/logic/paths.cpp | 10 |
+| KF-PTH-02 | 2 of the 4 paths are never tested | src/more/logic/paths.cpp | 22 |
+| KF-PTH-03 | 2 of the 4 paths are never tested | src/more/logic/paths.cpp | 34 |
+| KF-PTH-04 | 2 of the 4 paths are never tested | src/more/logic/paths.cpp | 46 |
+| KF-PTH-05 | 2 of the 4 paths are never tested | src/more/logic/paths.cpp | 58 |
+| KF-PTH-06 | 2 of the 4 paths are never tested | src/more/logic/paths.cpp | 70 |
+| KF-PTH-07 | 2 of the 4 paths are never tested | src/more/logic/paths.cpp | 82 |
+| KF-PTH-08 | 2 of the 4 paths are never tested | src/more/logic/paths.cpp | 94 |
+| KF-PTH-09 | 2 of the 4 paths are never tested | src/more/logic/paths.cpp | 106 |
+| KF-PTH-10 | 2 of the 4 paths are never tested | src/more/logic/paths.cpp | 118 |
+| KF-PTH-11 | 2 of the 4 paths are never tested | src/more/logic/paths.cpp | 130 |
+| KF-PTH-12 | 2 of the 4 paths are never tested | src/more/logic/paths.cpp | 142 |
+| KF-PTH-13 | 2 of the 4 paths are never tested | src/more/logic/paths.cpp | 154 |
+| KF-PTH-14 | 2 of the 4 paths are never tested | src/more/logic/paths.cpp | 166 |
+| KF-PTH-15 | 2 of the 4 paths are never tested | src/more/logic/paths.cpp | 178 |
+
+### Deep decisions without a test: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-NST-01 | The third level of these nested decisions is never tested | src/more/logic/deep_decisions.cpp | 10 |
+| KF-NST-02 | The third level of these nested decisions is never tested | src/more/logic/deep_decisions.cpp | 24 |
+| KF-NST-03 | The third level of these nested decisions is never tested | src/more/logic/deep_decisions.cpp | 38 |
+| KF-NST-04 | The third level of these nested decisions is never tested | src/more/logic/deep_decisions.cpp | 52 |
+| KF-NST-05 | The third level of these nested decisions is never tested | src/more/logic/deep_decisions.cpp | 66 |
+| KF-NST-06 | The third level of these nested decisions is never tested | src/more/logic/deep_decisions.cpp | 80 |
+| KF-NST-07 | The third level of these nested decisions is never tested | src/more/logic/deep_decisions.cpp | 94 |
+| KF-NST-08 | The third level of these nested decisions is never tested | src/more/logic/deep_decisions.cpp | 108 |
+| KF-NST-09 | The third level of these nested decisions is never tested | src/more/logic/deep_decisions.cpp | 122 |
+| KF-NST-10 | The third level of these nested decisions is never tested | src/more/logic/deep_decisions.cpp | 136 |
+| KF-NST-11 | The third level of these nested decisions is never tested | src/more/logic/deep_decisions.cpp | 150 |
+| KF-NST-12 | The third level of these nested decisions is never tested | src/more/logic/deep_decisions.cpp | 164 |
+| KF-NST-13 | The third level of these nested decisions is never tested | src/more/logic/deep_decisions.cpp | 178 |
+| KF-NST-14 | The third level of these nested decisions is never tested | src/more/logic/deep_decisions.cpp | 192 |
+| KF-NST-15 | The third level of these nested decisions is never tested | src/more/logic/deep_decisions.cpp | 206 |
+
+### Loops tested with one number of passes: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-LOP-01 | The loop is tested with 2 passes only, never with 0 or 1 | src/more/logic/loops.cpp | 10 |
+| KF-LOP-02 | The loop is tested with 2 passes only, never with 0 or 1 | src/more/logic/loops.cpp | 19 |
+| KF-LOP-03 | The loop is tested with 2 passes only, never with 0 or 1 | src/more/logic/loops.cpp | 28 |
+| KF-LOP-04 | The loop is tested with 2 passes only, never with 0 or 1 | src/more/logic/loops.cpp | 37 |
+| KF-LOP-05 | The loop is tested with 2 passes only, never with 0 or 1 | src/more/logic/loops.cpp | 46 |
+| KF-LOP-06 | The loop is tested with 2 passes only, never with 0 or 1 | src/more/logic/loops.cpp | 55 |
+| KF-LOP-07 | The loop is tested with 2 passes only, never with 0 or 1 | src/more/logic/loops.cpp | 64 |
+| KF-LOP-08 | The loop is tested with 2 passes only, never with 0 or 1 | src/more/logic/loops.cpp | 73 |
+| KF-LOP-09 | The loop is tested with 2 passes only, never with 0 or 1 | src/more/logic/loops.cpp | 82 |
+| KF-LOP-10 | The loop is tested with 2 passes only, never with 0 or 1 | src/more/logic/loops.cpp | 91 |
+| KF-LOP-11 | The loop is tested with 2 passes only, never with 0 or 1 | src/more/logic/loops.cpp | 100 |
+| KF-LOP-12 | The loop is tested with 2 passes only, never with 0 or 1 | src/more/logic/loops.cpp | 109 |
+| KF-LOP-13 | The loop is tested with 2 passes only, never with 0 or 1 | src/more/logic/loops.cpp | 118 |
+| KF-LOP-14 | The loop is tested with 2 passes only, never with 0 or 1 | src/more/logic/loops.cpp | 127 |
+| KF-LOP-15 | The loop is tested with 2 passes only, never with 0 or 1 | src/more/logic/loops.cpp | 136 |
+
+### Error handlers without a test: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-ERR-01 | No test enters this error handler | src/more/logic/error_handlers.cpp | 11 |
+| KF-ERR-02 | No test enters this error handler | src/more/logic/error_handlers.cpp | 20 |
+| KF-ERR-03 | No test enters this error handler | src/more/logic/error_handlers.cpp | 29 |
+| KF-ERR-04 | No test enters this error handler | src/more/logic/error_handlers.cpp | 38 |
+| KF-ERR-05 | No test enters this error handler | src/more/logic/error_handlers.cpp | 47 |
+| KF-ERR-06 | No test enters this error handler | src/more/logic/error_handlers.cpp | 56 |
+| KF-ERR-07 | No test enters this error handler | src/more/logic/error_handlers.cpp | 65 |
+| KF-ERR-08 | No test enters this error handler | src/more/logic/error_handlers.cpp | 74 |
+| KF-ERR-09 | No test enters this error handler | src/more/logic/error_handlers.cpp | 83 |
+| KF-ERR-10 | No test enters this error handler | src/more/logic/error_handlers.cpp | 92 |
+| KF-ERR-11 | No test enters this error handler | src/more/logic/error_handlers.cpp | 101 |
+| KF-ERR-12 | No test enters this error handler | src/more/logic/error_handlers.cpp | 110 |
+| KF-ERR-13 | No test enters this error handler | src/more/logic/error_handlers.cpp | 119 |
+| KF-ERR-14 | No test enters this error handler | src/more/logic/error_handlers.cpp | 128 |
+| KF-ERR-15 | No test enters this error handler | src/more/logic/error_handlers.cpp | 137 |
+
+### Empty input without a test: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-NUL-01 | No test passes a null pointer or a count of 0 | src/more/logic/empty_input.cpp | 10 |
+| KF-NUL-02 | No test passes a null pointer or a count of 0 | src/more/logic/empty_input.cpp | 18 |
+| KF-NUL-03 | No test passes a null pointer or a count of 0 | src/more/logic/empty_input.cpp | 26 |
+| KF-NUL-04 | No test passes a null pointer or a count of 0 | src/more/logic/empty_input.cpp | 34 |
+| KF-NUL-05 | No test passes a null pointer or a count of 0 | src/more/logic/empty_input.cpp | 42 |
+| KF-NUL-06 | No test passes a null pointer or a count of 0 | src/more/logic/empty_input.cpp | 50 |
+| KF-NUL-07 | No test passes a null pointer or a count of 0 | src/more/logic/empty_input.cpp | 58 |
+| KF-NUL-08 | No test passes a null pointer or a count of 0 | src/more/logic/empty_input.cpp | 66 |
+| KF-NUL-09 | No test passes a null pointer or a count of 0 | src/more/logic/empty_input.cpp | 74 |
+| KF-NUL-10 | No test passes a null pointer or a count of 0 | src/more/logic/empty_input.cpp | 82 |
+| KF-NUL-11 | No test passes a null pointer or a count of 0 | src/more/logic/empty_input.cpp | 90 |
+| KF-NUL-12 | No test passes a null pointer or a count of 0 | src/more/logic/empty_input.cpp | 98 |
+| KF-NUL-13 | No test passes a null pointer or a count of 0 | src/more/logic/empty_input.cpp | 106 |
+| KF-NUL-14 | No test passes a null pointer or a count of 0 | src/more/logic/empty_input.cpp | 114 |
+| KF-NUL-15 | No test passes a null pointer or a count of 0 | src/more/logic/empty_input.cpp | 122 |
+
+### Values with two sources, one tested: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-AMB-01 | The value has two sources and only one is tested | src/more/logic/two_sources.cpp | 10 |
+| KF-AMB-02 | The value has two sources and only one is tested | src/more/logic/two_sources.cpp | 19 |
+| KF-AMB-03 | The value has two sources and only one is tested | src/more/logic/two_sources.cpp | 28 |
+| KF-AMB-04 | The value has two sources and only one is tested | src/more/logic/two_sources.cpp | 37 |
+| KF-AMB-05 | The value has two sources and only one is tested | src/more/logic/two_sources.cpp | 46 |
+| KF-AMB-06 | The value has two sources and only one is tested | src/more/logic/two_sources.cpp | 55 |
+| KF-AMB-07 | The value has two sources and only one is tested | src/more/logic/two_sources.cpp | 64 |
+| KF-AMB-08 | The value has two sources and only one is tested | src/more/logic/two_sources.cpp | 73 |
+| KF-AMB-09 | The value has two sources and only one is tested | src/more/logic/two_sources.cpp | 82 |
+| KF-AMB-10 | The value has two sources and only one is tested | src/more/logic/two_sources.cpp | 91 |
+| KF-AMB-11 | The value has two sources and only one is tested | src/more/logic/two_sources.cpp | 100 |
+| KF-AMB-12 | The value has two sources and only one is tested | src/more/logic/two_sources.cpp | 109 |
+| KF-AMB-13 | The value has two sources and only one is tested | src/more/logic/two_sources.cpp | 118 |
+| KF-AMB-14 | The value has two sources and only one is tested | src/more/logic/two_sources.cpp | 127 |
+| KF-AMB-15 | The value has two sources and only one is tested | src/more/logic/two_sources.cpp | 136 |
+
+### Values between functions, use not tested: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-IPT-01 | The value comes from another function and no test reaches its use | src/more/logic/between_functions.cpp | 10 |
+| KF-IPT-02 | The value comes from another function and no test reaches its use | src/more/logic/between_functions.cpp | 22 |
+| KF-IPT-03 | The value comes from another function and no test reaches its use | src/more/logic/between_functions.cpp | 34 |
+| KF-IPT-04 | The value comes from another function and no test reaches its use | src/more/logic/between_functions.cpp | 46 |
+| KF-IPT-05 | The value comes from another function and no test reaches its use | src/more/logic/between_functions.cpp | 58 |
+| KF-IPT-06 | The value comes from another function and no test reaches its use | src/more/logic/between_functions.cpp | 70 |
+| KF-IPT-07 | The value comes from another function and no test reaches its use | src/more/logic/between_functions.cpp | 82 |
+| KF-IPT-08 | The value comes from another function and no test reaches its use | src/more/logic/between_functions.cpp | 94 |
+| KF-IPT-09 | The value comes from another function and no test reaches its use | src/more/logic/between_functions.cpp | 106 |
+| KF-IPT-10 | The value comes from another function and no test reaches its use | src/more/logic/between_functions.cpp | 118 |
+| KF-IPT-11 | The value comes from another function and no test reaches its use | src/more/logic/between_functions.cpp | 130 |
+| KF-IPT-12 | The value comes from another function and no test reaches its use | src/more/logic/between_functions.cpp | 142 |
+| KF-IPT-13 | The value comes from another function and no test reaches its use | src/more/logic/between_functions.cpp | 154 |
+| KF-IPT-14 | The value comes from another function and no test reaches its use | src/more/logic/between_functions.cpp | 166 |
+| KF-IPT-15 | The value comes from another function and no test reaches its use | src/more/logic/between_functions.cpp | 178 |
+
+### Value and use that exclude each other: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-COR-01 | The value is set above one limit and used below a lower one, so the pair is impossible | src/more/logic/excluded_pairs.cpp | 11 |
+| KF-COR-02 | The value is set above one limit and used below a lower one, so the pair is impossible | src/more/logic/excluded_pairs.cpp | 24 |
+| KF-COR-03 | The value is set above one limit and used below a lower one, so the pair is impossible | src/more/logic/excluded_pairs.cpp | 37 |
+| KF-COR-04 | The value is set above one limit and used below a lower one, so the pair is impossible | src/more/logic/excluded_pairs.cpp | 50 |
+| KF-COR-05 | The value is set above one limit and used below a lower one, so the pair is impossible | src/more/logic/excluded_pairs.cpp | 63 |
+| KF-COR-06 | The value is set above one limit and used below a lower one, so the pair is impossible | src/more/logic/excluded_pairs.cpp | 76 |
+| KF-COR-07 | The value is set above one limit and used below a lower one, so the pair is impossible | src/more/logic/excluded_pairs.cpp | 89 |
+| KF-COR-08 | The value is set above one limit and used below a lower one, so the pair is impossible | src/more/logic/excluded_pairs.cpp | 102 |
+| KF-COR-09 | The value is set above one limit and used below a lower one, so the pair is impossible | src/more/logic/excluded_pairs.cpp | 115 |
+| KF-COR-10 | The value is set above one limit and used below a lower one, so the pair is impossible | src/more/logic/excluded_pairs.cpp | 128 |
+| KF-COR-11 | The value is set above one limit and used below a lower one, so the pair is impossible | src/more/logic/excluded_pairs.cpp | 141 |
+| KF-COR-12 | The value is set above one limit and used below a lower one, so the pair is impossible | src/more/logic/excluded_pairs.cpp | 154 |
+| KF-COR-13 | The value is set above one limit and used below a lower one, so the pair is impossible | src/more/logic/excluded_pairs.cpp | 167 |
+| KF-COR-14 | The value is set above one limit and used below a lower one, so the pair is impossible | src/more/logic/excluded_pairs.cpp | 180 |
+| KF-COR-15 | The value is set above one limit and used below a lower one, so the pair is impossible | src/more/logic/excluded_pairs.cpp | 193 |
+
+### Calls that no test runs: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-CAL-01 | No test runs this call to another function | src/more/logic/untested_calls.cpp | 10 |
+| KF-CAL-02 | No test runs this call to another function | src/more/logic/untested_calls.cpp | 18 |
+| KF-CAL-03 | No test runs this call to another function | src/more/logic/untested_calls.cpp | 26 |
+| KF-CAL-04 | No test runs this call to another function | src/more/logic/untested_calls.cpp | 34 |
+| KF-CAL-05 | No test runs this call to another function | src/more/logic/untested_calls.cpp | 42 |
+| KF-CAL-06 | No test runs this call to another function | src/more/logic/untested_calls.cpp | 50 |
+| KF-CAL-07 | No test runs this call to another function | src/more/logic/untested_calls.cpp | 58 |
+| KF-CAL-08 | No test runs this call to another function | src/more/logic/untested_calls.cpp | 66 |
+| KF-CAL-09 | No test runs this call to another function | src/more/logic/untested_calls.cpp | 74 |
+| KF-CAL-10 | No test runs this call to another function | src/more/logic/untested_calls.cpp | 82 |
+| KF-CAL-11 | No test runs this call to another function | src/more/logic/untested_calls.cpp | 90 |
+| KF-CAL-12 | No test runs this call to another function | src/more/logic/untested_calls.cpp | 98 |
+| KF-CAL-13 | No test runs this call to another function | src/more/logic/untested_calls.cpp | 106 |
+| KF-CAL-14 | No test runs this call to another function | src/more/logic/untested_calls.cpp | 114 |
+| KF-CAL-15 | No test runs this call to another function | src/more/logic/untested_calls.cpp | 122 |
+
+### Functions that no test calls: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-UNC-01 | No test calls this function | src/more/logic/untested_functions.cpp | 10 |
+| KF-UNC-02 | No test calls this function | src/more/logic/untested_functions.cpp | 15 |
+| KF-UNC-03 | No test calls this function | src/more/logic/untested_functions.cpp | 20 |
+| KF-UNC-04 | No test calls this function | src/more/logic/untested_functions.cpp | 25 |
+| KF-UNC-05 | No test calls this function | src/more/logic/untested_functions.cpp | 30 |
+| KF-UNC-06 | No test calls this function | src/more/logic/untested_functions.cpp | 35 |
+| KF-UNC-07 | No test calls this function | src/more/logic/untested_functions.cpp | 40 |
+| KF-UNC-08 | No test calls this function | src/more/logic/untested_functions.cpp | 45 |
+| KF-UNC-09 | No test calls this function | src/more/logic/untested_functions.cpp | 50 |
+| KF-UNC-10 | No test calls this function | src/more/logic/untested_functions.cpp | 55 |
+| KF-UNC-11 | No test calls this function | src/more/logic/untested_functions.cpp | 60 |
+| KF-UNC-12 | No test calls this function | src/more/logic/untested_functions.cpp | 65 |
+| KF-UNC-13 | No test calls this function | src/more/logic/untested_functions.cpp | 70 |
+| KF-UNC-14 | No test calls this function | src/more/logic/untested_functions.cpp | 75 |
+| KF-UNC-15 | No test calls this function | src/more/logic/untested_functions.cpp | 80 |
+
+### Functions that nothing calls: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-UCF-01 | Nothing in the project calls this function | src/more/logic/uncalled_functions.cpp | 10 |
+| KF-UCF-02 | Nothing in the project calls this function | src/more/logic/uncalled_functions.cpp | 15 |
+| KF-UCF-03 | Nothing in the project calls this function | src/more/logic/uncalled_functions.cpp | 20 |
+| KF-UCF-04 | Nothing in the project calls this function | src/more/logic/uncalled_functions.cpp | 25 |
+| KF-UCF-05 | Nothing in the project calls this function | src/more/logic/uncalled_functions.cpp | 30 |
+| KF-UCF-06 | Nothing in the project calls this function | src/more/logic/uncalled_functions.cpp | 35 |
+| KF-UCF-07 | Nothing in the project calls this function | src/more/logic/uncalled_functions.cpp | 40 |
+| KF-UCF-08 | Nothing in the project calls this function | src/more/logic/uncalled_functions.cpp | 45 |
+| KF-UCF-09 | Nothing in the project calls this function | src/more/logic/uncalled_functions.cpp | 50 |
+| KF-UCF-10 | Nothing in the project calls this function | src/more/logic/uncalled_functions.cpp | 55 |
+| KF-UCF-11 | Nothing in the project calls this function | src/more/logic/uncalled_functions.cpp | 60 |
+| KF-UCF-12 | Nothing in the project calls this function | src/more/logic/uncalled_functions.cpp | 65 |
+| KF-UCF-13 | Nothing in the project calls this function | src/more/logic/uncalled_functions.cpp | 70 |
+| KF-UCF-14 | Nothing in the project calls this function | src/more/logic/uncalled_functions.cpp | 75 |
+| KF-UCF-15 | Nothing in the project calls this function | src/more/logic/uncalled_functions.cpp | 80 |
+
+### Statements that can never run: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-URC-01 | The statement after the return can never run | src/more/logic/unreachable.cpp | 10 |
+| KF-URC-02 | The statement after the return can never run | src/more/logic/unreachable.cpp | 16 |
+| KF-URC-03 | The statement after the return can never run | src/more/logic/unreachable.cpp | 22 |
+| KF-URC-04 | The statement after the return can never run | src/more/logic/unreachable.cpp | 28 |
+| KF-URC-05 | The statement after the return can never run | src/more/logic/unreachable.cpp | 34 |
+| KF-URC-06 | The statement after the return can never run | src/more/logic/unreachable.cpp | 40 |
+| KF-URC-07 | The statement after the return can never run | src/more/logic/unreachable.cpp | 46 |
+| KF-URC-08 | The statement after the return can never run | src/more/logic/unreachable.cpp | 52 |
+| KF-URC-09 | The statement after the return can never run | src/more/logic/unreachable.cpp | 58 |
+| KF-URC-10 | The statement after the return can never run | src/more/logic/unreachable.cpp | 64 |
+| KF-URC-11 | The statement after the return can never run | src/more/logic/unreachable.cpp | 70 |
+| KF-URC-12 | The statement after the return can never run | src/more/logic/unreachable.cpp | 76 |
+| KF-URC-13 | The statement after the return can never run | src/more/logic/unreachable.cpp | 82 |
+| KF-URC-14 | The statement after the return can never run | src/more/logic/unreachable.cpp | 88 |
+| KF-URC-15 | The statement after the return can never run | src/more/logic/unreachable.cpp | 94 |
+
+### Tests that check nothing: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-AST-01 | This test checks nothing, so it cannot fail | tests/more/test_more.cpp | 11 |
+| KF-AST-02 | This test checks nothing, so it cannot fail | tests/more/test_more.cpp | 16 |
+| KF-AST-03 | This test checks nothing, so it cannot fail | tests/more/test_more.cpp | 21 |
+| KF-AST-04 | This test checks nothing, so it cannot fail | tests/more/test_more.cpp | 26 |
+| KF-AST-05 | This test checks nothing, so it cannot fail | tests/more/test_more.cpp | 31 |
+| KF-AST-06 | This test checks nothing, so it cannot fail | tests/more/test_more.cpp | 36 |
+| KF-AST-07 | This test checks nothing, so it cannot fail | tests/more/test_more.cpp | 41 |
+| KF-AST-08 | This test checks nothing, so it cannot fail | tests/more/test_more.cpp | 46 |
+| KF-AST-09 | This test checks nothing, so it cannot fail | tests/more/test_more.cpp | 51 |
+| KF-AST-10 | This test checks nothing, so it cannot fail | tests/more/test_more.cpp | 56 |
+| KF-AST-11 | This test checks nothing, so it cannot fail | tests/more/test_more.cpp | 61 |
+| KF-AST-12 | This test checks nothing, so it cannot fail | tests/more/test_more.cpp | 66 |
+| KF-AST-13 | This test checks nothing, so it cannot fail | tests/more/test_more.cpp | 71 |
+| KF-AST-14 | This test checks nothing, so it cannot fail | tests/more/test_more.cpp | 76 |
+| KF-AST-15 | This test checks nothing, so it cannot fail | tests/more/test_more.cpp | 81 |
+
+### Entry points with unchecked input: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-ENT-01 | Request text goes into a database statement without a check | src/more/scan/entry_points.cpp | 10 |
+| KF-ENT-02 | Request text goes into a database statement without a check | src/more/scan/entry_points.cpp | 15 |
+| KF-ENT-03 | Request text goes into a database statement without a check | src/more/scan/entry_points.cpp | 20 |
+| KF-ENT-04 | Request text goes into a database statement without a check | src/more/scan/entry_points.cpp | 25 |
+| KF-ENT-05 | Request text goes into a database statement without a check | src/more/scan/entry_points.cpp | 30 |
+| KF-ENT-06 | Request text goes into a database statement without a check | src/more/scan/entry_points.cpp | 35 |
+| KF-ENT-07 | Request text goes into a database statement without a check | src/more/scan/entry_points.cpp | 40 |
+| KF-ENT-08 | Request text goes into a database statement without a check | src/more/scan/entry_points.cpp | 45 |
+| KF-ENT-09 | Request text goes into a database statement without a check | src/more/scan/entry_points.cpp | 50 |
+| KF-ENT-10 | Request text goes into a database statement without a check | src/more/scan/entry_points.cpp | 55 |
+| KF-ENT-11 | Request text goes into a database statement without a check | src/more/scan/entry_points.cpp | 60 |
+| KF-ENT-12 | Request text goes into a database statement without a check | src/more/scan/entry_points.cpp | 65 |
+| KF-ENT-13 | Request text goes into a database statement without a check | src/more/scan/entry_points.cpp | 70 |
+| KF-ENT-14 | Request text goes into a database statement without a check | src/more/scan/entry_points.cpp | 75 |
+| KF-ENT-15 | Request text goes into a database statement without a check | src/more/scan/entry_points.cpp | 80 |
+
+### Secrets that reach a log: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-SEN-01 | A secret value is written to the log | src/more/scan/secret_to_log.cpp | 11 |
+| KF-SEN-02 | A secret value is written to the log | src/more/scan/secret_to_log.cpp | 16 |
+| KF-SEN-03 | A secret value is written to the log | src/more/scan/secret_to_log.cpp | 21 |
+| KF-SEN-04 | A secret value is written to the log | src/more/scan/secret_to_log.cpp | 26 |
+| KF-SEN-05 | A secret value is written to the log | src/more/scan/secret_to_log.cpp | 31 |
+| KF-SEN-06 | A secret value is written to the log | src/more/scan/secret_to_log.cpp | 36 |
+| KF-SEN-07 | A secret value is written to the log | src/more/scan/secret_to_log.cpp | 41 |
+| KF-SEN-08 | A secret value is written to the log | src/more/scan/secret_to_log.cpp | 46 |
+| KF-SEN-09 | A secret value is written to the log | src/more/scan/secret_to_log.cpp | 51 |
+| KF-SEN-10 | A secret value is written to the log | src/more/scan/secret_to_log.cpp | 56 |
+| KF-SEN-11 | A secret value is written to the log | src/more/scan/secret_to_log.cpp | 61 |
+| KF-SEN-12 | A secret value is written to the log | src/more/scan/secret_to_log.cpp | 66 |
+| KF-SEN-13 | A secret value is written to the log | src/more/scan/secret_to_log.cpp | 71 |
+| KF-SEN-14 | A secret value is written to the log | src/more/scan/secret_to_log.cpp | 76 |
+| KF-SEN-15 | A secret value is written to the log | src/more/scan/secret_to_log.cpp | 81 |
+
+### Sensitive operations without a permission check: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-ACL-01 | Records are deleted without a check of the user | src/more/scan/no_permission_check.cpp | 10 |
+| KF-ACL-02 | Records are deleted without a check of the user | src/more/scan/no_permission_check.cpp | 15 |
+| KF-ACL-03 | Records are deleted without a check of the user | src/more/scan/no_permission_check.cpp | 20 |
+| KF-ACL-04 | Records are deleted without a check of the user | src/more/scan/no_permission_check.cpp | 25 |
+| KF-ACL-05 | Records are deleted without a check of the user | src/more/scan/no_permission_check.cpp | 30 |
+| KF-ACL-06 | Records are deleted without a check of the user | src/more/scan/no_permission_check.cpp | 35 |
+| KF-ACL-07 | Records are deleted without a check of the user | src/more/scan/no_permission_check.cpp | 40 |
+| KF-ACL-08 | Records are deleted without a check of the user | src/more/scan/no_permission_check.cpp | 45 |
+| KF-ACL-09 | Records are deleted without a check of the user | src/more/scan/no_permission_check.cpp | 50 |
+| KF-ACL-10 | Records are deleted without a check of the user | src/more/scan/no_permission_check.cpp | 55 |
+| KF-ACL-11 | Records are deleted without a check of the user | src/more/scan/no_permission_check.cpp | 60 |
+| KF-ACL-12 | Records are deleted without a check of the user | src/more/scan/no_permission_check.cpp | 65 |
+| KF-ACL-13 | Records are deleted without a check of the user | src/more/scan/no_permission_check.cpp | 70 |
+| KF-ACL-14 | Records are deleted without a check of the user | src/more/scan/no_permission_check.cpp | 75 |
+| KF-ACL-15 | Records are deleted without a check of the user | src/more/scan/no_permission_check.cpp | 80 |
+
+### Addresses open to everybody: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-SUR-01 | This address is open without a login | src/more/scan/open_addresses.cpp | 10 |
+| KF-SUR-02 | This address is open without a login | src/more/scan/open_addresses.cpp | 18 |
+| KF-SUR-03 | This address is open without a login | src/more/scan/open_addresses.cpp | 26 |
+| KF-SUR-04 | This address is open without a login | src/more/scan/open_addresses.cpp | 34 |
+| KF-SUR-05 | This address is open without a login | src/more/scan/open_addresses.cpp | 42 |
+| KF-SUR-06 | This address is open without a login | src/more/scan/open_addresses.cpp | 50 |
+| KF-SUR-07 | This address is open without a login | src/more/scan/open_addresses.cpp | 58 |
+| KF-SUR-08 | This address is open without a login | src/more/scan/open_addresses.cpp | 66 |
+| KF-SUR-09 | This address is open without a login | src/more/scan/open_addresses.cpp | 74 |
+| KF-SUR-10 | This address is open without a login | src/more/scan/open_addresses.cpp | 82 |
+| KF-SUR-11 | This address is open without a login | src/more/scan/open_addresses.cpp | 90 |
+| KF-SUR-12 | This address is open without a login | src/more/scan/open_addresses.cpp | 98 |
+| KF-SUR-13 | This address is open without a login | src/more/scan/open_addresses.cpp | 106 |
+| KF-SUR-14 | This address is open without a login | src/more/scan/open_addresses.cpp | 114 |
+| KF-SUR-15 | This address is open without a login | src/more/scan/open_addresses.cpp | 122 |
+
+### Security events without a log entry: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-EVT-01 | A refused login leaves no log entry | src/more/scan/silent_security_events.cpp | 10 |
+| KF-EVT-02 | A refused login leaves no log entry | src/more/scan/silent_security_events.cpp | 15 |
+| KF-EVT-03 | A refused login leaves no log entry | src/more/scan/silent_security_events.cpp | 20 |
+| KF-EVT-04 | A refused login leaves no log entry | src/more/scan/silent_security_events.cpp | 25 |
+| KF-EVT-05 | A refused login leaves no log entry | src/more/scan/silent_security_events.cpp | 30 |
+| KF-EVT-06 | A refused login leaves no log entry | src/more/scan/silent_security_events.cpp | 35 |
+| KF-EVT-07 | A refused login leaves no log entry | src/more/scan/silent_security_events.cpp | 40 |
+| KF-EVT-08 | A refused login leaves no log entry | src/more/scan/silent_security_events.cpp | 45 |
+| KF-EVT-09 | A refused login leaves no log entry | src/more/scan/silent_security_events.cpp | 50 |
+| KF-EVT-10 | A refused login leaves no log entry | src/more/scan/silent_security_events.cpp | 55 |
+| KF-EVT-11 | A refused login leaves no log entry | src/more/scan/silent_security_events.cpp | 60 |
+| KF-EVT-12 | A refused login leaves no log entry | src/more/scan/silent_security_events.cpp | 65 |
+| KF-EVT-13 | A refused login leaves no log entry | src/more/scan/silent_security_events.cpp | 70 |
+| KF-EVT-14 | A refused login leaves no log entry | src/more/scan/silent_security_events.cpp | 75 |
+| KF-EVT-15 | A refused login leaves no log entry | src/more/scan/silent_security_events.cpp | 80 |
+
+### Private lists that other code can change: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-MUT-01 | The function gives out a private list that the caller can change | src/more/scan/shared_internals.cpp | 10 |
+| KF-MUT-02 | The function gives out a private list that the caller can change | src/more/scan/shared_internals.cpp | 19 |
+| KF-MUT-03 | The function gives out a private list that the caller can change | src/more/scan/shared_internals.cpp | 28 |
+| KF-MUT-04 | The function gives out a private list that the caller can change | src/more/scan/shared_internals.cpp | 37 |
+| KF-MUT-05 | The function gives out a private list that the caller can change | src/more/scan/shared_internals.cpp | 46 |
+| KF-MUT-06 | The function gives out a private list that the caller can change | src/more/scan/shared_internals.cpp | 55 |
+| KF-MUT-07 | The function gives out a private list that the caller can change | src/more/scan/shared_internals.cpp | 64 |
+| KF-MUT-08 | The function gives out a private list that the caller can change | src/more/scan/shared_internals.cpp | 73 |
+| KF-MUT-09 | The function gives out a private list that the caller can change | src/more/scan/shared_internals.cpp | 82 |
+| KF-MUT-10 | The function gives out a private list that the caller can change | src/more/scan/shared_internals.cpp | 91 |
+| KF-MUT-11 | The function gives out a private list that the caller can change | src/more/scan/shared_internals.cpp | 100 |
+| KF-MUT-12 | The function gives out a private list that the caller can change | src/more/scan/shared_internals.cpp | 109 |
+| KF-MUT-13 | The function gives out a private list that the caller can change | src/more/scan/shared_internals.cpp | 118 |
+| KF-MUT-14 | The function gives out a private list that the caller can change | src/more/scan/shared_internals.cpp | 127 |
+| KF-MUT-15 | The function gives out a private list that the caller can change | src/more/scan/shared_internals.cpp | 136 |
+
+### Loops inside loops: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-NLP-01 | A loop runs inside another loop | src/more/scan/nested_loops.cpp | 9 |
+| KF-NLP-02 | A loop runs inside another loop | src/more/scan/nested_loops.cpp | 20 |
+| KF-NLP-03 | A loop runs inside another loop | src/more/scan/nested_loops.cpp | 31 |
+| KF-NLP-04 | A loop runs inside another loop | src/more/scan/nested_loops.cpp | 42 |
+| KF-NLP-05 | A loop runs inside another loop | src/more/scan/nested_loops.cpp | 53 |
+| KF-NLP-06 | A loop runs inside another loop | src/more/scan/nested_loops.cpp | 64 |
+| KF-NLP-07 | A loop runs inside another loop | src/more/scan/nested_loops.cpp | 75 |
+| KF-NLP-08 | A loop runs inside another loop | src/more/scan/nested_loops.cpp | 86 |
+| KF-NLP-09 | A loop runs inside another loop | src/more/scan/nested_loops.cpp | 97 |
+| KF-NLP-10 | A loop runs inside another loop | src/more/scan/nested_loops.cpp | 108 |
+| KF-NLP-11 | A loop runs inside another loop | src/more/scan/nested_loops.cpp | 119 |
+| KF-NLP-12 | A loop runs inside another loop | src/more/scan/nested_loops.cpp | 130 |
+| KF-NLP-13 | A loop runs inside another loop | src/more/scan/nested_loops.cpp | 141 |
+| KF-NLP-14 | A loop runs inside another loop | src/more/scan/nested_loops.cpp | 152 |
+| KF-NLP-15 | A loop runs inside another loop | src/more/scan/nested_loops.cpp | 163 |
+
+### One database query per item: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-NPO-01 | The loop sends one query for each item | src/more/scan/query_per_item.cpp | 10 |
+| KF-NPO-02 | The loop sends one query for each item | src/more/scan/query_per_item.cpp | 20 |
+| KF-NPO-03 | The loop sends one query for each item | src/more/scan/query_per_item.cpp | 30 |
+| KF-NPO-04 | The loop sends one query for each item | src/more/scan/query_per_item.cpp | 40 |
+| KF-NPO-05 | The loop sends one query for each item | src/more/scan/query_per_item.cpp | 50 |
+| KF-NPO-06 | The loop sends one query for each item | src/more/scan/query_per_item.cpp | 60 |
+| KF-NPO-07 | The loop sends one query for each item | src/more/scan/query_per_item.cpp | 70 |
+| KF-NPO-08 | The loop sends one query for each item | src/more/scan/query_per_item.cpp | 80 |
+| KF-NPO-09 | The loop sends one query for each item | src/more/scan/query_per_item.cpp | 90 |
+| KF-NPO-10 | The loop sends one query for each item | src/more/scan/query_per_item.cpp | 100 |
+| KF-NPO-11 | The loop sends one query for each item | src/more/scan/query_per_item.cpp | 110 |
+| KF-NPO-12 | The loop sends one query for each item | src/more/scan/query_per_item.cpp | 120 |
+| KF-NPO-13 | The loop sends one query for each item | src/more/scan/query_per_item.cpp | 130 |
+| KF-NPO-14 | The loop sends one query for each item | src/more/scan/query_per_item.cpp | 140 |
+| KF-NPO-15 | The loop sends one query for each item | src/more/scan/query_per_item.cpp | 150 |
+
+### Large memory blocks requested in a loop: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-ALC-01 | Each pass of the loop requests a new large block | src/more/scan/allocation_in_loop.cpp | 11 |
+| KF-ALC-02 | Each pass of the loop requests a new large block | src/more/scan/allocation_in_loop.cpp | 21 |
+| KF-ALC-03 | Each pass of the loop requests a new large block | src/more/scan/allocation_in_loop.cpp | 31 |
+| KF-ALC-04 | Each pass of the loop requests a new large block | src/more/scan/allocation_in_loop.cpp | 41 |
+| KF-ALC-05 | Each pass of the loop requests a new large block | src/more/scan/allocation_in_loop.cpp | 51 |
+| KF-ALC-06 | Each pass of the loop requests a new large block | src/more/scan/allocation_in_loop.cpp | 61 |
+| KF-ALC-07 | Each pass of the loop requests a new large block | src/more/scan/allocation_in_loop.cpp | 71 |
+| KF-ALC-08 | Each pass of the loop requests a new large block | src/more/scan/allocation_in_loop.cpp | 81 |
+| KF-ALC-09 | Each pass of the loop requests a new large block | src/more/scan/allocation_in_loop.cpp | 91 |
+| KF-ALC-10 | Each pass of the loop requests a new large block | src/more/scan/allocation_in_loop.cpp | 101 |
+| KF-ALC-11 | Each pass of the loop requests a new large block | src/more/scan/allocation_in_loop.cpp | 111 |
+| KF-ALC-12 | Each pass of the loop requests a new large block | src/more/scan/allocation_in_loop.cpp | 121 |
+| KF-ALC-13 | Each pass of the loop requests a new large block | src/more/scan/allocation_in_loop.cpp | 131 |
+| KF-ALC-14 | Each pass of the loop requests a new large block | src/more/scan/allocation_in_loop.cpp | 141 |
+| KF-ALC-15 | Each pass of the loop requests a new large block | src/more/scan/allocation_in_loop.cpp | 151 |
+
+### Shared values without a lock: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-RAC-01 | Two threads change the same value without a lock | src/more/scan/races.cpp | 26 |
+| KF-RAC-02 | Two threads change the same value without a lock | src/more/scan/races.cpp | 35 |
+| KF-RAC-03 | Two threads change the same value without a lock | src/more/scan/races.cpp | 44 |
+| KF-RAC-04 | Two threads change the same value without a lock | src/more/scan/races.cpp | 53 |
+| KF-RAC-05 | Two threads change the same value without a lock | src/more/scan/races.cpp | 62 |
+| KF-RAC-06 | Two threads change the same value without a lock | src/more/scan/races.cpp | 71 |
+| KF-RAC-07 | Two threads change the same value without a lock | src/more/scan/races.cpp | 80 |
+| KF-RAC-08 | Two threads change the same value without a lock | src/more/scan/races.cpp | 89 |
+| KF-RAC-09 | Two threads change the same value without a lock | src/more/scan/races.cpp | 98 |
+| KF-RAC-10 | Two threads change the same value without a lock | src/more/scan/races.cpp | 107 |
+| KF-RAC-11 | Two threads change the same value without a lock | src/more/scan/races.cpp | 116 |
+| KF-RAC-12 | Two threads change the same value without a lock | src/more/scan/races.cpp | 125 |
+| KF-RAC-13 | Two threads change the same value without a lock | src/more/scan/races.cpp | 134 |
+| KF-RAC-14 | Two threads change the same value without a lock | src/more/scan/races.cpp | 143 |
+| KF-RAC-15 | Two threads change the same value without a lock | src/more/scan/races.cpp | 152 |
+
+### Names that break the naming rule: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-NAM-01 | The function name breaks the rule lower_case (config/lint/.clang-tidy) | src/more/scan/names.cpp | 9 |
+| KF-NAM-02 | The function name breaks the rule lower_case (config/lint/.clang-tidy) | src/more/scan/names.cpp | 14 |
+| KF-NAM-03 | The function name breaks the rule lower_case (config/lint/.clang-tidy) | src/more/scan/names.cpp | 19 |
+| KF-NAM-04 | The function name breaks the rule lower_case (config/lint/.clang-tidy) | src/more/scan/names.cpp | 24 |
+| KF-NAM-05 | The function name breaks the rule lower_case (config/lint/.clang-tidy) | src/more/scan/names.cpp | 29 |
+| KF-NAM-06 | The function name breaks the rule lower_case (config/lint/.clang-tidy) | src/more/scan/names.cpp | 34 |
+| KF-NAM-07 | The function name breaks the rule lower_case (config/lint/.clang-tidy) | src/more/scan/names.cpp | 39 |
+| KF-NAM-08 | The function name breaks the rule lower_case (config/lint/.clang-tidy) | src/more/scan/names.cpp | 44 |
+| KF-NAM-09 | The function name breaks the rule lower_case (config/lint/.clang-tidy) | src/more/scan/names.cpp | 49 |
+| KF-NAM-10 | The function name breaks the rule lower_case (config/lint/.clang-tidy) | src/more/scan/names.cpp | 54 |
+| KF-NAM-11 | The function name breaks the rule lower_case (config/lint/.clang-tidy) | src/more/scan/names.cpp | 59 |
+| KF-NAM-12 | The function name breaks the rule lower_case (config/lint/.clang-tidy) | src/more/scan/names.cpp | 64 |
+| KF-NAM-13 | The function name breaks the rule lower_case (config/lint/.clang-tidy) | src/more/scan/names.cpp | 69 |
+| KF-NAM-14 | The function name breaks the rule lower_case (config/lint/.clang-tidy) | src/more/scan/names.cpp | 74 |
+| KF-NAM-15 | The function name breaks the rule lower_case (config/lint/.clang-tidy) | src/more/scan/names.cpp | 79 |
+
+### Warnings marked as false alarms: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-SUP-01 | A warning is switched off without a reason | src/more/scan/false_alarms.cpp | 9 |
+| KF-SUP-02 | A warning is switched off without a reason | src/more/scan/false_alarms.cpp | 14 |
+| KF-SUP-03 | A warning is switched off without a reason | src/more/scan/false_alarms.cpp | 19 |
+| KF-SUP-04 | A warning is switched off without a reason | src/more/scan/false_alarms.cpp | 24 |
+| KF-SUP-05 | A warning is switched off without a reason | src/more/scan/false_alarms.cpp | 29 |
+| KF-SUP-06 | A warning is switched off without a reason | src/more/scan/false_alarms.cpp | 34 |
+| KF-SUP-07 | A warning is switched off without a reason | src/more/scan/false_alarms.cpp | 39 |
+| KF-SUP-08 | A warning is switched off without a reason | src/more/scan/false_alarms.cpp | 44 |
+| KF-SUP-09 | A warning is switched off without a reason | src/more/scan/false_alarms.cpp | 49 |
+| KF-SUP-10 | A warning is switched off without a reason | src/more/scan/false_alarms.cpp | 54 |
+| KF-SUP-11 | A warning is switched off without a reason | src/more/scan/false_alarms.cpp | 59 |
+| KF-SUP-12 | A warning is switched off without a reason | src/more/scan/false_alarms.cpp | 64 |
+| KF-SUP-13 | A warning is switched off without a reason | src/more/scan/false_alarms.cpp | 69 |
+| KF-SUP-14 | A warning is switched off without a reason | src/more/scan/false_alarms.cpp | 74 |
+| KF-SUP-15 | A warning is switched off without a reason | src/more/scan/false_alarms.cpp | 79 |
+
+### Code that breaks a rule of this project: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-PRJ-01 | The project rule forbids a direct call to raw_send (config/lint/project_rules.yml) | src/more/scan/project_rule.cpp | 10 |
+| KF-PRJ-02 | The project rule forbids a direct call to raw_send (config/lint/project_rules.yml) | src/more/scan/project_rule.cpp | 15 |
+| KF-PRJ-03 | The project rule forbids a direct call to raw_send (config/lint/project_rules.yml) | src/more/scan/project_rule.cpp | 20 |
+| KF-PRJ-04 | The project rule forbids a direct call to raw_send (config/lint/project_rules.yml) | src/more/scan/project_rule.cpp | 25 |
+| KF-PRJ-05 | The project rule forbids a direct call to raw_send (config/lint/project_rules.yml) | src/more/scan/project_rule.cpp | 30 |
+| KF-PRJ-06 | The project rule forbids a direct call to raw_send (config/lint/project_rules.yml) | src/more/scan/project_rule.cpp | 35 |
+| KF-PRJ-07 | The project rule forbids a direct call to raw_send (config/lint/project_rules.yml) | src/more/scan/project_rule.cpp | 40 |
+| KF-PRJ-08 | The project rule forbids a direct call to raw_send (config/lint/project_rules.yml) | src/more/scan/project_rule.cpp | 45 |
+| KF-PRJ-09 | The project rule forbids a direct call to raw_send (config/lint/project_rules.yml) | src/more/scan/project_rule.cpp | 50 |
+| KF-PRJ-10 | The project rule forbids a direct call to raw_send (config/lint/project_rules.yml) | src/more/scan/project_rule.cpp | 55 |
+| KF-PRJ-11 | The project rule forbids a direct call to raw_send (config/lint/project_rules.yml) | src/more/scan/project_rule.cpp | 60 |
+| KF-PRJ-12 | The project rule forbids a direct call to raw_send (config/lint/project_rules.yml) | src/more/scan/project_rule.cpp | 65 |
+| KF-PRJ-13 | The project rule forbids a direct call to raw_send (config/lint/project_rules.yml) | src/more/scan/project_rule.cpp | 70 |
+| KF-PRJ-14 | The project rule forbids a direct call to raw_send (config/lint/project_rules.yml) | src/more/scan/project_rule.cpp | 75 |
+| KF-PRJ-15 | The project rule forbids a direct call to raw_send (config/lint/project_rules.yml) | src/more/scan/project_rule.cpp | 80 |
+
+### Code that makes the build slow: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-BLD-01 | The compiler must run this long calculation during the build | src/more/build/slow_build.cpp | 17 |
+| KF-BLD-02 | The compiler must run this long calculation during the build | src/more/build/slow_build.cpp | 20 |
+| KF-BLD-03 | The compiler must run this long calculation during the build | src/more/build/slow_build.cpp | 23 |
+| KF-BLD-04 | The compiler must run this long calculation during the build | src/more/build/slow_build.cpp | 26 |
+| KF-BLD-05 | The compiler must run this long calculation during the build | src/more/build/slow_build.cpp | 29 |
+| KF-BLD-06 | The compiler must run this long calculation during the build | src/more/build/slow_build.cpp | 32 |
+| KF-BLD-07 | The compiler must run this long calculation during the build | src/more/build/slow_build.cpp | 35 |
+| KF-BLD-08 | The compiler must run this long calculation during the build | src/more/build/slow_build.cpp | 38 |
+| KF-BLD-09 | The compiler must run this long calculation during the build | src/more/build/slow_build.cpp | 41 |
+| KF-BLD-10 | The compiler must run this long calculation during the build | src/more/build/slow_build.cpp | 44 |
+| KF-BLD-11 | The compiler must run this long calculation during the build | src/more/build/slow_build.cpp | 47 |
+| KF-BLD-12 | The compiler must run this long calculation during the build | src/more/build/slow_build.cpp | 50 |
+| KF-BLD-13 | The compiler must run this long calculation during the build | src/more/build/slow_build.cpp | 53 |
+| KF-BLD-14 | The compiler must run this long calculation during the build | src/more/build/slow_build.cpp | 56 |
+| KF-BLD-15 | The compiler must run this long calculation during the build | src/more/build/slow_build.cpp | 59 |
+
+### Files that include each other in a circle: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-CIR-01 | Two files include each other | include/kf/more/circle/invoice_head.hpp | 3 |
+| KF-CIR-02 | Two files include each other | include/kf/more/circle/order_head.hpp | 3 |
+| KF-CIR-03 | Two files include each other | include/kf/more/circle/sensor_head.hpp | 3 |
+| KF-CIR-04 | Two files include each other | include/kf/more/circle/battery_head.hpp | 3 |
+| KF-CIR-05 | Two files include each other | include/kf/more/circle/motor_head.hpp | 3 |
+| KF-CIR-06 | Two files include each other | include/kf/more/circle/valve_head.hpp | 3 |
+| KF-CIR-07 | Two files include each other | include/kf/more/circle/parcel_head.hpp | 3 |
+| KF-CIR-08 | Two files include each other | include/kf/more/circle/ticket_head.hpp | 3 |
+| KF-CIR-09 | Two files include each other | include/kf/more/circle/route_head.hpp | 3 |
+| KF-CIR-10 | Two files include each other | include/kf/more/circle/meter_head.hpp | 3 |
+| KF-CIR-11 | Two files include each other | include/kf/more/circle/boiler_head.hpp | 3 |
+| KF-CIR-12 | Two files include each other | include/kf/more/circle/camera_head.hpp | 3 |
+| KF-CIR-13 | Two files include each other | include/kf/more/circle/printer_head.hpp | 3 |
+| KF-CIR-14 | Two files include each other | include/kf/more/circle/scanner_head.hpp | 3 |
+| KF-CIR-15 | Two files include each other | include/kf/more/circle/antenna_head.hpp | 3 |
+
+### Lint settings that are not valid: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-ENV-01 | Clang-tidy does not know this setting | config/lint/.clang-tidy | 8 |
+| KF-ENV-02 | Clang-tidy does not know this setting | config/lint/.clang-tidy | 10 |
+| KF-ENV-03 | Clang-tidy does not know this setting | config/lint/.clang-tidy | 12 |
+| KF-ENV-04 | Clang-tidy does not know this setting | config/lint/.clang-tidy | 14 |
+| KF-ENV-05 | Clang-tidy does not know this setting | config/lint/.clang-tidy | 16 |
+| KF-ENV-06 | Clang-tidy does not know this setting | config/lint/.clang-tidy | 18 |
+| KF-ENV-07 | Clang-tidy does not know this setting | config/lint/.clang-tidy | 20 |
+| KF-ENV-08 | Clang-tidy does not know this setting | config/lint/.clang-tidy | 22 |
+| KF-ENV-09 | Clang-tidy does not know this setting | config/lint/.clang-tidy | 24 |
+| KF-ENV-10 | Clang-tidy does not know this setting | config/lint/.clang-tidy | 26 |
+| KF-ENV-11 | Clang-tidy does not know this setting | config/lint/.clang-tidy | 28 |
+| KF-ENV-12 | Clang-tidy does not know this setting | config/lint/.clang-tidy | 30 |
+| KF-ENV-13 | Clang-tidy does not know this setting | config/lint/.clang-tidy | 32 |
+| KF-ENV-14 | Clang-tidy does not know this setting | config/lint/.clang-tidy | 34 |
+| KF-ENV-15 | Clang-tidy does not know this setting | config/lint/.clang-tidy | 36 |
+
+### Lint jobs that cannot stop a change: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-GAT-01 | The lint job may fail and the pipeline still passes | .gitlab-ci.yml | 5 |
+| KF-GAT-02 | The lint job may fail and the pipeline still passes | .gitlab-ci.yml | 12 |
+| KF-GAT-03 | The lint job may fail and the pipeline still passes | .gitlab-ci.yml | 19 |
+| KF-GAT-04 | The lint job may fail and the pipeline still passes | .gitlab-ci.yml | 26 |
+| KF-GAT-05 | The lint job may fail and the pipeline still passes | .gitlab-ci.yml | 33 |
+| KF-GAT-06 | The lint job may fail and the pipeline still passes | .gitlab-ci.yml | 40 |
+| KF-GAT-07 | The lint job may fail and the pipeline still passes | .gitlab-ci.yml | 47 |
+| KF-GAT-08 | The lint job may fail and the pipeline still passes | .gitlab-ci.yml | 54 |
+| KF-GAT-09 | The lint job may fail and the pipeline still passes | .gitlab-ci.yml | 61 |
+| KF-GAT-10 | The lint job may fail and the pipeline still passes | .gitlab-ci.yml | 68 |
+| KF-GAT-11 | The lint job may fail and the pipeline still passes | .gitlab-ci.yml | 75 |
+| KF-GAT-12 | The lint job may fail and the pipeline still passes | .gitlab-ci.yml | 82 |
+| KF-GAT-13 | The lint job may fail and the pipeline still passes | .gitlab-ci.yml | 89 |
+| KF-GAT-14 | The lint job may fail and the pipeline still passes | .gitlab-ci.yml | 96 |
+| KF-GAT-15 | The lint job may fail and the pipeline still passes | .gitlab-ci.yml | 103 |
+
+### Commit checks that never block: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-PRE-01 | This check runs only by hand, so it never blocks a commit | .pre-commit-config.yaml | 8 |
+| KF-PRE-02 | This check runs only by hand, so it never blocks a commit | .pre-commit-config.yaml | 14 |
+| KF-PRE-03 | This check runs only by hand, so it never blocks a commit | .pre-commit-config.yaml | 20 |
+| KF-PRE-04 | This check runs only by hand, so it never blocks a commit | .pre-commit-config.yaml | 26 |
+| KF-PRE-05 | This check runs only by hand, so it never blocks a commit | .pre-commit-config.yaml | 32 |
+| KF-PRE-06 | This check runs only by hand, so it never blocks a commit | .pre-commit-config.yaml | 38 |
+| KF-PRE-07 | This check runs only by hand, so it never blocks a commit | .pre-commit-config.yaml | 44 |
+| KF-PRE-08 | This check runs only by hand, so it never blocks a commit | .pre-commit-config.yaml | 50 |
+| KF-PRE-09 | This check runs only by hand, so it never blocks a commit | .pre-commit-config.yaml | 56 |
+| KF-PRE-10 | This check runs only by hand, so it never blocks a commit | .pre-commit-config.yaml | 62 |
+| KF-PRE-11 | This check runs only by hand, so it never blocks a commit | .pre-commit-config.yaml | 68 |
+| KF-PRE-12 | This check runs only by hand, so it never blocks a commit | .pre-commit-config.yaml | 74 |
+| KF-PRE-13 | This check runs only by hand, so it never blocks a commit | .pre-commit-config.yaml | 80 |
+| KF-PRE-14 | This check runs only by hand, so it never blocks a commit | .pre-commit-config.yaml | 86 |
+| KF-PRE-15 | This check runs only by hand, so it never blocks a commit | .pre-commit-config.yaml | 92 |
+
+### Old libraries with a known weakness: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-OLD-01 | Old version with a known weakness and no checksum | third_party/old_packages.txt | 6 |
+| KF-OLD-02 | Old version with a known weakness and no checksum | third_party/old_packages.txt | 8 |
+| KF-OLD-03 | Old version with a known weakness and no checksum | third_party/old_packages.txt | 10 |
+| KF-OLD-04 | Old version with a known weakness and no checksum | third_party/old_packages.txt | 12 |
+| KF-OLD-05 | Old version with a known weakness and no checksum | third_party/old_packages.txt | 14 |
+| KF-OLD-06 | Old version with a known weakness and no checksum | third_party/old_packages.txt | 16 |
+| KF-OLD-07 | Old version with a known weakness and no checksum | third_party/old_packages.txt | 18 |
+| KF-OLD-08 | Old version with a known weakness and no checksum | third_party/old_packages.txt | 20 |
+| KF-OLD-09 | Old version with a known weakness and no checksum | third_party/old_packages.txt | 22 |
+| KF-OLD-10 | Old version with a known weakness and no checksum | third_party/old_packages.txt | 24 |
+| KF-OLD-11 | Old version with a known weakness and no checksum | third_party/old_packages.txt | 26 |
+| KF-OLD-12 | Old version with a known weakness and no checksum | third_party/old_packages.txt | 28 |
+| KF-OLD-13 | Old version with a known weakness and no checksum | third_party/old_packages.txt | 30 |
+| KF-OLD-14 | Old version with a known weakness and no checksum | third_party/old_packages.txt | 32 |
+| KF-OLD-15 | Old version with a known weakness and no checksum | third_party/old_packages.txt | 34 |
+
+### Libraries that nobody maintains: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-ARC-01 | The project is archived | third_party/stopped_projects.txt | 5 |
+| KF-ARC-02 | The project is archived | third_party/stopped_projects.txt | 7 |
+| KF-ARC-03 | The project is archived | third_party/stopped_projects.txt | 9 |
+| KF-ARC-04 | The project is archived | third_party/stopped_projects.txt | 11 |
+| KF-ARC-05 | The project is archived | third_party/stopped_projects.txt | 13 |
+| KF-ARC-06 | The project is archived | third_party/stopped_projects.txt | 15 |
+| KF-ARC-07 | The project is archived | third_party/stopped_projects.txt | 17 |
+| KF-ARC-08 | The project is archived | third_party/stopped_projects.txt | 19 |
+| KF-ARC-09 | The project is archived | third_party/stopped_projects.txt | 21 |
+| KF-ARC-10 | The project is archived | third_party/stopped_projects.txt | 23 |
+| KF-ARC-11 | The project is archived | third_party/stopped_projects.txt | 25 |
+| KF-ARC-12 | The project is archived | third_party/stopped_projects.txt | 27 |
+| KF-ARC-13 | The project is archived | third_party/stopped_projects.txt | 29 |
+| KF-ARC-14 | The project is archived | third_party/stopped_projects.txt | 31 |
+| KF-ARC-15 | The project is archived | third_party/stopped_projects.txt | 33 |
+
+### Packages that nobody chose: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-HID-01 | Package that only another package asks for | third_party/hidden_packages.txt | 6 |
+| KF-HID-02 | Package that only another package asks for | third_party/hidden_packages.txt | 8 |
+| KF-HID-03 | Package that only another package asks for | third_party/hidden_packages.txt | 10 |
+| KF-HID-04 | Package that only another package asks for | third_party/hidden_packages.txt | 12 |
+| KF-HID-05 | Package that only another package asks for | third_party/hidden_packages.txt | 14 |
+| KF-HID-06 | Package that only another package asks for | third_party/hidden_packages.txt | 16 |
+| KF-HID-07 | Package that only another package asks for | third_party/hidden_packages.txt | 18 |
+| KF-HID-08 | Package that only another package asks for | third_party/hidden_packages.txt | 20 |
+| KF-HID-09 | Package that only another package asks for | third_party/hidden_packages.txt | 22 |
+| KF-HID-10 | Package that only another package asks for | third_party/hidden_packages.txt | 24 |
+| KF-HID-11 | Package that only another package asks for | third_party/hidden_packages.txt | 26 |
+| KF-HID-12 | Package that only another package asks for | third_party/hidden_packages.txt | 28 |
+| KF-HID-13 | Package that only another package asks for | third_party/hidden_packages.txt | 30 |
+| KF-HID-14 | Package that only another package asks for | third_party/hidden_packages.txt | 32 |
+| KF-HID-15 | Package that only another package asks for | third_party/hidden_packages.txt | 34 |
+
+### Libraries without update alerts: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-ALR-01 | Update alerts are switched off for this library | third_party/renovate.json5 | 7 |
+| KF-ALR-02 | Update alerts are switched off for this library | third_party/renovate.json5 | 9 |
+| KF-ALR-03 | Update alerts are switched off for this library | third_party/renovate.json5 | 11 |
+| KF-ALR-04 | Update alerts are switched off for this library | third_party/renovate.json5 | 13 |
+| KF-ALR-05 | Update alerts are switched off for this library | third_party/renovate.json5 | 15 |
+| KF-ALR-06 | Update alerts are switched off for this library | third_party/renovate.json5 | 17 |
+| KF-ALR-07 | Update alerts are switched off for this library | third_party/renovate.json5 | 19 |
+| KF-ALR-08 | Update alerts are switched off for this library | third_party/renovate.json5 | 21 |
+| KF-ALR-09 | Update alerts are switched off for this library | third_party/renovate.json5 | 23 |
+| KF-ALR-10 | Update alerts are switched off for this library | third_party/renovate.json5 | 25 |
+| KF-ALR-11 | Update alerts are switched off for this library | third_party/renovate.json5 | 27 |
+| KF-ALR-12 | Update alerts are switched off for this library | third_party/renovate.json5 | 29 |
+| KF-ALR-13 | Update alerts are switched off for this library | third_party/renovate.json5 | 31 |
+| KF-ALR-14 | Update alerts are switched off for this library | third_party/renovate.json5 | 33 |
+| KF-ALR-15 | Update alerts are switched off for this library | third_party/renovate.json5 | 35 |
+
+### Accounts with too many rights: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-ADM-01 | This account is an administrator without need | infra/github_access.tf | 5 |
+| KF-ADM-02 | This account is an administrator without need | infra/github_access.tf | 21 |
+| KF-ADM-03 | This account is an administrator without need | infra/github_access.tf | 37 |
+| KF-ADM-04 | This account is an administrator without need | infra/github_access.tf | 53 |
+| KF-ADM-05 | This account is an administrator without need | infra/github_access.tf | 69 |
+| KF-ADM-06 | This account is an administrator without need | infra/github_access.tf | 85 |
+| KF-ADM-07 | This account is an administrator without need | infra/github_access.tf | 101 |
+| KF-ADM-08 | This account is an administrator without need | infra/github_access.tf | 117 |
+| KF-ADM-09 | This account is an administrator without need | infra/github_access.tf | 133 |
+| KF-ADM-10 | This account is an administrator without need | infra/github_access.tf | 149 |
+| KF-ADM-11 | This account is an administrator without need | infra/github_access.tf | 165 |
+| KF-ADM-12 | This account is an administrator without need | infra/github_access.tf | 181 |
+| KF-ADM-13 | This account is an administrator without need | infra/github_access.tf | 197 |
+| KF-ADM-14 | This account is an administrator without need | infra/github_access.tf | 213 |
+| KF-ADM-15 | This account is an administrator without need | infra/github_access.tf | 229 |
+
+### Branches without a review: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-RVW-01 | A change reaches this branch without a review | infra/github_access.tf | 12 |
+| KF-RVW-02 | A change reaches this branch without a review | infra/github_access.tf | 28 |
+| KF-RVW-03 | A change reaches this branch without a review | infra/github_access.tf | 44 |
+| KF-RVW-04 | A change reaches this branch without a review | infra/github_access.tf | 60 |
+| KF-RVW-05 | A change reaches this branch without a review | infra/github_access.tf | 76 |
+| KF-RVW-06 | A change reaches this branch without a review | infra/github_access.tf | 92 |
+| KF-RVW-07 | A change reaches this branch without a review | infra/github_access.tf | 108 |
+| KF-RVW-08 | A change reaches this branch without a review | infra/github_access.tf | 124 |
+| KF-RVW-09 | A change reaches this branch without a review | infra/github_access.tf | 140 |
+| KF-RVW-10 | A change reaches this branch without a review | infra/github_access.tf | 156 |
+| KF-RVW-11 | A change reaches this branch without a review | infra/github_access.tf | 172 |
+| KF-RVW-12 | A change reaches this branch without a review | infra/github_access.tf | 188 |
+| KF-RVW-13 | A change reaches this branch without a review | infra/github_access.tf | 204 |
+| KF-RVW-14 | A change reaches this branch without a review | infra/github_access.tf | 220 |
+| KF-RVW-15 | A change reaches this branch without a review | infra/github_access.tf | 236 |
+
+### Commits without a recorded analysis result: 15
+
+| ID | Planted issue | File | Line |
+|---|---|---|---|
+| KF-AUD-01 | No analysis result is recorded for this commit | commit d898eac | - |
+| KF-AUD-02 | No analysis result is recorded for this commit | commit c161b59 | - |
+| KF-AUD-03 | No analysis result is recorded for this commit | commit 8ad7c3e | - |
+| KF-AUD-04 | No analysis result is recorded for this commit | commit 20a6c16 | - |
+| KF-AUD-05 | No analysis result is recorded for this commit | commit 7f07f7e | - |
+| KF-AUD-06 | No analysis result is recorded for this commit | commit 33f3f66 | - |
+| KF-AUD-07 | No analysis result is recorded for this commit | commit 84f7273 | - |
+| KF-AUD-08 | No analysis result is recorded for this commit | commit f5130dd | - |
+| KF-AUD-09 | No analysis result is recorded for this commit | commit a9fd134 | - |
+| KF-AUD-10 | No analysis result is recorded for this commit | commit a691565 | - |
+| KF-AUD-11 | No analysis result is recorded for this commit | commit 90140d1 | - |
+| KF-AUD-12 | No analysis result is recorded for this commit | commit 8ab2ef5 | - |
+| KF-AUD-13 | No analysis result is recorded for this commit | commit 8f7564c | - |
+| KF-AUD-14 | No analysis result is recorded for this commit | commit 53f699f | - |
+| KF-AUD-15 | No analysis result is recorded for this commit | commit c8db8f5 | - |

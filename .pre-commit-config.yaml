@@ -1,0 +1,96 @@
+# SPDX-FileCopyrightText: Known Findings Fixture
+# SPDX-License-Identifier: MIT
+# Planted: 15 commit checks that never block a commit.
+repos:
+  - repo: local
+    hooks:
+      # KF-PRE-01: this check runs only by hand, so it never blocks a commit
+      - id: check-invoice
+        name: check the invoice code
+        entry: clang-format --dry-run --Werror src/logic/rate_invoice.cpp
+        language: system
+        stages: [manual]
+      # KF-PRE-02: this check runs only by hand, so it never blocks a commit
+      - id: check-order
+        name: check the order code
+        entry: clang-format --dry-run --Werror src/logic/rate_order.cpp
+        language: system
+        stages: [manual]
+      # KF-PRE-03: this check runs only by hand, so it never blocks a commit
+      - id: check-sensor
+        name: check the sensor code
+        entry: clang-format --dry-run --Werror src/logic/rate_sensor.cpp
+        language: system
+        stages: [manual]
+      # KF-PRE-04: this check runs only by hand, so it never blocks a commit
+      - id: check-battery
+        name: check the battery code
+        entry: clang-format --dry-run --Werror src/logic/rate_battery.cpp
+        language: system
+        stages: [manual]
+      # KF-PRE-05: this check runs only by hand, so it never blocks a commit
+      - id: check-motor
+        name: check the motor code
+        entry: clang-format --dry-run --Werror src/logic/rate_motor.cpp
+        language: system
+        stages: [manual]
+      # KF-PRE-06: this check runs only by hand, so it never blocks a commit
+      - id: check-valve
+        name: check the valve code
+        entry: clang-format --dry-run --Werror src/logic/rate_valve.cpp
+        language: system
+        stages: [manual]
+      # KF-PRE-07: this check runs only by hand, so it never blocks a commit
+      - id: check-parcel
+        name: check the parcel code
+        entry: clang-format --dry-run --Werror src/logic/rate_parcel.cpp
+        language: system
+        stages: [manual]
+      # KF-PRE-08: this check runs only by hand, so it never blocks a commit
+      - id: check-ticket
+        name: check the ticket code
+        entry: clang-format --dry-run --Werror src/logic/rate_ticket.cpp
+        language: system
+        stages: [manual]
+      # KF-PRE-09: this check runs only by hand, so it never blocks a commit
+      - id: check-route
+        name: check the route code
+        entry: clang-format --dry-run --Werror src/logic/rate_route.cpp
+        language: system
+        stages: [manual]
+      # KF-PRE-10: this check runs only by hand, so it never blocks a commit
+      - id: check-meter
+        name: check the meter code
+        entry: clang-format --dry-run --Werror src/logic/rate_meter.cpp
+        language: system
+        stages: [manual]
+      # KF-PRE-11: this check runs only by hand, so it never blocks a commit
+      - id: check-boiler
+        name: check the boiler code
+        entry: clang-format --dry-run --Werror src/logic/rate_boiler.cpp
+        language: system
+        stages: [manual]
+      # KF-PRE-12: this check runs only by hand, so it never blocks a commit
+      - id: check-camera
+        name: check the camera code
+        entry: clang-format --dry-run --Werror src/logic/rate_camera.cpp
+        language: system
+        stages: [manual]
+      # KF-PRE-13: this check runs only by hand, so it never blocks a commit
+      - id: check-printer
+        name: check the printer code
+        entry: clang-format --dry-run --Werror src/logic/rate_printer.cpp
+        language: system
+        stages: [manual]
+      # KF-PRE-14: this check runs only by hand, so it never blocks a commit
+      - id: check-scanner
+        name: check the scanner code
+        entry: clang-format --dry-run --Werror src/logic/rate_scanner.cpp
+        language: system
+        stages: [manual]
+      # KF-PRE-15: this check runs only by hand, so it never blocks a commit
+      - id: check-antenna
+        name: check the antenna code
+        entry: clang-format --dry-run --Werror src/logic/rate_antenna.cpp
+        language: system
+        stages: [manual]
