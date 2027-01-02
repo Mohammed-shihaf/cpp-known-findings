@@ -1,0 +1,6 @@
+# SPDX-FileCopyrightText: Known Findings Fixture
+# SPDX-License-Identifier: MIT
+# Two chosen packages. They bring the 15 packages that nobody chose (KF-HID), which only conan.lock lists. Never downloaded.
+[requires]
+grpc/1.54.3
+folly/2023.12.18.00

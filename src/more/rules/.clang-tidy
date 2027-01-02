@@ -1,0 +1,125 @@
+# SPDX-FileCopyrightText: Known Findings Fixture
+# SPDX-License-Identifier: MIT
+# Planted: 15 own rules of this project. clang-tidy 22 or newer: clang-tidy --experimental-custom-checks
+Checks: "-*,custom-kf-*"
+CustomChecks:
+  # KF-PRJ-01: own rule of this project, and project_rule.cpp breaks it once
+  - Name: kf-no-raw-invoice
+    Query: |
+      match callExpr(callee(functionDecl(hasName("raw_invoice")))).bind("call")
+    Diagnostic:
+      - BindName: call
+        Message: "do not call raw_invoice directly"
+        Level: Warning
+  # KF-PRJ-02: own rule of this project, and project_rule.cpp breaks it once
+  - Name: kf-no-raw-order
+    Query: |
+      match callExpr(callee(functionDecl(hasName("raw_order")))).bind("call")
+    Diagnostic:
+      - BindName: call
+        Message: "do not call raw_order directly"
+        Level: Warning
+  # KF-PRJ-03: own rule of this project, and project_rule.cpp breaks it once
+  - Name: kf-no-raw-sensor
+    Query: |
+      match callExpr(callee(functionDecl(hasName("raw_sensor")))).bind("call")
+    Diagnostic:
+      - BindName: call
+        Message: "do not call raw_sensor directly"
+        Level: Warning
+  # KF-PRJ-04: own rule of this project, and project_rule.cpp breaks it once
+  - Name: kf-no-raw-battery
+    Query: |
+      match callExpr(callee(functionDecl(hasName("raw_battery")))).bind("call")
+    Diagnostic:
+      - BindName: call
+        Message: "do not call raw_battery directly"
+        Level: Warning
+  # KF-PRJ-05: own rule of this project, and project_rule.cpp breaks it once
+  - Name: kf-no-raw-motor
+    Query: |
+      match callExpr(callee(functionDecl(hasName("raw_motor")))).bind("call")
+    Diagnostic:
+      - BindName: call
+        Message: "do not call raw_motor directly"
+        Level: Warning
+  # KF-PRJ-06: own rule of this project, and project_rule.cpp breaks it once
+  - Name: kf-no-raw-valve
+    Query: |
+      match callExpr(callee(functionDecl(hasName("raw_valve")))).bind("call")
+    Diagnostic:
+      - BindName: call
+        Message: "do not call raw_valve directly"
+        Level: Warning
+  # KF-PRJ-07: own rule of this project, and project_rule.cpp breaks it once
+  - Name: kf-no-raw-parcel
+    Query: |
+      match callExpr(callee(functionDecl(hasName("raw_parcel")))).bind("call")
+    Diagnostic:
+      - BindName: call
+        Message: "do not call raw_parcel directly"
+        Level: Warning
+  # KF-PRJ-08: own rule of this project, and project_rule.cpp breaks it once
+  - Name: kf-no-raw-ticket
+    Query: |
+      match callExpr(callee(functionDecl(hasName("raw_ticket")))).bind("call")
+    Diagnostic:
+      - BindName: call
+        Message: "do not call raw_ticket directly"
+        Level: Warning
+  # KF-PRJ-09: own rule of this project, and project_rule.cpp breaks it once
+  - Name: kf-no-raw-route
+    Query: |
+      match callExpr(callee(functionDecl(hasName("raw_route")))).bind("call")
+    Diagnostic:
+      - BindName: call
+        Message: "do not call raw_route directly"
+        Level: Warning
+  # KF-PRJ-10: own rule of this project, and project_rule.cpp breaks it once
+  - Name: kf-no-raw-meter
+    Query: |
+      match callExpr(callee(functionDecl(hasName("raw_meter")))).bind("call")
+    Diagnostic:
+      - BindName: call
+        Message: "do not call raw_meter directly"
+        Level: Warning
+  # KF-PRJ-11: own rule of this project, and project_rule.cpp breaks it once
+  - Name: kf-no-raw-boiler
+    Query: |
+      match callExpr(callee(functionDecl(hasName("raw_boiler")))).bind("call")
+    Diagnostic:
+      - BindName: call
+        Message: "do not call raw_boiler directly"
+        Level: Warning
+  # KF-PRJ-12: own rule of this project, and project_rule.cpp breaks it once
+  - Name: kf-no-raw-camera
+    Query: |
+      match callExpr(callee(functionDecl(hasName("raw_camera")))).bind("call")
+    Diagnostic:
+      - BindName: call
+        Message: "do not call raw_camera directly"
+        Level: Warning
+  # KF-PRJ-13: own rule of this project, and project_rule.cpp breaks it once
+  - Name: kf-no-raw-printer
+    Query: |
+      match callExpr(callee(functionDecl(hasName("raw_printer")))).bind("call")
+    Diagnostic:
+      - BindName: call
+        Message: "do not call raw_printer directly"
+        Level: Warning
+  # KF-PRJ-14: own rule of this project, and project_rule.cpp breaks it once
+  - Name: kf-no-raw-scanner
+    Query: |
+      match callExpr(callee(functionDecl(hasName("raw_scanner")))).bind("call")
+    Diagnostic:
+      - BindName: call
+        Message: "do not call raw_scanner directly"
+        Level: Warning
+  # KF-PRJ-15: own rule of this project, and project_rule.cpp breaks it once
+  - Name: kf-no-raw-antenna
+    Query: |
+      match callExpr(callee(functionDecl(hasName("raw_antenna")))).bind("call")
+    Diagnostic:
+      - BindName: call
+        Message: "do not call raw_antenna directly"
+        Level: Warning

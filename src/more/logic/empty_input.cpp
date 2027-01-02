@@ -1,129 +1,159 @@
 /* SPDX-FileCopyrightText: Known Findings Fixture
  * SPDX-License-Identifier: MIT
- * Planted: 15 x no test passes a null pointer or a count of 0.
+ * Planted: 15 x the variable starts empty (0) and no test reaches the use of the empty value.
  */
 #include "kf/more/logic.hpp"
 
 namespace kf::more {
 
-/* KF-NUL-01: no test passes a null pointer or a count of 0 */
-int first_invoice(const int *invoice, int count) {
-    if (invoice == nullptr || count == 0) {
-        return -1;
+/* KF-NUL-01: the variable starts empty (0) and no test reaches the use of the empty value */
+int first_invoice(int invoice) {
+    int kept_invoice = 0;
+    if (invoice > 51) {
+        return kept_invoice + invoice;
     }
-    return invoice[0] + 1;
+    kept_invoice = invoice * 2;
+    return kept_invoice;
 }
 
-/* KF-NUL-02: no test passes a null pointer or a count of 0 */
-int first_order(const int *order, int count) {
-    if (order == nullptr || count == 0) {
-        return -1;
+/* KF-NUL-02: the variable starts empty (0) and no test reaches the use of the empty value */
+int first_order(int order) {
+    int kept_order = 0;
+    if (order > 52) {
+        return kept_order + order;
     }
-    return order[0] + 2;
+    kept_order = order * 3;
+    return kept_order;
 }
 
-/* KF-NUL-03: no test passes a null pointer or a count of 0 */
-int first_sensor(const int *sensor, int count) {
-    if (sensor == nullptr || count == 0) {
-        return -1;
+/* KF-NUL-03: the variable starts empty (0) and no test reaches the use of the empty value */
+int first_sensor(int sensor) {
+    int kept_sensor = 0;
+    if (sensor > 53) {
+        return kept_sensor + sensor;
     }
-    return sensor[0] + 3;
+    kept_sensor = sensor * 4;
+    return kept_sensor;
 }
 
-/* KF-NUL-04: no test passes a null pointer or a count of 0 */
-int first_battery(const int *battery, int count) {
-    if (battery == nullptr || count == 0) {
-        return -1;
+/* KF-NUL-04: the variable starts empty (0) and no test reaches the use of the empty value */
+int first_battery(int battery) {
+    int kept_battery = 0;
+    if (battery > 54) {
+        return kept_battery + battery;
     }
-    return battery[0] + 4;
+    kept_battery = battery * 5;
+    return kept_battery;
 }
 
-/* KF-NUL-05: no test passes a null pointer or a count of 0 */
-int first_motor(const int *motor, int count) {
-    if (motor == nullptr || count == 0) {
-        return -1;
+/* KF-NUL-05: the variable starts empty (0) and no test reaches the use of the empty value */
+int first_motor(int motor) {
+    int kept_motor = 0;
+    if (motor > 55) {
+        return kept_motor + motor;
     }
-    return motor[0] + 5;
+    kept_motor = motor * 6;
+    return kept_motor;
 }
 
-/* KF-NUL-06: no test passes a null pointer or a count of 0 */
-int first_valve(const int *valve, int count) {
-    if (valve == nullptr || count == 0) {
-        return -1;
+/* KF-NUL-06: the variable starts empty (0) and no test reaches the use of the empty value */
+int first_valve(int valve) {
+    int kept_valve = 0;
+    if (valve > 56) {
+        return kept_valve + valve;
     }
-    return valve[0] + 6;
+    kept_valve = valve * 7;
+    return kept_valve;
 }
 
-/* KF-NUL-07: no test passes a null pointer or a count of 0 */
-int first_parcel(const int *parcel, int count) {
-    if (parcel == nullptr || count == 0) {
-        return -1;
+/* KF-NUL-07: the variable starts empty (0) and no test reaches the use of the empty value */
+int first_parcel(int parcel) {
+    int kept_parcel = 0;
+    if (parcel > 57) {
+        return kept_parcel + parcel;
     }
-    return parcel[0] + 7;
+    kept_parcel = parcel * 8;
+    return kept_parcel;
 }
 
-/* KF-NUL-08: no test passes a null pointer or a count of 0 */
-int first_ticket(const int *ticket, int count) {
-    if (ticket == nullptr || count == 0) {
-        return -1;
+/* KF-NUL-08: the variable starts empty (0) and no test reaches the use of the empty value */
+int first_ticket(int ticket) {
+    int kept_ticket = 0;
+    if (ticket > 58) {
+        return kept_ticket + ticket;
     }
-    return ticket[0] + 8;
+    kept_ticket = ticket * 9;
+    return kept_ticket;
 }
 
-/* KF-NUL-09: no test passes a null pointer or a count of 0 */
-int first_route(const int *route, int count) {
-    if (route == nullptr || count == 0) {
-        return -1;
+/* KF-NUL-09: the variable starts empty (0) and no test reaches the use of the empty value */
+int first_route(int route) {
+    int kept_route = 0;
+    if (route > 59) {
+        return kept_route + route;
     }
-    return route[0] + 9;
+    kept_route = route * 10;
+    return kept_route;
 }
 
-/* KF-NUL-10: no test passes a null pointer or a count of 0 */
-int first_meter(const int *meter, int count) {
-    if (meter == nullptr || count == 0) {
-        return -1;
+/* KF-NUL-10: the variable starts empty (0) and no test reaches the use of the empty value */
+int first_meter(int meter) {
+    int kept_meter = 0;
+    if (meter > 60) {
+        return kept_meter + meter;
     }
-    return meter[0] + 10;
+    kept_meter = meter * 11;
+    return kept_meter;
 }
 
-/* KF-NUL-11: no test passes a null pointer or a count of 0 */
-int first_boiler(const int *boiler, int count) {
-    if (boiler == nullptr || count == 0) {
-        return -1;
+/* KF-NUL-11: the variable starts empty (0) and no test reaches the use of the empty value */
+int first_boiler(int boiler) {
+    int kept_boiler = 0;
+    if (boiler > 61) {
+        return kept_boiler + boiler;
     }
-    return boiler[0] + 11;
+    kept_boiler = boiler * 12;
+    return kept_boiler;
 }
 
-/* KF-NUL-12: no test passes a null pointer or a count of 0 */
-int first_camera(const int *camera, int count) {
-    if (camera == nullptr || count == 0) {
-        return -1;
+/* KF-NUL-12: the variable starts empty (0) and no test reaches the use of the empty value */
+int first_camera(int camera) {
+    int kept_camera = 0;
+    if (camera > 62) {
+        return kept_camera + camera;
     }
-    return camera[0] + 12;
+    kept_camera = camera * 13;
+    return kept_camera;
 }
 
-/* KF-NUL-13: no test passes a null pointer or a count of 0 */
-int first_printer(const int *printer, int count) {
-    if (printer == nullptr || count == 0) {
-        return -1;
+/* KF-NUL-13: the variable starts empty (0) and no test reaches the use of the empty value */
+int first_printer(int printer) {
+    int kept_printer = 0;
+    if (printer > 63) {
+        return kept_printer + printer;
     }
-    return printer[0] + 13;
+    kept_printer = printer * 14;
+    return kept_printer;
 }
 
-/* KF-NUL-14: no test passes a null pointer or a count of 0 */
-int first_scanner(const int *scanner, int count) {
-    if (scanner == nullptr || count == 0) {
-        return -1;
+/* KF-NUL-14: the variable starts empty (0) and no test reaches the use of the empty value */
+int first_scanner(int scanner) {
+    int kept_scanner = 0;
+    if (scanner > 64) {
+        return kept_scanner + scanner;
     }
-    return scanner[0] + 14;
+    kept_scanner = scanner * 15;
+    return kept_scanner;
 }
 
-/* KF-NUL-15: no test passes a null pointer or a count of 0 */
-int first_antenna(const int *antenna, int count) {
-    if (antenna == nullptr || count == 0) {
-        return -1;
+/* KF-NUL-15: the variable starts empty (0) and no test reaches the use of the empty value */
+int first_antenna(int antenna) {
+    int kept_antenna = 0;
+    if (antenna > 65) {
+        return kept_antenna + antenna;
     }
-    return antenna[0] + 15;
+    kept_antenna = antenna * 16;
+    return kept_antenna;
 }
 
 } // namespace kf::more

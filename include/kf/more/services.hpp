@@ -27,8 +27,6 @@ class Router {
     void open_to_all(const char *address, int (*handler)(const Request &));
 };
 
-void raw_send(const char *topic, int value);
-
 } // namespace kf::more
 
 #endif

@@ -1,0 +1,50 @@
+# SPDX-FileCopyrightText: Known Findings Fixture
+# SPDX-License-Identifier: MIT
+# Planted: 15 old C and C++ libraries with a known weakness, without a checksum, and with no tool that watches them.
+# The repository has no update tool (no Dependabot, no Renovate, no scheduled scan). The build never downloads these libraries.
+[requires]
+# KF-OLD-01: old version with a known weakness (CVE-2014-0160) and no checksum
+# KF-ALR-01: no update tool watches this library
+openssl/1.0.1f
+# KF-OLD-02: old version with a known weakness (CVE-2018-25032) and no checksum
+# KF-ALR-02: no update tool watches this library
+zlib/1.2.11
+# KF-OLD-03: old version with a known weakness (CVE-2019-7317) and no checksum
+# KF-ALR-03: no update tool watches this library
+libpng/1.6.36
+# KF-OLD-04: old version with a known weakness (CVE-2018-20843) and no checksum
+# KF-ALR-04: no update tool watches this library
+expat/2.2.6
+# KF-OLD-05: old version with a known weakness (CVE-2019-5436) and no checksum
+# KF-ALR-05: no update tool watches this library
+curl/7.64.0
+# KF-OLD-06: old version with a known weakness (CVE-2017-9047) and no checksum
+# KF-ALR-06: no update tool watches this library
+libxml2/2.9.4
+# KF-OLD-07: old version with a known weakness (CVE-2019-8457) and no checksum
+# KF-ALR-07: no update tool watches this library
+sqlite3/3.26.0
+# KF-OLD-08: old version with a known weakness (CVE-2018-8905) and no checksum
+# KF-ALR-08: no update tool watches this library
+libtiff/4.0.9
+# KF-OLD-09: old version with a known weakness (CVE-2018-10933) and no checksum
+# KF-ALR-09: no update tool watches this library
+libssh/0.8.0
+# KF-OLD-10: old version with a known weakness (CVE-2020-10932) and no checksum
+# KF-ALR-10: no update tool watches this library
+mbedtls/2.16.0
+# KF-OLD-11: old version with a known weakness (CVE-2020-13790) and no checksum
+# KF-ALR-11: no update tool watches this library
+libjpeg-turbo/2.0.4
+# KF-OLD-12: old version with a known weakness (CVE-2023-4863) and no checksum
+# KF-ALR-12: no update tool watches this library
+libwebp/1.3.1
+# KF-OLD-13: old version with a known weakness (CVE-2022-1586) and no checksum
+# KF-ALR-13: no update tool watches this library
+pcre2/10.39
+# KF-OLD-14: old version with a known weakness (CVE-2019-12900) and no checksum
+# KF-ALR-14: no update tool watches this library
+bzip2/1.0.6
+# KF-OLD-15: old version with a known weakness (CVE-2018-20573) and no checksum
+# KF-ALR-15: no update tool watches this library
+yaml-cpp/0.6.2

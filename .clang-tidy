@@ -1,6 +1,7 @@
 # SPDX-FileCopyrightText: Known Findings Fixture
 # SPDX-License-Identifier: MIT
 # The naming rule of this project, and 15 settings that clang-tidy does not know.
+# Testable has its own check list and does not use this file for its warnings.
 Checks: "-*,readability-identifier-naming"
 CheckOptions:
   readability-identifier-naming.FunctionCase: lower_case

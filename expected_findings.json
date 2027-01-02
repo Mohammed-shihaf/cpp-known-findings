@@ -1,6 +1,6 @@
 {
  "fixture": "cpp-known-findings",
- "version": 4,
+ "version": 5,
  "checked_on": "2026-12-29",
  "checked_against": "Testable origin/dev of 2026-12-28",
  "method": "The platform's own runner and parser for each tool. The tool ran as a local process instead of a Kubernetes job, on Debian 13 (x86-64).",
@@ -7177,7 +7177,7 @@
      "id": "KF-ERR-01",
      "issue": "No test enters this error handler",
      "file": "src/more/logic/error_handlers.cpp",
-     "line": 11,
+     "line": 12,
      "rule": "",
      "severity": ""
     },
@@ -7185,7 +7185,7 @@
      "id": "KF-ERR-02",
      "issue": "No test enters this error handler",
      "file": "src/more/logic/error_handlers.cpp",
-     "line": 20,
+     "line": 21,
      "rule": "",
      "severity": ""
     },
@@ -7193,7 +7193,7 @@
      "id": "KF-ERR-03",
      "issue": "No test enters this error handler",
      "file": "src/more/logic/error_handlers.cpp",
-     "line": 29,
+     "line": 30,
      "rule": "",
      "severity": ""
     },
@@ -7201,7 +7201,7 @@
      "id": "KF-ERR-04",
      "issue": "No test enters this error handler",
      "file": "src/more/logic/error_handlers.cpp",
-     "line": 38,
+     "line": 39,
      "rule": "",
      "severity": ""
     },
@@ -7209,7 +7209,7 @@
      "id": "KF-ERR-05",
      "issue": "No test enters this error handler",
      "file": "src/more/logic/error_handlers.cpp",
-     "line": 47,
+     "line": 48,
      "rule": "",
      "severity": ""
     },
@@ -7217,7 +7217,7 @@
      "id": "KF-ERR-06",
      "issue": "No test enters this error handler",
      "file": "src/more/logic/error_handlers.cpp",
-     "line": 56,
+     "line": 57,
      "rule": "",
      "severity": ""
     },
@@ -7225,7 +7225,7 @@
      "id": "KF-ERR-07",
      "issue": "No test enters this error handler",
      "file": "src/more/logic/error_handlers.cpp",
-     "line": 65,
+     "line": 66,
      "rule": "",
      "severity": ""
     },
@@ -7233,7 +7233,7 @@
      "id": "KF-ERR-08",
      "issue": "No test enters this error handler",
      "file": "src/more/logic/error_handlers.cpp",
-     "line": 74,
+     "line": 75,
      "rule": "",
      "severity": ""
     },
@@ -7241,7 +7241,7 @@
      "id": "KF-ERR-09",
      "issue": "No test enters this error handler",
      "file": "src/more/logic/error_handlers.cpp",
-     "line": 83,
+     "line": 84,
      "rule": "",
      "severity": ""
     },
@@ -7249,7 +7249,7 @@
      "id": "KF-ERR-10",
      "issue": "No test enters this error handler",
      "file": "src/more/logic/error_handlers.cpp",
-     "line": 92,
+     "line": 93,
      "rule": "",
      "severity": ""
     },
@@ -7257,7 +7257,7 @@
      "id": "KF-ERR-11",
      "issue": "No test enters this error handler",
      "file": "src/more/logic/error_handlers.cpp",
-     "line": 101,
+     "line": 102,
      "rule": "",
      "severity": ""
     },
@@ -7265,7 +7265,7 @@
      "id": "KF-ERR-12",
      "issue": "No test enters this error handler",
      "file": "src/more/logic/error_handlers.cpp",
-     "line": 110,
+     "line": 111,
      "rule": "",
      "severity": ""
     },
@@ -7273,7 +7273,7 @@
      "id": "KF-ERR-13",
      "issue": "No test enters this error handler",
      "file": "src/more/logic/error_handlers.cpp",
-     "line": 119,
+     "line": 120,
      "rule": "",
      "severity": ""
     },
@@ -7281,7 +7281,7 @@
      "id": "KF-ERR-14",
      "issue": "No test enters this error handler",
      "file": "src/more/logic/error_handlers.cpp",
-     "line": 128,
+     "line": 129,
      "rule": "",
      "severity": ""
     },
@@ -7289,7 +7289,7 @@
      "id": "KF-ERR-15",
      "issue": "No test enters this error handler",
      "file": "src/more/logic/error_handlers.cpp",
-     "line": 137,
+     "line": 138,
      "rule": "",
      "severity": ""
     }
@@ -7297,7 +7297,7 @@
   },
   {
    "code": "NUL",
-   "name": "Empty input without a test",
+   "name": "Empty values whose use is not tested",
    "planted": 15,
    "tool": "",
    "also_reported_by": [],
@@ -7307,7 +7307,7 @@
    "issues": [
     {
      "id": "KF-NUL-01",
-     "issue": "No test passes a null pointer or a count of 0",
+     "issue": "The variable starts empty (0) and no test reaches the use of the empty value",
      "file": "src/more/logic/empty_input.cpp",
      "line": 10,
      "rule": "",
@@ -7315,113 +7315,113 @@
     },
     {
      "id": "KF-NUL-02",
-     "issue": "No test passes a null pointer or a count of 0",
+     "issue": "The variable starts empty (0) and no test reaches the use of the empty value",
      "file": "src/more/logic/empty_input.cpp",
-     "line": 18,
+     "line": 20,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NUL-03",
-     "issue": "No test passes a null pointer or a count of 0",
+     "issue": "The variable starts empty (0) and no test reaches the use of the empty value",
      "file": "src/more/logic/empty_input.cpp",
-     "line": 26,
+     "line": 30,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NUL-04",
-     "issue": "No test passes a null pointer or a count of 0",
+     "issue": "The variable starts empty (0) and no test reaches the use of the empty value",
      "file": "src/more/logic/empty_input.cpp",
-     "line": 34,
+     "line": 40,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NUL-05",
-     "issue": "No test passes a null pointer or a count of 0",
-     "file": "src/more/logic/empty_input.cpp",
-     "line": 42,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-NUL-06",
-     "issue": "No test passes a null pointer or a count of 0",
+     "issue": "The variable starts empty (0) and no test reaches the use of the empty value",
      "file": "src/more/logic/empty_input.cpp",
      "line": 50,
      "rule": "",
      "severity": ""
     },
     {
-     "id": "KF-NUL-07",
-     "issue": "No test passes a null pointer or a count of 0",
+     "id": "KF-NUL-06",
+     "issue": "The variable starts empty (0) and no test reaches the use of the empty value",
      "file": "src/more/logic/empty_input.cpp",
-     "line": 58,
+     "line": 60,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-07",
+     "issue": "The variable starts empty (0) and no test reaches the use of the empty value",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 70,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NUL-08",
-     "issue": "No test passes a null pointer or a count of 0",
+     "issue": "The variable starts empty (0) and no test reaches the use of the empty value",
      "file": "src/more/logic/empty_input.cpp",
-     "line": 66,
+     "line": 80,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NUL-09",
-     "issue": "No test passes a null pointer or a count of 0",
-     "file": "src/more/logic/empty_input.cpp",
-     "line": 74,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-NUL-10",
-     "issue": "No test passes a null pointer or a count of 0",
-     "file": "src/more/logic/empty_input.cpp",
-     "line": 82,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-NUL-11",
-     "issue": "No test passes a null pointer or a count of 0",
+     "issue": "The variable starts empty (0) and no test reaches the use of the empty value",
      "file": "src/more/logic/empty_input.cpp",
      "line": 90,
      "rule": "",
      "severity": ""
     },
     {
-     "id": "KF-NUL-12",
-     "issue": "No test passes a null pointer or a count of 0",
+     "id": "KF-NUL-10",
+     "issue": "The variable starts empty (0) and no test reaches the use of the empty value",
      "file": "src/more/logic/empty_input.cpp",
-     "line": 98,
+     "line": 100,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-11",
+     "issue": "The variable starts empty (0) and no test reaches the use of the empty value",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 110,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NUL-12",
+     "issue": "The variable starts empty (0) and no test reaches the use of the empty value",
+     "file": "src/more/logic/empty_input.cpp",
+     "line": 120,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NUL-13",
-     "issue": "No test passes a null pointer or a count of 0",
+     "issue": "The variable starts empty (0) and no test reaches the use of the empty value",
      "file": "src/more/logic/empty_input.cpp",
-     "line": 106,
+     "line": 130,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NUL-14",
-     "issue": "No test passes a null pointer or a count of 0",
+     "issue": "The variable starts empty (0) and no test reaches the use of the empty value",
      "file": "src/more/logic/empty_input.cpp",
-     "line": 114,
+     "line": 140,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NUL-15",
-     "issue": "No test passes a null pointer or a count of 0",
+     "issue": "The variable starts empty (0) and no test reaches the use of the empty value",
      "file": "src/more/logic/empty_input.cpp",
-     "line": 122,
+     "line": 150,
      "rule": "",
      "severity": ""
     }
@@ -7561,7 +7561,7 @@
   },
   {
    "code": "IPT",
-   "name": "Values between functions, use not tested",
+   "name": "Values from outside the function, use not tested",
    "planted": 15,
    "tool": "",
    "also_reported_by": [],
@@ -7571,7 +7571,7 @@
    "issues": [
     {
      "id": "KF-IPT-01",
-     "issue": "The value comes from another function and no test reaches its use",
+     "issue": "The value is set outside the function and no test reaches its use inside",
      "file": "src/more/logic/between_functions.cpp",
      "line": 10,
      "rule": "",
@@ -7579,7 +7579,7 @@
     },
     {
      "id": "KF-IPT-02",
-     "issue": "The value comes from another function and no test reaches its use",
+     "issue": "The value is set outside the function and no test reaches its use inside",
      "file": "src/more/logic/between_functions.cpp",
      "line": 22,
      "rule": "",
@@ -7587,7 +7587,7 @@
     },
     {
      "id": "KF-IPT-03",
-     "issue": "The value comes from another function and no test reaches its use",
+     "issue": "The value is set outside the function and no test reaches its use inside",
      "file": "src/more/logic/between_functions.cpp",
      "line": 34,
      "rule": "",
@@ -7595,7 +7595,7 @@
     },
     {
      "id": "KF-IPT-04",
-     "issue": "The value comes from another function and no test reaches its use",
+     "issue": "The value is set outside the function and no test reaches its use inside",
      "file": "src/more/logic/between_functions.cpp",
      "line": 46,
      "rule": "",
@@ -7603,7 +7603,7 @@
     },
     {
      "id": "KF-IPT-05",
-     "issue": "The value comes from another function and no test reaches its use",
+     "issue": "The value is set outside the function and no test reaches its use inside",
      "file": "src/more/logic/between_functions.cpp",
      "line": 58,
      "rule": "",
@@ -7611,7 +7611,7 @@
     },
     {
      "id": "KF-IPT-06",
-     "issue": "The value comes from another function and no test reaches its use",
+     "issue": "The value is set outside the function and no test reaches its use inside",
      "file": "src/more/logic/between_functions.cpp",
      "line": 70,
      "rule": "",
@@ -7619,7 +7619,7 @@
     },
     {
      "id": "KF-IPT-07",
-     "issue": "The value comes from another function and no test reaches its use",
+     "issue": "The value is set outside the function and no test reaches its use inside",
      "file": "src/more/logic/between_functions.cpp",
      "line": 82,
      "rule": "",
@@ -7627,7 +7627,7 @@
     },
     {
      "id": "KF-IPT-08",
-     "issue": "The value comes from another function and no test reaches its use",
+     "issue": "The value is set outside the function and no test reaches its use inside",
      "file": "src/more/logic/between_functions.cpp",
      "line": 94,
      "rule": "",
@@ -7635,7 +7635,7 @@
     },
     {
      "id": "KF-IPT-09",
-     "issue": "The value comes from another function and no test reaches its use",
+     "issue": "The value is set outside the function and no test reaches its use inside",
      "file": "src/more/logic/between_functions.cpp",
      "line": 106,
      "rule": "",
@@ -7643,7 +7643,7 @@
     },
     {
      "id": "KF-IPT-10",
-     "issue": "The value comes from another function and no test reaches its use",
+     "issue": "The value is set outside the function and no test reaches its use inside",
      "file": "src/more/logic/between_functions.cpp",
      "line": 118,
      "rule": "",
@@ -7651,7 +7651,7 @@
     },
     {
      "id": "KF-IPT-11",
-     "issue": "The value comes from another function and no test reaches its use",
+     "issue": "The value is set outside the function and no test reaches its use inside",
      "file": "src/more/logic/between_functions.cpp",
      "line": 130,
      "rule": "",
@@ -7659,7 +7659,7 @@
     },
     {
      "id": "KF-IPT-12",
-     "issue": "The value comes from another function and no test reaches its use",
+     "issue": "The value is set outside the function and no test reaches its use inside",
      "file": "src/more/logic/between_functions.cpp",
      "line": 142,
      "rule": "",
@@ -7667,7 +7667,7 @@
     },
     {
      "id": "KF-IPT-13",
-     "issue": "The value comes from another function and no test reaches its use",
+     "issue": "The value is set outside the function and no test reaches its use inside",
      "file": "src/more/logic/between_functions.cpp",
      "line": 154,
      "rule": "",
@@ -7675,7 +7675,7 @@
     },
     {
      "id": "KF-IPT-14",
-     "issue": "The value comes from another function and no test reaches its use",
+     "issue": "The value is set outside the function and no test reaches its use inside",
      "file": "src/more/logic/between_functions.cpp",
      "line": 166,
      "rule": "",
@@ -7683,7 +7683,7 @@
     },
     {
      "id": "KF-IPT-15",
-     "issue": "The value comes from another function and no test reaches its use",
+     "issue": "The value is set outside the function and no test reaches its use inside",
      "file": "src/more/logic/between_functions.cpp",
      "line": 178,
      "rule": "",
@@ -8088,138 +8088,6 @@
    ]
   },
   {
-   "code": "UCF",
-   "name": "Functions that nothing calls",
-   "planted": 15,
-   "tool": "",
-   "also_reported_by": [],
-   "metric": "Ghost Code Discovery",
-   "checked_with": "the ID in the file",
-   "version_4": true,
-   "issues": [
-    {
-     "id": "KF-UCF-01",
-     "issue": "Nothing in the project calls this function",
-     "file": "src/more/logic/uncalled_functions.cpp",
-     "line": 10,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-UCF-02",
-     "issue": "Nothing in the project calls this function",
-     "file": "src/more/logic/uncalled_functions.cpp",
-     "line": 15,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-UCF-03",
-     "issue": "Nothing in the project calls this function",
-     "file": "src/more/logic/uncalled_functions.cpp",
-     "line": 20,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-UCF-04",
-     "issue": "Nothing in the project calls this function",
-     "file": "src/more/logic/uncalled_functions.cpp",
-     "line": 25,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-UCF-05",
-     "issue": "Nothing in the project calls this function",
-     "file": "src/more/logic/uncalled_functions.cpp",
-     "line": 30,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-UCF-06",
-     "issue": "Nothing in the project calls this function",
-     "file": "src/more/logic/uncalled_functions.cpp",
-     "line": 35,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-UCF-07",
-     "issue": "Nothing in the project calls this function",
-     "file": "src/more/logic/uncalled_functions.cpp",
-     "line": 40,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-UCF-08",
-     "issue": "Nothing in the project calls this function",
-     "file": "src/more/logic/uncalled_functions.cpp",
-     "line": 45,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-UCF-09",
-     "issue": "Nothing in the project calls this function",
-     "file": "src/more/logic/uncalled_functions.cpp",
-     "line": 50,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-UCF-10",
-     "issue": "Nothing in the project calls this function",
-     "file": "src/more/logic/uncalled_functions.cpp",
-     "line": 55,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-UCF-11",
-     "issue": "Nothing in the project calls this function",
-     "file": "src/more/logic/uncalled_functions.cpp",
-     "line": 60,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-UCF-12",
-     "issue": "Nothing in the project calls this function",
-     "file": "src/more/logic/uncalled_functions.cpp",
-     "line": 65,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-UCF-13",
-     "issue": "Nothing in the project calls this function",
-     "file": "src/more/logic/uncalled_functions.cpp",
-     "line": 70,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-UCF-14",
-     "issue": "Nothing in the project calls this function",
-     "file": "src/more/logic/uncalled_functions.cpp",
-     "line": 75,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-UCF-15",
-     "issue": "Nothing in the project calls this function",
-     "file": "src/more/logic/uncalled_functions.cpp",
-     "line": 80,
-     "rule": "",
-     "severity": ""
-    }
-   ]
-  },
-  {
    "code": "URC",
    "name": "Statements that can never run",
    "planted": 15,
@@ -8227,7 +8095,7 @@
    "also_reported_by": [
     "cppcheck"
    ],
-   "metric": "Unreachable Logic Identification",
+   "metric": "Unreachable Logic Identification; Ghost Code Discovery",
    "checked_with": "clang -Wunreachable-code",
    "version_4": true,
    "issues": [
@@ -9279,17 +9147,17 @@
   },
   {
    "code": "NLP",
-   "name": "Loops inside loops",
+   "name": "Three loops inside each other",
    "planted": 15,
    "tool": "",
    "also_reported_by": [],
    "metric": "Nested Loop Depth Count",
-   "checked_with": "a pattern search of the source text",
+   "checked_with": "semgrep rules on the source text",
    "version_4": true,
    "issues": [
     {
      "id": "KF-NLP-01",
-     "issue": "A loop runs inside another loop",
+     "issue": "Three loops run inside each other",
      "file": "src/more/scan/nested_loops.cpp",
      "line": 9,
      "rule": "",
@@ -9297,113 +9165,113 @@
     },
     {
      "id": "KF-NLP-02",
-     "issue": "A loop runs inside another loop",
+     "issue": "Three loops run inside each other",
      "file": "src/more/scan/nested_loops.cpp",
-     "line": 20,
+     "line": 22,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NLP-03",
-     "issue": "A loop runs inside another loop",
+     "issue": "Three loops run inside each other",
      "file": "src/more/scan/nested_loops.cpp",
-     "line": 31,
+     "line": 35,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NLP-04",
-     "issue": "A loop runs inside another loop",
+     "issue": "Three loops run inside each other",
      "file": "src/more/scan/nested_loops.cpp",
-     "line": 42,
+     "line": 48,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NLP-05",
-     "issue": "A loop runs inside another loop",
+     "issue": "Three loops run inside each other",
      "file": "src/more/scan/nested_loops.cpp",
-     "line": 53,
+     "line": 61,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NLP-06",
-     "issue": "A loop runs inside another loop",
+     "issue": "Three loops run inside each other",
      "file": "src/more/scan/nested_loops.cpp",
-     "line": 64,
+     "line": 74,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NLP-07",
-     "issue": "A loop runs inside another loop",
+     "issue": "Three loops run inside each other",
      "file": "src/more/scan/nested_loops.cpp",
-     "line": 75,
+     "line": 87,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NLP-08",
-     "issue": "A loop runs inside another loop",
+     "issue": "Three loops run inside each other",
      "file": "src/more/scan/nested_loops.cpp",
-     "line": 86,
+     "line": 100,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NLP-09",
-     "issue": "A loop runs inside another loop",
+     "issue": "Three loops run inside each other",
      "file": "src/more/scan/nested_loops.cpp",
-     "line": 97,
+     "line": 113,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NLP-10",
-     "issue": "A loop runs inside another loop",
+     "issue": "Three loops run inside each other",
      "file": "src/more/scan/nested_loops.cpp",
-     "line": 108,
+     "line": 126,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NLP-11",
-     "issue": "A loop runs inside another loop",
+     "issue": "Three loops run inside each other",
      "file": "src/more/scan/nested_loops.cpp",
-     "line": 119,
+     "line": 139,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NLP-12",
-     "issue": "A loop runs inside another loop",
-     "file": "src/more/scan/nested_loops.cpp",
-     "line": 130,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-NLP-13",
-     "issue": "A loop runs inside another loop",
-     "file": "src/more/scan/nested_loops.cpp",
-     "line": 141,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-NLP-14",
-     "issue": "A loop runs inside another loop",
+     "issue": "Three loops run inside each other",
      "file": "src/more/scan/nested_loops.cpp",
      "line": 152,
      "rule": "",
      "severity": ""
     },
     {
-     "id": "KF-NLP-15",
-     "issue": "A loop runs inside another loop",
+     "id": "KF-NLP-13",
+     "issue": "Three loops run inside each other",
      "file": "src/more/scan/nested_loops.cpp",
-     "line": 163,
+     "line": 165,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NLP-14",
+     "issue": "Three loops run inside each other",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 178,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-NLP-15",
+     "issue": "Three loops run inside each other",
+     "file": "src/more/scan/nested_loops.cpp",
+     "line": 191,
      "rule": "",
      "severity": ""
     }
@@ -9817,121 +9685,121 @@
    "issues": [
     {
      "id": "KF-NAM-01",
-     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
-     "file": "src/more/scan/names.cpp",
-     "line": 9,
+     "issue": "The function name breaks the rule lower_case (.clang-tidy)",
+     "file": "src/more/lint/names.cpp",
+     "line": 10,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NAM-02",
-     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
-     "file": "src/more/scan/names.cpp",
-     "line": 14,
+     "issue": "The function name breaks the rule lower_case (.clang-tidy)",
+     "file": "src/more/lint/names.cpp",
+     "line": 15,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NAM-03",
-     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
-     "file": "src/more/scan/names.cpp",
-     "line": 19,
+     "issue": "The function name breaks the rule lower_case (.clang-tidy)",
+     "file": "src/more/lint/names.cpp",
+     "line": 20,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NAM-04",
-     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
-     "file": "src/more/scan/names.cpp",
-     "line": 24,
+     "issue": "The function name breaks the rule lower_case (.clang-tidy)",
+     "file": "src/more/lint/names.cpp",
+     "line": 25,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NAM-05",
-     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
-     "file": "src/more/scan/names.cpp",
-     "line": 29,
+     "issue": "The function name breaks the rule lower_case (.clang-tidy)",
+     "file": "src/more/lint/names.cpp",
+     "line": 30,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NAM-06",
-     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
-     "file": "src/more/scan/names.cpp",
-     "line": 34,
+     "issue": "The function name breaks the rule lower_case (.clang-tidy)",
+     "file": "src/more/lint/names.cpp",
+     "line": 35,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NAM-07",
-     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
-     "file": "src/more/scan/names.cpp",
-     "line": 39,
+     "issue": "The function name breaks the rule lower_case (.clang-tidy)",
+     "file": "src/more/lint/names.cpp",
+     "line": 40,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NAM-08",
-     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
-     "file": "src/more/scan/names.cpp",
-     "line": 44,
+     "issue": "The function name breaks the rule lower_case (.clang-tidy)",
+     "file": "src/more/lint/names.cpp",
+     "line": 45,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NAM-09",
-     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
-     "file": "src/more/scan/names.cpp",
-     "line": 49,
+     "issue": "The function name breaks the rule lower_case (.clang-tidy)",
+     "file": "src/more/lint/names.cpp",
+     "line": 50,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NAM-10",
-     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
-     "file": "src/more/scan/names.cpp",
-     "line": 54,
+     "issue": "The function name breaks the rule lower_case (.clang-tidy)",
+     "file": "src/more/lint/names.cpp",
+     "line": 55,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NAM-11",
-     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
-     "file": "src/more/scan/names.cpp",
-     "line": 59,
+     "issue": "The function name breaks the rule lower_case (.clang-tidy)",
+     "file": "src/more/lint/names.cpp",
+     "line": 60,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NAM-12",
-     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
-     "file": "src/more/scan/names.cpp",
-     "line": 64,
+     "issue": "The function name breaks the rule lower_case (.clang-tidy)",
+     "file": "src/more/lint/names.cpp",
+     "line": 65,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NAM-13",
-     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
-     "file": "src/more/scan/names.cpp",
-     "line": 69,
+     "issue": "The function name breaks the rule lower_case (.clang-tidy)",
+     "file": "src/more/lint/names.cpp",
+     "line": 70,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NAM-14",
-     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
-     "file": "src/more/scan/names.cpp",
-     "line": 74,
+     "issue": "The function name breaks the rule lower_case (.clang-tidy)",
+     "file": "src/more/lint/names.cpp",
+     "line": 75,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-NAM-15",
-     "issue": "The function name breaks the rule lower_case (config/lint/.clang-tidy)",
-     "file": "src/more/scan/names.cpp",
-     "line": 79,
+     "issue": "The function name breaks the rule lower_case (.clang-tidy)",
+     "file": "src/more/lint/names.cpp",
+     "line": 80,
      "rule": "",
      "severity": ""
     }
@@ -9950,120 +9818,120 @@
     {
      "id": "KF-SUP-01",
      "issue": "A warning is switched off without a reason",
-     "file": "src/more/scan/false_alarms.cpp",
-     "line": 9,
+     "file": "src/more/lint/false_alarms.cpp",
+     "line": 10,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-SUP-02",
      "issue": "A warning is switched off without a reason",
-     "file": "src/more/scan/false_alarms.cpp",
-     "line": 14,
+     "file": "src/more/lint/false_alarms.cpp",
+     "line": 15,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-SUP-03",
      "issue": "A warning is switched off without a reason",
-     "file": "src/more/scan/false_alarms.cpp",
-     "line": 19,
+     "file": "src/more/lint/false_alarms.cpp",
+     "line": 20,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-SUP-04",
      "issue": "A warning is switched off without a reason",
-     "file": "src/more/scan/false_alarms.cpp",
-     "line": 24,
+     "file": "src/more/lint/false_alarms.cpp",
+     "line": 25,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-SUP-05",
      "issue": "A warning is switched off without a reason",
-     "file": "src/more/scan/false_alarms.cpp",
-     "line": 29,
+     "file": "src/more/lint/false_alarms.cpp",
+     "line": 30,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-SUP-06",
      "issue": "A warning is switched off without a reason",
-     "file": "src/more/scan/false_alarms.cpp",
-     "line": 34,
+     "file": "src/more/lint/false_alarms.cpp",
+     "line": 35,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-SUP-07",
      "issue": "A warning is switched off without a reason",
-     "file": "src/more/scan/false_alarms.cpp",
-     "line": 39,
+     "file": "src/more/lint/false_alarms.cpp",
+     "line": 40,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-SUP-08",
      "issue": "A warning is switched off without a reason",
-     "file": "src/more/scan/false_alarms.cpp",
-     "line": 44,
+     "file": "src/more/lint/false_alarms.cpp",
+     "line": 45,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-SUP-09",
      "issue": "A warning is switched off without a reason",
-     "file": "src/more/scan/false_alarms.cpp",
-     "line": 49,
+     "file": "src/more/lint/false_alarms.cpp",
+     "line": 50,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-SUP-10",
      "issue": "A warning is switched off without a reason",
-     "file": "src/more/scan/false_alarms.cpp",
-     "line": 54,
+     "file": "src/more/lint/false_alarms.cpp",
+     "line": 55,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-SUP-11",
      "issue": "A warning is switched off without a reason",
-     "file": "src/more/scan/false_alarms.cpp",
-     "line": 59,
+     "file": "src/more/lint/false_alarms.cpp",
+     "line": 60,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-SUP-12",
      "issue": "A warning is switched off without a reason",
-     "file": "src/more/scan/false_alarms.cpp",
-     "line": 64,
+     "file": "src/more/lint/false_alarms.cpp",
+     "line": 65,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-SUP-13",
      "issue": "A warning is switched off without a reason",
-     "file": "src/more/scan/false_alarms.cpp",
-     "line": 69,
+     "file": "src/more/lint/false_alarms.cpp",
+     "line": 70,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-SUP-14",
      "issue": "A warning is switched off without a reason",
-     "file": "src/more/scan/false_alarms.cpp",
-     "line": 74,
+     "file": "src/more/lint/false_alarms.cpp",
+     "line": 75,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-SUP-15",
      "issue": "A warning is switched off without a reason",
-     "file": "src/more/scan/false_alarms.cpp",
-     "line": 79,
+     "file": "src/more/lint/false_alarms.cpp",
+     "line": 80,
      "rule": "",
      "severity": ""
     }
@@ -10071,131 +9939,131 @@
   },
   {
    "code": "PRJ",
-   "name": "Code that breaks a rule of this project",
+   "name": "Own rules of this project",
    "planted": 15,
    "tool": "",
    "also_reported_by": [],
    "metric": "Project-Specific Enforcement",
-   "checked_with": "semgrep rules on the source text",
+   "checked_with": "clang-tidy 22 with --experimental-custom-checks",
    "version_4": true,
    "issues": [
     {
      "id": "KF-PRJ-01",
-     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
-     "file": "src/more/scan/project_rule.cpp",
-     "line": 10,
+     "issue": "Own rule of this project, and project_rule.cpp breaks it once",
+     "file": "src/more/rules/.clang-tidy",
+     "line": 7,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-PRJ-02",
-     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
-     "file": "src/more/scan/project_rule.cpp",
+     "issue": "Own rule of this project, and project_rule.cpp breaks it once",
+     "file": "src/more/rules/.clang-tidy",
      "line": 15,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-PRJ-03",
-     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
-     "file": "src/more/scan/project_rule.cpp",
-     "line": 20,
+     "issue": "Own rule of this project, and project_rule.cpp breaks it once",
+     "file": "src/more/rules/.clang-tidy",
+     "line": 23,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-PRJ-04",
-     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
-     "file": "src/more/scan/project_rule.cpp",
-     "line": 25,
+     "issue": "Own rule of this project, and project_rule.cpp breaks it once",
+     "file": "src/more/rules/.clang-tidy",
+     "line": 31,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-PRJ-05",
-     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
-     "file": "src/more/scan/project_rule.cpp",
-     "line": 30,
+     "issue": "Own rule of this project, and project_rule.cpp breaks it once",
+     "file": "src/more/rules/.clang-tidy",
+     "line": 39,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-PRJ-06",
-     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
-     "file": "src/more/scan/project_rule.cpp",
-     "line": 35,
+     "issue": "Own rule of this project, and project_rule.cpp breaks it once",
+     "file": "src/more/rules/.clang-tidy",
+     "line": 47,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-PRJ-07",
-     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
-     "file": "src/more/scan/project_rule.cpp",
-     "line": 40,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-PRJ-08",
-     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
-     "file": "src/more/scan/project_rule.cpp",
-     "line": 45,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-PRJ-09",
-     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
-     "file": "src/more/scan/project_rule.cpp",
-     "line": 50,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-PRJ-10",
-     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
-     "file": "src/more/scan/project_rule.cpp",
+     "issue": "Own rule of this project, and project_rule.cpp breaks it once",
+     "file": "src/more/rules/.clang-tidy",
      "line": 55,
      "rule": "",
      "severity": ""
     },
     {
+     "id": "KF-PRJ-08",
+     "issue": "Own rule of this project, and project_rule.cpp breaks it once",
+     "file": "src/more/rules/.clang-tidy",
+     "line": 63,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRJ-09",
+     "issue": "Own rule of this project, and project_rule.cpp breaks it once",
+     "file": "src/more/rules/.clang-tidy",
+     "line": 71,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-PRJ-10",
+     "issue": "Own rule of this project, and project_rule.cpp breaks it once",
+     "file": "src/more/rules/.clang-tidy",
+     "line": 79,
+     "rule": "",
+     "severity": ""
+    },
+    {
      "id": "KF-PRJ-11",
-     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
-     "file": "src/more/scan/project_rule.cpp",
-     "line": 60,
+     "issue": "Own rule of this project, and project_rule.cpp breaks it once",
+     "file": "src/more/rules/.clang-tidy",
+     "line": 87,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-PRJ-12",
-     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
-     "file": "src/more/scan/project_rule.cpp",
-     "line": 65,
+     "issue": "Own rule of this project, and project_rule.cpp breaks it once",
+     "file": "src/more/rules/.clang-tidy",
+     "line": 95,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-PRJ-13",
-     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
-     "file": "src/more/scan/project_rule.cpp",
-     "line": 70,
+     "issue": "Own rule of this project, and project_rule.cpp breaks it once",
+     "file": "src/more/rules/.clang-tidy",
+     "line": 103,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-PRJ-14",
-     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
-     "file": "src/more/scan/project_rule.cpp",
-     "line": 75,
+     "issue": "Own rule of this project, and project_rule.cpp breaks it once",
+     "file": "src/more/rules/.clang-tidy",
+     "line": 111,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-PRJ-15",
-     "issue": "The project rule forbids a direct call to raw_send (config/lint/project_rules.yml)",
-     "file": "src/more/scan/project_rule.cpp",
-     "line": 80,
+     "issue": "Own rule of this project, and project_rule.cpp breaks it once",
+     "file": "src/more/rules/.clang-tidy",
+     "line": 119,
      "rule": "",
      "severity": ""
     }
@@ -10478,120 +10346,120 @@
     {
      "id": "KF-ENV-01",
      "issue": "Clang-tidy does not know this setting",
-     "file": "config/lint/.clang-tidy",
-     "line": 8,
+     "file": ".clang-tidy",
+     "line": 9,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ENV-02",
      "issue": "Clang-tidy does not know this setting",
-     "file": "config/lint/.clang-tidy",
-     "line": 10,
+     "file": ".clang-tidy",
+     "line": 11,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ENV-03",
      "issue": "Clang-tidy does not know this setting",
-     "file": "config/lint/.clang-tidy",
-     "line": 12,
+     "file": ".clang-tidy",
+     "line": 13,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ENV-04",
      "issue": "Clang-tidy does not know this setting",
-     "file": "config/lint/.clang-tidy",
-     "line": 14,
+     "file": ".clang-tidy",
+     "line": 15,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ENV-05",
      "issue": "Clang-tidy does not know this setting",
-     "file": "config/lint/.clang-tidy",
-     "line": 16,
+     "file": ".clang-tidy",
+     "line": 17,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ENV-06",
      "issue": "Clang-tidy does not know this setting",
-     "file": "config/lint/.clang-tidy",
-     "line": 18,
+     "file": ".clang-tidy",
+     "line": 19,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ENV-07",
      "issue": "Clang-tidy does not know this setting",
-     "file": "config/lint/.clang-tidy",
-     "line": 20,
+     "file": ".clang-tidy",
+     "line": 21,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ENV-08",
      "issue": "Clang-tidy does not know this setting",
-     "file": "config/lint/.clang-tidy",
-     "line": 22,
+     "file": ".clang-tidy",
+     "line": 23,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ENV-09",
      "issue": "Clang-tidy does not know this setting",
-     "file": "config/lint/.clang-tidy",
-     "line": 24,
+     "file": ".clang-tidy",
+     "line": 25,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ENV-10",
      "issue": "Clang-tidy does not know this setting",
-     "file": "config/lint/.clang-tidy",
-     "line": 26,
+     "file": ".clang-tidy",
+     "line": 27,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ENV-11",
      "issue": "Clang-tidy does not know this setting",
-     "file": "config/lint/.clang-tidy",
-     "line": 28,
+     "file": ".clang-tidy",
+     "line": 29,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ENV-12",
      "issue": "Clang-tidy does not know this setting",
-     "file": "config/lint/.clang-tidy",
-     "line": 30,
+     "file": ".clang-tidy",
+     "line": 31,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ENV-13",
      "issue": "Clang-tidy does not know this setting",
-     "file": "config/lint/.clang-tidy",
-     "line": 32,
+     "file": ".clang-tidy",
+     "line": 33,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ENV-14",
      "issue": "Clang-tidy does not know this setting",
-     "file": "config/lint/.clang-tidy",
-     "line": 34,
+     "file": ".clang-tidy",
+     "line": 35,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ENV-15",
      "issue": "Clang-tidy does not know this setting",
-     "file": "config/lint/.clang-tidy",
-     "line": 36,
+     "file": ".clang-tidy",
+     "line": 37,
      "rule": "",
      "severity": ""
     }
@@ -10599,131 +10467,131 @@
   },
   {
    "code": "GAT",
-   "name": "Lint jobs that cannot stop a change",
+   "name": "Lint jobs that run no linter",
    "planted": 15,
    "tool": "",
    "also_reported_by": [],
    "metric": "Automated Gatekeeping",
-   "checked_with": "the setting in the file",
+   "checked_with": "the rule that Testable uses for other languages",
    "version_4": true,
    "issues": [
     {
      "id": "KF-GAT-01",
-     "issue": "The lint job may fail and the pipeline still passes",
-     "file": ".gitlab-ci.yml",
-     "line": 5,
+     "issue": "This lint job runs no linter, so it always passes",
+     "file": ".github/workflows/lint.yml",
+     "line": 11,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-GAT-02",
-     "issue": "The lint job may fail and the pipeline still passes",
-     "file": ".gitlab-ci.yml",
-     "line": 12,
+     "issue": "This lint job runs no linter, so it always passes",
+     "file": ".github/workflows/lint.yml",
+     "line": 18,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-GAT-03",
-     "issue": "The lint job may fail and the pipeline still passes",
-     "file": ".gitlab-ci.yml",
-     "line": 19,
+     "issue": "This lint job runs no linter, so it always passes",
+     "file": ".github/workflows/lint.yml",
+     "line": 25,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-GAT-04",
-     "issue": "The lint job may fail and the pipeline still passes",
-     "file": ".gitlab-ci.yml",
-     "line": 26,
+     "issue": "This lint job runs no linter, so it always passes",
+     "file": ".github/workflows/lint.yml",
+     "line": 32,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-GAT-05",
-     "issue": "The lint job may fail and the pipeline still passes",
-     "file": ".gitlab-ci.yml",
-     "line": 33,
+     "issue": "This lint job runs no linter, so it always passes",
+     "file": ".github/workflows/lint.yml",
+     "line": 39,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-GAT-06",
-     "issue": "The lint job may fail and the pipeline still passes",
-     "file": ".gitlab-ci.yml",
-     "line": 40,
+     "issue": "This lint job runs no linter, so it always passes",
+     "file": ".github/workflows/lint.yml",
+     "line": 46,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-GAT-07",
-     "issue": "The lint job may fail and the pipeline still passes",
-     "file": ".gitlab-ci.yml",
-     "line": 47,
+     "issue": "This lint job runs no linter, so it always passes",
+     "file": ".github/workflows/lint.yml",
+     "line": 53,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-GAT-08",
-     "issue": "The lint job may fail and the pipeline still passes",
-     "file": ".gitlab-ci.yml",
-     "line": 54,
+     "issue": "This lint job runs no linter, so it always passes",
+     "file": ".github/workflows/lint.yml",
+     "line": 60,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-GAT-09",
-     "issue": "The lint job may fail and the pipeline still passes",
-     "file": ".gitlab-ci.yml",
-     "line": 61,
+     "issue": "This lint job runs no linter, so it always passes",
+     "file": ".github/workflows/lint.yml",
+     "line": 67,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-GAT-10",
-     "issue": "The lint job may fail and the pipeline still passes",
-     "file": ".gitlab-ci.yml",
-     "line": 68,
+     "issue": "This lint job runs no linter, so it always passes",
+     "file": ".github/workflows/lint.yml",
+     "line": 74,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-GAT-11",
-     "issue": "The lint job may fail and the pipeline still passes",
-     "file": ".gitlab-ci.yml",
-     "line": 75,
+     "issue": "This lint job runs no linter, so it always passes",
+     "file": ".github/workflows/lint.yml",
+     "line": 81,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-GAT-12",
-     "issue": "The lint job may fail and the pipeline still passes",
-     "file": ".gitlab-ci.yml",
-     "line": 82,
+     "issue": "This lint job runs no linter, so it always passes",
+     "file": ".github/workflows/lint.yml",
+     "line": 88,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-GAT-13",
-     "issue": "The lint job may fail and the pipeline still passes",
-     "file": ".gitlab-ci.yml",
-     "line": 89,
+     "issue": "This lint job runs no linter, so it always passes",
+     "file": ".github/workflows/lint.yml",
+     "line": 95,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-GAT-14",
-     "issue": "The lint job may fail and the pipeline still passes",
-     "file": ".gitlab-ci.yml",
-     "line": 96,
+     "issue": "This lint job runs no linter, so it always passes",
+     "file": ".github/workflows/lint.yml",
+     "line": 102,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-GAT-15",
-     "issue": "The lint job may fail and the pipeline still passes",
-     "file": ".gitlab-ci.yml",
-     "line": 103,
+     "issue": "This lint job runs no linter, so it always passes",
+     "file": ".github/workflows/lint.yml",
+     "line": 109,
      "rule": "",
      "severity": ""
     }
@@ -10874,120 +10742,120 @@
     {
      "id": "KF-OLD-01",
      "issue": "Old version with a known weakness and no checksum",
-     "file": "third_party/old_packages.txt",
-     "line": 6,
+     "file": "third_party/old/conanfile.txt",
+     "line": 8,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-OLD-02",
      "issue": "Old version with a known weakness and no checksum",
-     "file": "third_party/old_packages.txt",
-     "line": 8,
+     "file": "third_party/old/conanfile.txt",
+     "line": 11,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-OLD-03",
      "issue": "Old version with a known weakness and no checksum",
-     "file": "third_party/old_packages.txt",
-     "line": 10,
+     "file": "third_party/old/conanfile.txt",
+     "line": 14,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-OLD-04",
      "issue": "Old version with a known weakness and no checksum",
-     "file": "third_party/old_packages.txt",
-     "line": 12,
+     "file": "third_party/old/conanfile.txt",
+     "line": 17,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-OLD-05",
      "issue": "Old version with a known weakness and no checksum",
-     "file": "third_party/old_packages.txt",
-     "line": 14,
+     "file": "third_party/old/conanfile.txt",
+     "line": 20,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-OLD-06",
      "issue": "Old version with a known weakness and no checksum",
-     "file": "third_party/old_packages.txt",
-     "line": 16,
+     "file": "third_party/old/conanfile.txt",
+     "line": 23,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-OLD-07",
      "issue": "Old version with a known weakness and no checksum",
-     "file": "third_party/old_packages.txt",
-     "line": 18,
+     "file": "third_party/old/conanfile.txt",
+     "line": 26,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-OLD-08",
      "issue": "Old version with a known weakness and no checksum",
-     "file": "third_party/old_packages.txt",
-     "line": 20,
+     "file": "third_party/old/conanfile.txt",
+     "line": 29,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-OLD-09",
      "issue": "Old version with a known weakness and no checksum",
-     "file": "third_party/old_packages.txt",
-     "line": 22,
+     "file": "third_party/old/conanfile.txt",
+     "line": 32,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-OLD-10",
      "issue": "Old version with a known weakness and no checksum",
-     "file": "third_party/old_packages.txt",
-     "line": 24,
+     "file": "third_party/old/conanfile.txt",
+     "line": 35,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-OLD-11",
      "issue": "Old version with a known weakness and no checksum",
-     "file": "third_party/old_packages.txt",
-     "line": 26,
+     "file": "third_party/old/conanfile.txt",
+     "line": 38,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-OLD-12",
      "issue": "Old version with a known weakness and no checksum",
-     "file": "third_party/old_packages.txt",
-     "line": 28,
+     "file": "third_party/old/conanfile.txt",
+     "line": 41,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-OLD-13",
      "issue": "Old version with a known weakness and no checksum",
-     "file": "third_party/old_packages.txt",
-     "line": 30,
+     "file": "third_party/old/conanfile.txt",
+     "line": 44,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-OLD-14",
      "issue": "Old version with a known weakness and no checksum",
-     "file": "third_party/old_packages.txt",
-     "line": 32,
+     "file": "third_party/old/conanfile.txt",
+     "line": 47,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-OLD-15",
      "issue": "Old version with a known weakness and no checksum",
-     "file": "third_party/old_packages.txt",
-     "line": 34,
+     "file": "third_party/old/conanfile.txt",
+     "line": 50,
      "rule": "",
      "severity": ""
     }
@@ -11006,120 +10874,120 @@
     {
      "id": "KF-ARC-01",
      "issue": "The project is archived",
-     "file": "third_party/stopped_projects.txt",
-     "line": 5,
+     "file": "third_party/stopped/conanfile.txt",
+     "line": 6,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ARC-02",
      "issue": "The project is archived",
-     "file": "third_party/stopped_projects.txt",
-     "line": 7,
+     "file": "third_party/stopped/conanfile.txt",
+     "line": 8,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ARC-03",
      "issue": "The project is archived",
-     "file": "third_party/stopped_projects.txt",
-     "line": 9,
+     "file": "third_party/stopped/conanfile.txt",
+     "line": 10,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ARC-04",
      "issue": "The project is archived",
-     "file": "third_party/stopped_projects.txt",
-     "line": 11,
+     "file": "third_party/stopped/conanfile.txt",
+     "line": 12,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ARC-05",
      "issue": "The project is archived",
-     "file": "third_party/stopped_projects.txt",
-     "line": 13,
+     "file": "third_party/stopped/conanfile.txt",
+     "line": 14,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ARC-06",
      "issue": "The project is archived",
-     "file": "third_party/stopped_projects.txt",
-     "line": 15,
+     "file": "third_party/stopped/conanfile.txt",
+     "line": 16,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ARC-07",
      "issue": "The project is archived",
-     "file": "third_party/stopped_projects.txt",
-     "line": 17,
+     "file": "third_party/stopped/conanfile.txt",
+     "line": 18,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ARC-08",
      "issue": "The project is archived",
-     "file": "third_party/stopped_projects.txt",
-     "line": 19,
+     "file": "third_party/stopped/conanfile.txt",
+     "line": 20,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ARC-09",
      "issue": "The project is archived",
-     "file": "third_party/stopped_projects.txt",
-     "line": 21,
+     "file": "third_party/stopped/conanfile.txt",
+     "line": 22,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ARC-10",
      "issue": "The project is archived",
-     "file": "third_party/stopped_projects.txt",
-     "line": 23,
+     "file": "third_party/stopped/conanfile.txt",
+     "line": 24,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ARC-11",
      "issue": "The project is archived",
-     "file": "third_party/stopped_projects.txt",
-     "line": 25,
+     "file": "third_party/stopped/conanfile.txt",
+     "line": 26,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ARC-12",
      "issue": "The project is archived",
-     "file": "third_party/stopped_projects.txt",
-     "line": 27,
+     "file": "third_party/stopped/conanfile.txt",
+     "line": 28,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ARC-13",
      "issue": "The project is archived",
-     "file": "third_party/stopped_projects.txt",
-     "line": 29,
+     "file": "third_party/stopped/conanfile.txt",
+     "line": 30,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ARC-14",
      "issue": "The project is archived",
-     "file": "third_party/stopped_projects.txt",
-     "line": 31,
+     "file": "third_party/stopped/conanfile.txt",
+     "line": 32,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ARC-15",
      "issue": "The project is archived",
-     "file": "third_party/stopped_projects.txt",
-     "line": 33,
+     "file": "third_party/stopped/conanfile.txt",
+     "line": 34,
      "rule": "",
      "severity": ""
     }
@@ -11132,126 +11000,126 @@
    "tool": "",
    "also_reported_by": [],
    "metric": "Hidden Relationship Mapping",
-   "checked_with": "the ID in the file",
+   "checked_with": "comparison of conan.lock with the conanfile.txt files",
    "version_4": true,
    "issues": [
     {
      "id": "KF-HID-01",
-     "issue": "Package that only another package asks for",
-     "file": "third_party/hidden_packages.txt",
-     "line": 6,
+     "issue": "Package that only conan.lock lists, because a chosen package needs it",
+     "file": "conan.lock",
+     "line": 4,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-HID-02",
-     "issue": "Package that only another package asks for",
-     "file": "third_party/hidden_packages.txt",
-     "line": 8,
+     "issue": "Package that only conan.lock lists, because a chosen package needs it",
+     "file": "conan.lock",
+     "line": 5,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-HID-03",
-     "issue": "Package that only another package asks for",
-     "file": "third_party/hidden_packages.txt",
-     "line": 10,
+     "issue": "Package that only conan.lock lists, because a chosen package needs it",
+     "file": "conan.lock",
+     "line": 6,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-HID-04",
-     "issue": "Package that only another package asks for",
-     "file": "third_party/hidden_packages.txt",
-     "line": 12,
+     "issue": "Package that only conan.lock lists, because a chosen package needs it",
+     "file": "conan.lock",
+     "line": 7,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-HID-05",
-     "issue": "Package that only another package asks for",
-     "file": "third_party/hidden_packages.txt",
-     "line": 14,
+     "issue": "Package that only conan.lock lists, because a chosen package needs it",
+     "file": "conan.lock",
+     "line": 8,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-HID-06",
-     "issue": "Package that only another package asks for",
-     "file": "third_party/hidden_packages.txt",
-     "line": 16,
+     "issue": "Package that only conan.lock lists, because a chosen package needs it",
+     "file": "conan.lock",
+     "line": 9,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-HID-07",
-     "issue": "Package that only another package asks for",
-     "file": "third_party/hidden_packages.txt",
-     "line": 18,
+     "issue": "Package that only conan.lock lists, because a chosen package needs it",
+     "file": "conan.lock",
+     "line": 10,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-HID-08",
-     "issue": "Package that only another package asks for",
-     "file": "third_party/hidden_packages.txt",
-     "line": 20,
+     "issue": "Package that only conan.lock lists, because a chosen package needs it",
+     "file": "conan.lock",
+     "line": 11,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-HID-09",
-     "issue": "Package that only another package asks for",
-     "file": "third_party/hidden_packages.txt",
-     "line": 22,
+     "issue": "Package that only conan.lock lists, because a chosen package needs it",
+     "file": "conan.lock",
+     "line": 12,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-HID-10",
-     "issue": "Package that only another package asks for",
-     "file": "third_party/hidden_packages.txt",
-     "line": 24,
+     "issue": "Package that only conan.lock lists, because a chosen package needs it",
+     "file": "conan.lock",
+     "line": 13,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-HID-11",
-     "issue": "Package that only another package asks for",
-     "file": "third_party/hidden_packages.txt",
-     "line": 26,
+     "issue": "Package that only conan.lock lists, because a chosen package needs it",
+     "file": "conan.lock",
+     "line": 14,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-HID-12",
-     "issue": "Package that only another package asks for",
-     "file": "third_party/hidden_packages.txt",
-     "line": 28,
+     "issue": "Package that only conan.lock lists, because a chosen package needs it",
+     "file": "conan.lock",
+     "line": 15,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-HID-13",
-     "issue": "Package that only another package asks for",
-     "file": "third_party/hidden_packages.txt",
-     "line": 30,
+     "issue": "Package that only conan.lock lists, because a chosen package needs it",
+     "file": "conan.lock",
+     "line": 16,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-HID-14",
-     "issue": "Package that only another package asks for",
-     "file": "third_party/hidden_packages.txt",
-     "line": 32,
+     "issue": "Package that only conan.lock lists, because a chosen package needs it",
+     "file": "conan.lock",
+     "line": 17,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-HID-15",
-     "issue": "Package that only another package asks for",
-     "file": "third_party/hidden_packages.txt",
-     "line": 34,
+     "issue": "Package that only conan.lock lists, because a chosen package needs it",
+     "file": "conan.lock",
+     "line": 18,
      "rule": "",
      "severity": ""
     }
@@ -11259,131 +11127,131 @@
   },
   {
    "code": "ALR",
-   "name": "Libraries without update alerts",
+   "name": "Libraries that no update tool watches",
    "planted": 15,
    "tool": "",
    "also_reported_by": [],
    "metric": "Real-Time Alerting",
-   "checked_with": "the ID in the file",
+   "checked_with": "the rule that Testable uses for other languages",
    "version_4": true,
    "issues": [
     {
      "id": "KF-ALR-01",
-     "issue": "Update alerts are switched off for this library",
-     "file": "third_party/renovate.json5",
-     "line": 7,
+     "issue": "No update tool watches this library",
+     "file": "third_party/old/conanfile.txt",
+     "line": 8,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ALR-02",
-     "issue": "Update alerts are switched off for this library",
-     "file": "third_party/renovate.json5",
-     "line": 9,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-ALR-03",
-     "issue": "Update alerts are switched off for this library",
-     "file": "third_party/renovate.json5",
+     "issue": "No update tool watches this library",
+     "file": "third_party/old/conanfile.txt",
      "line": 11,
      "rule": "",
      "severity": ""
     },
     {
+     "id": "KF-ALR-03",
+     "issue": "No update tool watches this library",
+     "file": "third_party/old/conanfile.txt",
+     "line": 14,
+     "rule": "",
+     "severity": ""
+    },
+    {
      "id": "KF-ALR-04",
-     "issue": "Update alerts are switched off for this library",
-     "file": "third_party/renovate.json5",
-     "line": 13,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-ALR-05",
-     "issue": "Update alerts are switched off for this library",
-     "file": "third_party/renovate.json5",
-     "line": 15,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-ALR-06",
-     "issue": "Update alerts are switched off for this library",
-     "file": "third_party/renovate.json5",
+     "issue": "No update tool watches this library",
+     "file": "third_party/old/conanfile.txt",
      "line": 17,
      "rule": "",
      "severity": ""
     },
     {
-     "id": "KF-ALR-07",
-     "issue": "Update alerts are switched off for this library",
-     "file": "third_party/renovate.json5",
-     "line": 19,
+     "id": "KF-ALR-05",
+     "issue": "No update tool watches this library",
+     "file": "third_party/old/conanfile.txt",
+     "line": 20,
      "rule": "",
      "severity": ""
     },
     {
-     "id": "KF-ALR-08",
-     "issue": "Update alerts are switched off for this library",
-     "file": "third_party/renovate.json5",
-     "line": 21,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-ALR-09",
-     "issue": "Update alerts are switched off for this library",
-     "file": "third_party/renovate.json5",
+     "id": "KF-ALR-06",
+     "issue": "No update tool watches this library",
+     "file": "third_party/old/conanfile.txt",
      "line": 23,
      "rule": "",
      "severity": ""
     },
     {
-     "id": "KF-ALR-10",
-     "issue": "Update alerts are switched off for this library",
-     "file": "third_party/renovate.json5",
-     "line": 25,
+     "id": "KF-ALR-07",
+     "issue": "No update tool watches this library",
+     "file": "third_party/old/conanfile.txt",
+     "line": 26,
      "rule": "",
      "severity": ""
     },
     {
-     "id": "KF-ALR-11",
-     "issue": "Update alerts are switched off for this library",
-     "file": "third_party/renovate.json5",
-     "line": 27,
-     "rule": "",
-     "severity": ""
-    },
-    {
-     "id": "KF-ALR-12",
-     "issue": "Update alerts are switched off for this library",
-     "file": "third_party/renovate.json5",
+     "id": "KF-ALR-08",
+     "issue": "No update tool watches this library",
+     "file": "third_party/old/conanfile.txt",
      "line": 29,
      "rule": "",
      "severity": ""
     },
     {
+     "id": "KF-ALR-09",
+     "issue": "No update tool watches this library",
+     "file": "third_party/old/conanfile.txt",
+     "line": 32,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-10",
+     "issue": "No update tool watches this library",
+     "file": "third_party/old/conanfile.txt",
+     "line": 35,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-11",
+     "issue": "No update tool watches this library",
+     "file": "third_party/old/conanfile.txt",
+     "line": 38,
+     "rule": "",
+     "severity": ""
+    },
+    {
+     "id": "KF-ALR-12",
+     "issue": "No update tool watches this library",
+     "file": "third_party/old/conanfile.txt",
+     "line": 41,
+     "rule": "",
+     "severity": ""
+    },
+    {
      "id": "KF-ALR-13",
-     "issue": "Update alerts are switched off for this library",
-     "file": "third_party/renovate.json5",
-     "line": 31,
+     "issue": "No update tool watches this library",
+     "file": "third_party/old/conanfile.txt",
+     "line": 44,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ALR-14",
-     "issue": "Update alerts are switched off for this library",
-     "file": "third_party/renovate.json5",
-     "line": 33,
+     "issue": "No update tool watches this library",
+     "file": "third_party/old/conanfile.txt",
+     "line": 47,
      "rule": "",
      "severity": ""
     },
     {
      "id": "KF-ALR-15",
-     "issue": "Update alerts are switched off for this library",
-     "file": "third_party/renovate.json5",
-     "line": 35,
+     "issue": "No update tool watches this library",
+     "file": "third_party/old/conanfile.txt",
+     "line": 50,
      "rule": "",
      "severity": ""
     }
@@ -11952,7 +11820,7 @@
    ],
    "reports": 15,
    "confirmed_locally": true,
-   "remark": "It also lists source files and packages of its own image. Count only the Conan packages. No metric reads this tool."
+   "remark": "It also lists source files and packages of its own image. Count only the Conan packages. No metric reads this tool. Version 5 adds 47 packages for other metrics, so expect 62 Conan packages; 15 of them are KF-DEP."
   },
   {
    "tool": "host-tests",
@@ -11962,7 +11830,7 @@
    ],
    "reports": 15,
    "confirmed_locally": true,
-   "remark": "19 tests run: 4 pass and 15 fail on purpose. No metric reads this tool."
+   "remark": "23 tests run: 8 pass and 15 fail on purpose (Version 5). No metric reads this tool."
   },
   {
    "tool": "mull",
@@ -12094,7 +11962,7 @@
    "remark": "Checks the settings of the hosted repository. Nothing can be planted in files."
   }
  ],
- "planted_total": 1366,
+ "planted_total": 1351,
  "new_in_version_3": {
   "checked_on": "2026-12-30",
   "method": "Testable's own history, clone-history and compliance code ran on this repository. GCC 15 gcov, clang-tidy 22 and jscpd 4.0.8 checked the code. cppcheck, mull, lizard 1.26 and reuse did not run again."
@@ -12153,5 +12021,37 @@
  "new_in_version_4": {
   "checked_on": "2026-12-31",
   "method": "No C/C++ run of Testable has shown a value for the metrics of these categories yet. Each category was checked with the method in checked_with."
+ },
+ "changed_in_version_5": {
+  "checked_on": "2027-01-02",
+  "method": "GCC 15.2.0, clang-tidy 22, cppcheck 2.19.1, checkov 3.2.529 and semgrep 1.156.0 on Windows.",
+  "same": "clang-tidy, cppcheck without MISRA, jscpd, lizard and checkov report the same number of issues as in version 4.",
+  "not_checked": "Not run again: mull, def-use, iwyu, llvm-cov, size and cdxgen. Expect more surviving mutants, more branches, a larger program and 62 packages, because more code is built.",
+  "changed": [
+   {
+    "value": "Lines run by the tests (without test files)",
+    "tool": "gcov",
+    "version_4": "874 of 934 (93.6 %)",
+    "version_5": "1705 of 1930 (88.3 %)"
+   },
+   {
+    "value": "Branches taken",
+    "tool": "gcov",
+    "version_4": "815 of 912 (89.4 %)",
+    "version_5": "1659 of 1936 (85.7 %)"
+   },
+   {
+    "value": "Unit tests",
+    "tool": "ctest",
+    "version_4": "22 run: 7 pass, 15 fail on purpose",
+    "version_5": "23 run: 8 pass, 15 fail on purpose"
+   },
+   {
+    "value": "Packages in the package files",
+    "tool": "conan.lock and conanfile.txt",
+    "version_4": "15",
+    "version_5": "62: 15 KF-DEP, 15 KF-OLD, 15 KF-ARC, 15 KF-HID and 2 chosen packages"
+   }
+  ]
  }
 }

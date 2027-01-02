@@ -4,6 +4,7 @@
  */
 #include "kf/more/logic.hpp"
 #include <stdexcept>
+#include <string>
 
 namespace kf::more {
 

@@ -3,6 +3,6 @@
 version = 1
 
 [[annotations]]
-path = ["expected_findings.json", ".gitlab-ci.yml"]
+path = ["expected_findings.json", "conan.lock"]
 SPDX-FileCopyrightText = "Known Findings Fixture"
 SPDX-License-Identifier = "MIT"

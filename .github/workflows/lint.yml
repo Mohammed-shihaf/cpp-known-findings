@@ -1,0 +1,113 @@
+# SPDX-FileCopyrightText: Known Findings Fixture
+# SPDX-License-Identifier: MIT
+# Planted: 15 lint jobs that run no linter, so they cannot stop a bad change. The workflow starts by hand only.
+name: lint
+on: workflow_dispatch
+permissions:
+  contents: read
+
+jobs:
+  # KF-GAT-01: this lint job runs no linter, so it always passes
+  lint-invoice:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - run: echo "The invoice code is not checked"
+
+  # KF-GAT-02: this lint job runs no linter, so it always passes
+  lint-order:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - run: echo "The order code is not checked"
+
+  # KF-GAT-03: this lint job runs no linter, so it always passes
+  lint-sensor:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - run: echo "The sensor code is not checked"
+
+  # KF-GAT-04: this lint job runs no linter, so it always passes
+  lint-battery:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - run: echo "The battery code is not checked"
+
+  # KF-GAT-05: this lint job runs no linter, so it always passes
+  lint-motor:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - run: echo "The motor code is not checked"
+
+  # KF-GAT-06: this lint job runs no linter, so it always passes
+  lint-valve:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - run: echo "The valve code is not checked"
+
+  # KF-GAT-07: this lint job runs no linter, so it always passes
+  lint-parcel:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - run: echo "The parcel code is not checked"
+
+  # KF-GAT-08: this lint job runs no linter, so it always passes
+  lint-ticket:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - run: echo "The ticket code is not checked"
+
+  # KF-GAT-09: this lint job runs no linter, so it always passes
+  lint-route:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - run: echo "The route code is not checked"
+
+  # KF-GAT-10: this lint job runs no linter, so it always passes
+  lint-meter:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - run: echo "The meter code is not checked"
+
+  # KF-GAT-11: this lint job runs no linter, so it always passes
+  lint-boiler:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - run: echo "The boiler code is not checked"
+
+  # KF-GAT-12: this lint job runs no linter, so it always passes
+  lint-camera:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - run: echo "The camera code is not checked"
+
+  # KF-GAT-13: this lint job runs no linter, so it always passes
+  lint-printer:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - run: echo "The printer code is not checked"
+
+  # KF-GAT-14: this lint job runs no linter, so it always passes
+  lint-scanner:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - run: echo "The scanner code is not checked"
+
+  # KF-GAT-15: this lint job runs no linter, so it always passes
+  lint-antenna:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - run: echo "The antenna code is not checked"

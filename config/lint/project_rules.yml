@@ -1,9 +1,0 @@
-# SPDX-FileCopyrightText: Known Findings Fixture
-# SPDX-License-Identifier: MIT
-# The project rule that KF-PRJ breaks. Run: semgrep --config config/lint/project_rules.yml src
-rules:
-  - id: no-direct-raw-send
-    languages: [cpp]
-    severity: ERROR
-    message: Do not call raw_send directly.
-    pattern: raw_send(...)

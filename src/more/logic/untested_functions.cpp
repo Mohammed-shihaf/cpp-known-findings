@@ -81,24 +81,4 @@ int skip_antenna(int antenna) {
     return antenna * 16;
 }
 
-int skip_all(int value) {
-    int total = 0;
-    total += skip_invoice(value);
-    total += skip_order(value);
-    total += skip_sensor(value);
-    total += skip_battery(value);
-    total += skip_motor(value);
-    total += skip_valve(value);
-    total += skip_parcel(value);
-    total += skip_ticket(value);
-    total += skip_route(value);
-    total += skip_meter(value);
-    total += skip_boiler(value);
-    total += skip_camera(value);
-    total += skip_printer(value);
-    total += skip_scanner(value);
-    total += skip_antenna(value);
-    return total;
-}
-
 } // namespace kf::more

@@ -2,6 +2,7 @@
  * SPDX-License-Identifier: MIT
  * Planted: 15 x a warning is switched off without a reason.
  */
+#include "kf/more/logic.hpp"
 
 namespace kf::more {
 
@@ -78,6 +79,26 @@ int limit_scanner(int scanner) {
 /* KF-SUP-15: a warning is switched off without a reason */
 int limit_antenna(int antenna) {
     return antenna % 55; // NOLINT
+}
+
+int all_false_alarms(int value) {
+    int total = 0;
+    total += limit_invoice(value);
+    total += limit_order(value);
+    total += limit_sensor(value);
+    total += limit_battery(value);
+    total += limit_motor(value);
+    total += limit_valve(value);
+    total += limit_parcel(value);
+    total += limit_ticket(value);
+    total += limit_route(value);
+    total += limit_meter(value);
+    total += limit_boiler(value);
+    total += limit_camera(value);
+    total += limit_printer(value);
+    total += limit_scanner(value);
+    total += limit_antenna(value);
+    return total;
 }
 
 } // namespace kf::more
